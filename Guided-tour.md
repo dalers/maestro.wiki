@@ -1,0 +1,1 @@
+For now, the guided tour is following the Getting Started section in README.md. 
