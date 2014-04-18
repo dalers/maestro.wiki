@@ -1,4 +1,3 @@
-* [https://github.com/dalers/maestro/wiki/Developer-Information Developer Information]
 * [https://github.com/dalers/maestro/wiki/SCC-QSM SCC Quality System Manual]
 * [https://github.com/dalers/maestro/wiki/Developer-Maestro-Community Maestro Community]
 * [https://github.com/dalers/maestro/wiki/Legal-Trademark-Logo-Policy Trademark and Logo Policy]
