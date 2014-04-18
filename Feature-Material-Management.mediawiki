@@ -1,0 +1,40 @@
+*  [https://github.com/maestrobpm/maestro/wiki/Feature-Material-Management-Specification Material Management Specification]
+
+SCC Material Management data is provided for Aircraft Wireless Receivers manufactured by the Swift Construction Company (SCC). Hierarchical serialized records are maintained over the full lifetime of a manufactured product, starting with raw materials and continuing though manufacturing, customer deployment (including repair, maintenance and support) and finally disposal.
+
+== Summary ==
+
+{|border="1"
+|- bgcolor=grey
+! Part Number !! Identifier !! Name !! Description
+|-
+| 10000002 || SN A00123 || Aircraft Wireless || Sold to customer
+|-
+| 10000002 || SN A00124 || Aircraft Wireless || Sold to customer and later repaired in field.
+|-
+| 10000002 || SN A00125 || Aircraft Wireless || Sold to customer, subsequent failure documented in an Issue Report, attempted repair in field, and finally disposed of as non-repairable.
+|-
+| 10000002 || SN A00126 || Aircraft Wireless || Assembled and ready for use
+|-
+| 60000001 || Order xxxx || Aircraft Wireless Repair Kit || Shipped for field repair of SN A00124
+|-
+| 60000001 || Order xxxx || Aircraft Wireless Repair Kit || Shipped for field repair of SN A00125
+|}
+
+== A00123 - Sold ==
+Insert content here.
+
+== A00124 - Sold, repaired in field ==
+Insert content here.
+
+== A00125 - Sold, issue report, repair attempted in field, unit disposed of ==
+Insert content here.
+
+== A00126 - Ready for sale ==
+Insert content here.
+
+== Order xxxx - Field Repair Kit for SN A00124 ==
+Insert content here.
+
+== Order xxxx - Field Repair Kit for SN A00125 ==
+Insert content here.
