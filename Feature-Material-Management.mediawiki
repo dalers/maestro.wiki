@@ -1,5 +1,3 @@
-*  [https://github.com/maestrobpm/maestro/wiki/Feature-Material-Management-Specification Material Management Specification]
-
 SCC Material Management data is provided for Aircraft Wireless Receivers manufactured by the Swift Construction Company (SCC). Hierarchical serialized records are maintained over the full lifetime of a manufactured product, starting with raw materials and continuing though manufacturing, customer deployment (including repair, maintenance and support) and finally disposal.
 
 == Summary ==
