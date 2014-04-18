@@ -85,7 +85,7 @@ Information critical to the successful operation of the SCC is documented in the
 
 Controlled documents of the SCC Quality Management System (QMS) are:
 * Quality System Manual ('''QSM'''), the top-level procedure document that details how to follow the SCC QMS.
-* Quality System Procedures ('''QSP'''), which document procedures within the scope of the QSM
+* [[Quality System Procedure]] ('''QSP'''), which document procedures within the scope of the QSM
 * Quality System Forms ('''QSF'''), which are completed to demonstrate compliance with the QSM or a QSP (the QSM or QSP references the required QSF)
 * Quality System Records ('''QSR'''), which demonstrate compliance with the QSM or a QSP (a QSR may be a completed QSF, but not necessarily).
 
