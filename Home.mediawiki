@@ -8,7 +8,7 @@ Maestro is an open source project, licensed according to the terms of the [http:
 
 The purpose of the [https://www.github.com/dalers/maestro Maestro project] is to create, as a community, a shared dataset for demonstrating business processes and integration opportunities. Maestro is in active development, and may not always be completely stable or consistent, you should explore behaviour carefully before any critical use.
 
-Some of the applications Maestro has been used with include:
+Some applications Maestro has been used with include:
 * [http://www.openerp.com OpenERP]
 * [http://www.triogydesign.com Parts&Vendors(TM)]
 * [http://www.weberp.org WebERP]
