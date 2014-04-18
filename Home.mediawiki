@@ -1,6 +1,5 @@
 * [https://github.com/dalers/maestro/wiki/SCC-QSM SCC Quality System Manual]
 * [https://github.com/dalers/maestro/wiki/Legal-Trademark-Logo-Policy Trademark and Logo Policy]
-* [https://github.com/dalers/maestro/wiki/Developer-Wiki-Style-Guide Wiki Style Guide]
 
 
 Maestro''(TM)'' is a web-based application for design, manufacturing and sales teams to manage and share information related to parts, projects, material (simple, serialized, or lot controlled), issues and people. Maestro consolidates "current" information from spreadsheets, shared directories and single-purpose applications in an environment of ''Transparency with Trust''. A complete data set for a well-defined going concern, the fictional Swift Construction Company (SCC), is included with Maestro. Maestro is an open source project, using the permissive business-friendly [http://opensource.org/licenses/BSD-2-Clause BSD 2-Clause License].
