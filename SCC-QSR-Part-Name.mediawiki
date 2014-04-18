@@ -1,0 +1,332 @@
+== Purpose (1.) ==
+This document shall be used to create new part numbers in the SCC Maestro PLM.
+
+== Scope (2.) ==
+The scope is all related activities of the SCC.
+
+== Responsibility and Authority (3.) ==
+The Director, Engineering shall be responsible for maintaining this record.
+
+== Content (4.) ==
+=== Name Rule ===
+SCC part names shall follow the NASM convention (Noun, Adjective, Size, Material).
+* Noun - Key descriptive word
+* Adjective - Important descriptors in order of importance from most to least
+* Size - Dimensions, capacity or other quantitative attributes
+* Material - Other physical attributes if not already incorporated.
+
+=== Syntax Guide ===
+* CAPITALS. Type as shown, unless the element is optional and is being omitted.
+* lower-case. Replace with text from parameter list, ad hoc item-specific text or numeric value as appropriate.
+* white space. Only permitted within noun or adjective phrases (not to be used in combination with "," separator).
+* " [ .. ] " (square brackets). Optional element, in general may be repeated if necessary.
+* " | " (vertical bar). Separates alternative elements when one element must be chosen.
+* " , " (comma). Separates noun and adjective phrases from each other.
+* Units. Common units (e.g., inches, feet, degrees ...) should be spelled using common abbreviation (e.g., IN, FT, DEG …). Punctuation symbols (e.g. " ' " for feet, ' " ' for inches, etc.) should be avoided.
+
+=== Name Standard ===
+
+{|
+|-
+| Common Name || Syntax || Comment
+|-
+| Adapter || ADAPTER,type || -
+|-
+| Anchor || ANCHOR,type || -
+|-
+| Antenna || ANT,type || -
+|-
+| Arm || ARM,type || -
+|-
+| Assembly || ASSY,type || -
+|-
+| Battery || BAT,voltsV,type,size,capacityAH || -
+|-
+| Bearing || BEARING,type || -
+|-
+| Block || BLOCK,type || -
+|-
+| Box || BOX,type || -
+|-
+| Bracket || BRACKET,type || -
+|-
+| Bulkhead || BULKHEAD,type || -
+|-
+| Bumper || BUMPER,type || -
+|-
+| Bushing || BUSHING,type || -
+|-
+| Buzzer || BUZZR,type || -
+|-
+| Cable (electrical) || CBL,type,n,gaugeG,insulation || n - # of conductors
+|-
+| Cable assembly (electrical) || CBLA[,name],type[,loc],length,conn[,n][,gend] || -
+|-
+| Cam || CAM,type || -
+|-
+| Canister || CANNISTER,type || -
+|-
+| Cap || CAP,type || -
+|-
+| Capacitor, Fixed value || CAP,type,value,V,%tol,body[,ROHS] || -
+|-
+| Capacitor, SMT || CAPS,value,type,x%,voltsV,pkg[,ROHS] || -
+|-
+| Capacitor, Variable || CAPV,value-range,type,voltsV[,ROHS] || -
+|-
+| Chassis || CHASSIS,type || -
+|-
+| Chemical || CHEM,type,mode,risk || -
+|-
+| Circuit breaker || CB,voltsV,ampsA,n,[frequencyHZ|DC] || -
+|-
+| Clamp || CLAMP,type || -
+|-
+| Clip || CLIP,type || -
+|-
+| Cloth || CLOTH,type || -
+|-
+| Connector (electrical) || CONN,type[,n[Xm]],gend[,style][,pitch][,guage] || n is # of pins/sockets
+|-
+| Connector (electrical, sub-component) || CONC,type,family,n || 
+|-
+| Cover || COVER,type || -
+|-
+| Crystal || XTL,freq,%freq,pkg_type[,ROHS] || -
+|-
+| Diode || DIO,class,jedec,params,case[,ROHS] || -
+|-
+| Diode, SMT || DIOS,class,jedec,params,case[,ROHS] || -
+|-
+| Disc || DISC,type || -
+|-
+| Document || DOC,type || -
+|-
+| Earphone || EARPH,type || -
+|-
+| Electromechanical module || EMM,type || -
+|-
+| Electronic module || EM,type || -
+|-
+| Extrusion || EXTR,type || -
+|-
+| Fan || FAN,type,cfm,voltageV,RPM || -
+|-
+| Filter || FILT,type[,band width][,center/roll off frequency] || -
+|-
+| Filter || FILTER,type || -
+|-
+| Fitting || FITTING,type || -
+|-
+| Flange || FLANGE,type || -
+|-
+| Form || FORM,type || -
+|-
+| Fuse || FUSE[,type],ampsA[,mode] || -
+|-
+| Gasket || GSKT,type,size,material || -
+|-
+| Grommet || GRMMT,type,size,material || -
+|-
+| Heat sink || HTSNK[,pkg][,dim],finish || -
+|-
+| Heat-shrink Tubing || HTSHRNK,type || -
+|-
+| Holder || HOLDER,type || -
+|-
+| Hub || HUB,type || -
+|-
+| Inductor/Coil, Ferrite Bead || IND,BEAD,freq,imp[,ROHS] || -
+|-
+| Inductor/Coil, Fixed || IND,value,x%,Idc,pkg[,ROHS] || -
+|-
+| Inductor/Coil, Surface Mount || INDC,value,x%,Idc[,ROHS] || -
+|-
+| Inductor/Coil, Variable || INDV,value,x%,Idc,adj[,ROHS] || -
+|-
+| Insulator || INSLTR[,type][,size][,material] || -
+|-
+| Integrated Circuit || IC[,type][,name],fcn[,wXd][,speed],pkg[,ROHS] || -
+|-
+| Integrated Circuit, SMT || ICS[,type][,name],fcn[,wXd][,speed],pkg[,ROHS] || -
+|-
+| Key || KEY,type || -
+|-
+| Knob || KNOB,type || -
+|-
+| Label || LBL,type[,size] || -
+|-
+| Lamp || LAMP[,type],volt[,ROHS] || -
+|-
+| LED || LED,color,voltsV[,ROHS] || -
+|-
+| LED array || LEDA,color,n,voltsV[,ROHS] || -
+|-
+| Line Filter || FLTL,voltsV,ampsA[,type1],type2 || -
+|-
+| Lug || LUG,type || -
+|-
+| Magnetics || MAG,type || -
+|-
+| Metal-oxide varistor || MOV[,type],voltsV,ampsA[,ROHS] || -
+|-
+| Motor || MOTOR,type || -
+|-
+| Mount || MOUNT,type || -
+|-
+| Nipple || NIPPLE,type || -
+|-
+| Nut || NUT,type,size,material,finish || -
+|-
+| O-ring || ORING,id,cross section,material,durometer || -
+|-
+| Optical || OPT,type || -
+|-
+| Optical assembly || OPTA,type || -
+|-
+| Optical fibre || OPTF,mode,core-size/cladding-size || -
+|-
+| Optical fibre cable || OPTFC,#fbrs,mode,core-size/cladding-size || -
+|-
+| Optical lens || OPTL,lens,size,material || -
+|-
+| Optical receiver || OPTRCVR,type,wavelength || -
+|-
+| Optical transmitter || OPTXMTR,type,wavelength || -
+|-
+| Opto-electronic assembly || OPTEA,type || -
+|-
+| Oscillator || OSC,value,x%,vV,pkg_type[,ROHS] || -
+|-
+| Oscillator, crystal controlled || OSCC,freq,x%,vV,pkg_type[,ROHS] || -
+|-
+| Oscillator, temperature controlled || OSCTC,value,x%,vV,pkg_type[,ROHS] || -
+|-
+| Oscillator, variable || OSCV,value,x%,vV,pkg_type[,ROHS] || -
+|-
+| Oscillator, voltage controlled || OSCVC,value,x%,vV,pkg_type[,ROHS] || -
+|-
+| Overlay || OVRL,type,generic_name[,heightXwidth] || -
+|-
+| P-Clip || PCLIP,type,size || -
+|-
+| Packaging || PKG,type || -
+|-
+| Paint || PNT,spec || -
+|-
+| Part || PART,type || -
+|-
+| Pin || PIN,type || -
+|-
+| Plate || PLATE,type || -
+|-
+| Polyswitch || PTC[,type],ref.res,lightning_surge_max_voltage[,ROHS] || -
+|-
+| Post || PST,type,id,od,threaded,length,material,finish || -
+|-
+| Power supply || PWRSPLY,type,powerW,OUToutputV[,ROHS] || -
+|-
+| Power transient suppressor || PTS[,type],clamping voltsV,ampsA[,ROHS] || -
+|-
+| Printed Circuit Board || PCB[,name][,type][,description][,ROHS] || -
+|-
+| Printed Circuit Board Assembly || PCA[,name][,type][,description][,ROHS] || -
+|-
+| Printed Circuit Board Assembly with Software || PCA[,name][,type][,description],SW version || -
+|-
+| Programmed device || PGMD,family,name,version[,ROHS] || -
+|-
+| Rail || RAIL,type || -
+|-
+| Relay || REL[,type][,PCB],activationVAC,xA[,Tx][,SOL.ST][,ROHS] || -
+|-
+| Relief || RELIEF,type || -
+|-
+| Resistor, Fixed value DIP || RESDIP,valueXn[,valueXn],#pinsP,xW,x%,type[,ROHS] || -
+|-
+| Resistor, Fixed value discrete || RES,body,value,xW,%tol,type[,ROHS] || -
+|-
+| Resistor, Fixed value SIP || RESSIP,valueXn[,valueXn],#pinsP,xW,x%,type[,ROHS] || -
+|-
+| Resistor, Fixed value SMT || RESS,value,xW,x%,type,pkg[,ROHS] || -
+|-
+| Resistor, Fixed value SMT pack || RESSP,valueXn[,valueXn],#pinsP,xW,x%,type[,ROHS] || -
+|-
+| Resistor, Variable non-SMT || RESV,value,xW,x%,type,tT,adj[,ROHS] || -
+|-
+| Resistor, Variable SMT || RESVS,value,xW,x%,type,tT,adj[,ROHS] || -
+|-
+| Resonator || RESON,type,freq,x%,pkg_type[,ROHS] || -
+|-
+| Retainer || RETAINER,type || -
+|-
+| RF Circuit || RFCKT,type,imp,freq,vswr[,ROHS] || -
+|-
+| Screen || SCREEN,type || -
+|-
+| Screw || SCREW,type,size[thread class] X lg[,matl][,finish] || -
+|-
+| Seal || SEAL,type || -
+|-
+| Sensor || SNSR,type || -
+|-
+| Software || SW,type,name,version || -
+|-
+| Speaker || SPKR[,type],impedance || -
+|-
+| Spring || SPRING,type || -
+|-
+| Stop || STOP,type || -
+|-
+| Stud || STUD,type || -
+|-
+| Support || SUPPORT,type || -
+|-
+| Surge suppressor || SSUP[,type],breakdown voltsV,ampsA[,ROHS] || -
+|-
+| Switch || SW,mnt,act,ckt_type,# poles,I&V,voltage,[,n][,R][,ROHS] || -
+|-
+| Tape || TAPE,type || -
+|-
+| Thermistor || THMS,tc,r_at_25°C,x%,pkg_type[,ROHS] || -
+|-
+| Thermostat || TSTAT,temp,ckt,pkg,I&V[,ROHS] || -
+|-
+| Tooling || TLNG,type || -
+|-
+| Transformer || TRF[,type][,PCB][,INvoltV][,OUTvoltV][,ampA][,ROHS] || -
+|-
+| Transient voltage suppressor || TVS,clamping voltsV,{ampsA|,wattsW}[,pkg][,ROHS] || -
+|-
+| Transistor, (MOS)FET || TRSFET,[name],type,Vbr,pkg type[,ROHS] || -
+|-
+| Transistor, Generic transistor || TRS,name[,ROHS] || -
+|-
+| Transistor, Power transistor || TRS,[name],type,pkg_type,xW,PWR[,ROHS] || -
+|-
+| Transistor, RF small-signal transistor || TRS,[name],type,pkg_type,xW,RF[,ROHS] || -
+|-
+| Transistor, Small-signal transistor || TRS,[name],type,pkg_type,xW,SS[,ROHS] || -
+|-
+| Transistor, Transistor array || TRSARR,[name],type,pkg_type,xW[,ROHS] || -
+|-
+| Tread || TREAD,type || -
+|-
+| U-Joint || UJOINT,type || -
+|-
+| Varistor || VSTR,voltsV,ampsA[,ROHS] || -
+|-
+| Washer || WSHR,type,hole,od,material,finish || -
+|-
+| Wear surface || WEARSURF,type || -
+|-
+| Wheel || WHEEL,type || -
+|-
+| Wiper || WIPER,type || -
+|-
+| Wire || WIRE,type,gaugeAWG,color,insul || -
+|}
+
+== Related and Support Documentation (5.) ==
+
+None.
