@@ -1,0 +1,45 @@
+== Purpose (1.) ==
+
+This document shall be the primary source document for significant vendors of the SCC.
+
+== Scope (2.) ==
+
+The scope is all business activities of the SCC.
+
+== Responsibility and Authority (3.) ==
+
+The Director, Manufacturing shall be responsible for maintaining this record.
+
+== Content (4.) ==
+
+A significant vendor of the SCC:
+* provides greater than 5% of the SCC's raw materials (by revenue), or
+* is the sole vendor of a product purchased by the SCC, or
+* is deemed significant by SCC management
+
+'''Significant SCC Vendors'''
+
+{|
+|-
+| '''Company''' || '''Good or Service''' || '''Contact''' || '''Address''' || '''Phone''' || '''Email''' || '''WWW'''
+|-
+| Eagle Park Machinery || COTS mechanical equip. || Frank Forker, Proprietor || 605 Central Avenue, Albany, New York 12206, USA || 1 518 438-5854 || forker@eaglepark.com || http://en.wikipedia.org/wiki/Machine
+|-
+| Shopton Hardware || SCC COTS mechanical fasteners || Henry Harrison, Proprietor || 6600 Germany Road, Durhamville, NY 13054, USA || 1 315 363-6799 || harrison@dalescott.net || http://www.dalescott.net
+|-
+| Merton's Machine Shop || Custom mechanical components || Thomas Merton, Proprietor || 85 South Main Street, Barre, Vermont 05641, USA || 1 802 479-5345 || merton@dalescott.net || http://www.dalescott.net
+|-
+| Maplin || Miscellaneous Electrical || Sales || Brookfields Way, Manvers, Wath-upon-Dearne, Rotherham, South Yorkshire S63 5DL, England || 011 44 0844 557 6000 || sales@maplin.co.uk || http://www.maplin.co.uk
+|-
+| Digi-Key || Gen. Electrical & Electronics || Sales || 701 Brooks Avenue South, Thief River Falls, MN 56701, USA || 1 800 344-4539 || - || http://www.digikey.com
+|-
+| Newark || Gen. Electrical & Electronics || Sales || 4801 N. Ravenswood, Chicago, IL 60640-4496, USA || 1 800 463-9275 || - || http://www.newark.com/
+|-
+| AP Circuits || Printed Circuit Board Fab || Sales || Unit 3, 1112-40th Avenue NE, Calgary, AB T2E 5T8, Canada || 1 403 250-3406 || staff@apcircuits.com || http://www.apcircuits.com/
+|-
+| CWS ByteMark || Electrical Ferrites || Sales || 353 West Grove Avenue, Orange, CA 92865, USA || 1 800 679-3184 || sales@cwsbytemark.com || http://www.cwsbytemark.com/
+|}
+
+== Related and Support Documentation (5.) ==
+
+None.
