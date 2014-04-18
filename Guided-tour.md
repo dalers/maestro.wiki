@@ -1,1 +1,1 @@
-For now, the guided tour is following the Getting Started section in README.md. 
+For now, follow the Getting Started section in [README.md](https://github.com/dalers/maestro/blob/master/README.md). 
