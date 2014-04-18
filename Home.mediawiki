@@ -19,12 +19,14 @@ This Wiki provides supplementary information on the Maestro project. Always refe
 Maestro functionality is grouped into the following ''modules''.
 
 == Product Lifecycle Management ==
-* [[https://github.com/dalers/maestro/wiki/Feature-PLM Product Lifecycle Management]]
+* [https://github.com/dalers/maestro/wiki/Feature-PLM Product Lifecycle Management]
+* [[Feature-PLM]]
 
 A Product Lifecycle Management (PLM) system documents a product for purchasing or manufacturing, including part numbers (with sources for commercial parts), parts lists or bills of materials (BOMs), and related documents (user manuals, drawings, CAD files, assembly and test procedures, etc.). PLM also includes change management or revision control, a formal process for making design or other changes. Rigorous PLM is often a requirement in controlled industries.
 
 == Material Management ==
-* [[https://github.com/dalers/maestro/wiki/Feature-Material-Management Material Management]]
+* [https://github.com/dalers/maestro/wiki/Feature-Material-Management Material Management]
+* [[Feature-Material-Management Material Management]]
 
 Material Management deals with the identification and use of physical material. Material items are identified by a number of attributes, including serial number, lot or batch code, part number, quantity, and status (e.g. available for use, in test queue, issued to a project, issued to a parent material item, etc.). Maestro MMS can be used with an existing system, for example to add management and reporting features.
 
