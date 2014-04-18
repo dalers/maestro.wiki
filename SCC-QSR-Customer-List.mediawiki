@@ -1,0 +1,37 @@
+== Purpose (1.) ==
+
+This document shall be the primary source document for significant customers of the SCC.
+
+== Scope (2.) ==
+
+The scope is all business activities of the SCC.
+
+== Responsibility and Authority (3.) ==
+
+The Director, Sales & Marketing shall be responsible for maintaining this record.
+
+== Content (4.) ==
+
+'''Significant SCC Customers'''
+
+A significant customer of the SCC is a customer that:
+* purchases greater than 5% of SCC's revenue, or
+* the sole purchaser of an SCC product,
+* deemed significant by SCC management
+
+{|
+|-
+| '''Company''' || '''Good or Service''' || '''Contact''' || '''Address''' || '''Phone''' || '''Email''' || '''WWW'''
+|-
+| B&E Submarines || Diving equipment || Edward Bentley, Principal || Penn's Landing, 211 South Columbus Blvd. & Walnut St., Philadelphia, PA 19106, USA || 1-215-568-1282 || bentley@besub.com || http://en.wikipedia.org/wiki/Submarine
+|-
+| Hosmer Engineering || Aviation engineering services || Fenwick Hosmer, Principal || 1700 West Montgomery Avenue, Philadelphia, PA 19121, USA || 1-215-861-6400 || hosmer@hosmer.com || http://en.wikipedia.org/wiki/Aviation
+|-
+| Universal Flying Machine Company || Aviation electronics || Peton Gale, President || One Charles Lindbergh Blvd., Garden City, NY 11530, USA || 1-516-739-1051 || pgale@ufmc.com || http://en.wikipedia.org/wiki/Avionics
+|-
+| Titus Bro. Construction Co. || Earth tunneling equipment || Job Titus, Principal || 26-15 Ulmer Street College Point, NY 11354, USA || 1-718-762-0175 || job@titusbros.com || http://en.wikipedia.org/wiki/Tunnel
+|}
+
+== Related and Support Documentation (5.) ==
+
+None.
