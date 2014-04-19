@@ -23,7 +23,7 @@ The Director, Human Resources shall be responsible for maintaining this record.
     +-- John Sharp, Director, Product Management
     |   \-- Wakefield Damon, Technical Writer
     +-- James Period, Director, Sales & Marketing
-    |   \-- Jacob Wood, Sales Agent
+    |   \-- Jacab Wood, Sales Agent
     +-- Miquel DeLazes, Director, Manufacturing
     |   +-- Jennie Haddon, Buyer
     |   +-- Sarah Malloy, Receiver
