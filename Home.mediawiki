@@ -4,7 +4,7 @@
 
 Maestro(TM) is a cohesive demo and test data set for use with ERP and ERP-like applications. The data represent a well-defined but fictional going concern - the Swift Construction Company (SCC). Maestro provides a background for exploring and demonstrating how design, manufacturing and sales teams can manage and share information related to parts, projects, material (optionally serialized or otherwise controlled), issues and people. Maestro also provides a context for demonstrating how "current" information from spreadsheets, shared directories and single-purpose applications can be consolidated in a common environment of *Transparency with Trust*.
 
-Maestro is an open source project, licensed according to the [http://creativecommons.org/licenses/by-sa/4.0/ Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license]. This license encourages the return of derived works to the project to the benefit of all.
+Maestro is an open source project, licensed according to the [http://creativecommons.org/licenses/by-sa/4.0/ Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license]. This license encourages sharing derived work back with the community.
 
 The purpose of the [https://www.github.com/dalers/maestro Maestro project] is to create, as a community, a shared dataset for demonstrating business processes and integration opportunities. Maestro is in active development, and may not always be completely stable or consistent, you should explore behaviour carefully before any critical use.
 
