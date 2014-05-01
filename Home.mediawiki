@@ -53,4 +53,4 @@ Customer Relationship Management (CRM) manages information pertaining to custome
 
 ---
 
-Maestro is a trademark of [http://www.dalescott.net Dale Scott]. Parts&Vendors is a trademark of [http://www.trilogydesign.com Trilogy Design].
+Maestro is a trademark of [http://www.dalescott.net Dale Scott].
