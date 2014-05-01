@@ -1,1 +1,0 @@
-For now, follow the Getting Started section in [README.md](https://github.com/dalers/maestro/blob/master/README.md). 
