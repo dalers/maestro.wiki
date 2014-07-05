@@ -38,6 +38,12 @@ A significant vendor of the SCC:
 | AP Circuits || Printed Circuit Board Fab || Sales || Unit 3, 1112-40th Avenue NE, Calgary, AB T2E 5T8, Canada || 1 403 250-3406 || staff@apcircuits.com || http://www.apcircuits.com/
 |-
 | CWS ByteMark || Electrical Ferrites || Sales || 353 West Grove Avenue, Orange, CA 92865, USA || 1 800 679-3184 || sales@cwsbytemark.com || http://www.cwsbytemark.com/
+|-
+| Miracle Imprint || Printing || Sales || 353 West Grove Avenue, Orange, CA 92865, USA || 1 800 679-3184 || sales@cwsbytemark.com || http://www.cwsbytemark.com/
+|-
+| Trilogy-Net || ECM || Sales || 353 West Grove Avenue, Orange, CA 92865, USA || 1 800 679-3184 || sales@cwsbytemark.com || http://www.cwsbytemark.com/
+|-
+| ULine Canada || Shipping Material || Sales || 353 West Grove Avenue, Orange, CA 92865, USA || 1 800 679-3184 || sales@cwsbytemark.com || http://www.cwsbytemark.com/
 |}
 
 == Related and Support Documentation (5.) ==
