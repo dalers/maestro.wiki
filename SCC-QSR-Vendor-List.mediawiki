@@ -41,7 +41,7 @@ A significant vendor of the SCC:
 |-
 | Miracle Imprint || Printing || Sales || 4019 - 4 Street S.E., Calgary T2G 2W4, AB, Canada || 1-403-243-6306 || orders@miracleimprint.com || http://www.miracleimprint.com/
 |-
-| Trilogy-Net || ECM || Sales || #8, 3320-14th Avenue NE, Calgary, Alberta T2A 6J4, Canada || 1-403-219-8868 || info@trilogy-net.com || http://www.trilogy-net.com/
+| Trilogy-Net || ECM || Sales || 8, 3320 14th Avenue NE, Calgary, Alberta T2A 6J4, Canada || 1-403-219-8868 || info@trilogy-net.com || http://www.trilogy-net.com/
 |-
 | ULine Canada || Shipping Material || Sales || 60 Hereford St., Brampton, ON L6Y-0N3, Canada || 1-800-958-5463 || customer.service@uline.ca || http://www.uline.ca
 |}
