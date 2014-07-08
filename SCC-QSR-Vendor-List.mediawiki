@@ -21,7 +21,7 @@ A significant vendor of the SCC:
 
 {|
 |-
-| '''Company''' || '''Good or Service''' || '''Contact''' || '''Address''' || '''Phone''' || '''Email''' || '''WWW'''
+| '''Company''' || '''Category''' || '''Contact''' || '''Address''' || '''Phone''' || '''Email''' || '''WWW'''
 |-
 | Eagle Park Machinery || Mechanical COTS || Frank Forker, Proprietor || 605 Central Avenue, Albany, New York 12206, USA || 1 518 438-5854 || forker@eaglepark.local || http://www.wikipedia.org/wiki/Machine
 |-
