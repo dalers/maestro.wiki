@@ -21,15 +21,15 @@ A significant customer of the SCC is a customer that:
 
 {|
 |-
-| '''Company''' || '''Good or Service''' || '''Contact''' || '''Address''' || '''Phone''' || '''Email''' || '''WWW'''
+| '''Company''' || '''Category''' || '''Contact''' || '''Address''' || '''Phone''' || '''Email''' || '''WWW'''
 |-
-| B&E Submarines || Diving equipment || Edward Bentley, Principal || Penn's Landing, 211 South Columbus Blvd. & Walnut St., Philadelphia, PA 19106, USA || 1-215-568-1282 || bentley@besub.com || http://en.wikipedia.org/wiki/Submarine
+| B&E Submarines || Marine || Edward Bentley, Principal || Penn's Landing, 211 South Columbus Blvd. & Walnut St., Philadelphia, PA 19106, USA || 1 215 568-1282 || bentley@besub.local || http://www.wikipedia.org/wiki/Submarine
 |-
-| Hosmer Engineering || Aviation engineering services || Fenwick Hosmer, Principal || 1700 West Montgomery Avenue, Philadelphia, PA 19121, USA || 1-215-861-6400 || hosmer@hosmer.com || http://en.wikipedia.org/wiki/Aviation
+| Hosmer Engineering || Aviation || Fenwick Hosmer, Principal || 1700 West Montgomery Avenue, Philadelphia, PA 19121, USA || 1 215 861-6400 || hosmer@hosmer.local || http://en.wikipedia.org/wiki/Aviation
 |-
-| Universal Flying Machine Company || Aviation electronics || Peton Gale, President || One Charles Lindbergh Blvd., Garden City, NY 11530, USA || 1-516-739-1051 || pgale@ufmc.com || http://en.wikipedia.org/wiki/Avionics
+| Titus Bro. Construction Co. || Tunneling || Job Titus, Principal || 26-15 Ulmer Street College Point, NY 11354, USA || 1 718 762-0175 || job@titusbros.local || http://www.wikipedia.org/wiki/Tunnel
 |-
-| Titus Bro. Construction Co. || Earth tunneling equipment || Job Titus, Principal || 26-15 Ulmer Street College Point, NY 11354, USA || 1-718-762-0175 || job@titusbros.com || http://en.wikipedia.org/wiki/Tunnel
+| Universal Flying Machine Company || Aviation || Peton Gale, President || One Charles Lindbergh Blvd., Garden City, NY 11530, USA || 1 516 739-1051 || pgale@ufmc.local || http://en.wikipedia.org/wiki/Avionics
 |}
 
 == Related and Support Documentation (5.) ==
