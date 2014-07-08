@@ -23,27 +23,27 @@ A significant vendor of the SCC:
 |-
 | '''Company''' || '''Good or Service''' || '''Contact''' || '''Address''' || '''Phone''' || '''Email''' || '''WWW'''
 |-
-| Eagle Park Machinery || COTS mechanical equip. || Frank Forker, Proprietor || 605 Central Avenue, Albany, New York 12206, USA || 1 518 438-5854 || forker@eaglepark.com || http://en.wikipedia.org/wiki/Machine
+| Eagle Park Machinery || Mechanical COTS || Frank Forker, Proprietor || 605 Central Avenue, Albany, New York 12206, USA || 1 518 438-5854 || forker@eaglepark.local || http://www.wikipedia.org/wiki/Machine
 |-
-| Shopton Hardware || SCC COTS mechanical fasteners || Henry Harrison, Proprietor || 6600 Germany Road, Durhamville, NY 13054, USA || 1 315 363-6799 || harrison@dalescott.net || http://www.dalescott.net
+| Shopton Hardware || Mechanical COTS || Henry Harrison, Proprietor || 6600 Germany Road, Durhamville, NY 13054, USA || 1 315 363-6799 || harrison@shoptonhw.local || http://www.wikipedia.org/wiki/Hardware_store
 |-
-| Merton's Machine Shop || Custom mechanical components || Thomas Merton, Proprietor || 85 South Main Street, Barre, Vermont 05641, USA || 1 802 479-5345 || merton@dalescott.net || http://www.dalescott.net
+| Merton's Machine Shop || Mechanical Custom || Thomas Merton, Proprietor || 85 South Main Street, Barre, Vermont 05641, USA || 1 802 479-5345 || merton@mertons.local || http://www.wikipedia.org/wiki/Machine_shop
 |-
-| Maplin || Miscellaneous Electrical || Sales || Brookfields Way, Manvers, Wath-upon-Dearne, Rotherham, South Yorkshire S63 5DL, England || 011 44 0844 557 6000 || sales@maplin.co.uk || http://www.maplin.co.uk
+| Maplin || Electronics COTS || Sales || Brookfields Way, Manvers, Wath-upon-Dearne, Rotherham, South Yorkshire S63 5DL, England || 011 44 0844 557 6000 || sales@maplin.co.uk || http://www.maplin.co.uk
 |-
-| Digi-Key || Gen. Electrical & Electronics || Sales || 701 Brooks Avenue South, Thief River Falls, MN 56701, USA || 1 800 344-4539 || - || http://www.digikey.com
+| Digi-Key || Electronics COTS || Sales || 701 Brooks Avenue South, Thief River Falls, MN 56701, USA || 1 800 344-4539 || - || http://www.digikey.com
 |-
-| Newark || Gen. Electrical & Electronics || Sales || 4801 N. Ravenswood, Chicago, IL 60640-4496, USA || 1 800 463-9275 || - || http://www.newark.com/
+| Newark || Electronics COTS || Sales || 4801 N. Ravenswood, Chicago, IL 60640-4496, USA || 1 800 463-9275 || - || http://www.newark.com
 |-
-| AP Circuits || Printed Circuit Board Fab || Sales || Unit 3, 1112-40th Avenue NE, Calgary, AB T2E 5T8, Canada || 1 403 250-3406 || staff@apcircuits.com || http://www.apcircuits.com/
+| AP Circuits || Electronics Custom PCB || Sales || Unit 3, 1112-40th Avenue NE, Calgary, AB T2E 5T8, Canada || 1 403 250-3406 || staff@apcircuits.com || http://www.apcircuits.com
 |-
-| CWS ByteMark || Electrical Ferrites || Sales || 353 West Grove Avenue, Orange, CA 92865, USA || 1 800 679-3184 || sales@cwsbytemark.com || http://www.cwsbytemark.com/
+| CWS ByteMark || Electronics COTS Ferrite || Sales || 353 West Grove Avenue, Orange, CA 92865, USA || 1 800 679-3184 || sales@cwsbytemark.com || http://www.cwsbytemark.com
 |-
-| Miracle Imprint || Printing || Sales || 4019 - 4 Street S.E., Calgary T2G 2W4, AB, Canada || 1-403-243-6306 || orders@miracleimprint.com || http://www.miracleimprint.com/
+| Miracle Imprint || Printing || Sales || 4019 - 4 Street SE, Calgary T2G 2W4, AB, Canada || 1 403 243-6306 || orders@miracleimprint.com || http://www.miracleimprint.com
 |-
-| Trilogy-Net || ECM || Sales || 8, 3320 14th Avenue NE, Calgary, Alberta T2A 6J4, Canada || 1-403-219-8868 || info@trilogy-net.com || http://www.trilogy-net.com/
+| Trilogy-Net || Electronics CM || Sales || 8, 3320 14th Avenue NE, Calgary, Alberta T2A 6J4, Canada || 1 403 219-8868 || info@trilogy-net.com || http://www.trilogy-net.com
 |-
-| ULine Canada || Shipping Material || Sales || 60 Hereford St., Brampton, ON L6Y-0N3, Canada || 1-800-958-5463 || customer.service@uline.ca || http://www.uline.ca
+| ULine Canada || Shipping Supplies || Sales || 60 Hereford Street, Brampton, ON L6Y 0N3, Canada || 1 800 958-5463 || customer.service@uline.ca || http://www.uline.ca
 |}
 
 == Related and Support Documentation (5.) ==
