@@ -4,7 +4,6 @@ The purpose of the Maestro project is to create, as a community, a shared knowle
 
 This Wiki provides additional information on the Maestro project, supplementing the  [https://github.com/dalers/maestro/blob/master/README.md Maestro project README file], and the [https://github.com/dalers/maestro/wiki/SCC-QSM SCC Quality System Manual].
 
-Maestro data and workflows concentrate on the following domains:
 
 == Product Lifecycle Management ==
 A Product Lifecycle Management (PLM) system documents a product for purchasing or manufacturing, including part numbers (with sources for commercial parts), parts lists or bills of materials (BOMs), and related documents (user manuals, drawings, CAD files, assembly and test procedures, etc.). PLM also includes change management or revision control, a formal process for making design or other changes. Rigorous PLM is often a requirement in controlled industries.
