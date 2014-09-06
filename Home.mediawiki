@@ -2,7 +2,7 @@ Maestro<sup>TM</sup> is a cohesive enterprise model for exploring, evaluating an
 
 The purpose of the Maestro project is to create, as a community, a shared knowledge base of operational practices based on a common data set, based on a philosophy of ''Transparency with Trust''.
 
-This Wiki supplements the information in the [https://github.com/dalers/maestro/blob/master/README.md Maestro project README file], and the [https://github.com/dalers/maestro/wiki/SCC-QSM Swift Construction Company Quality System Manual].
+This Wiki supplements information in the [https://github.com/dalers/maestro/blob/master/README.md Maestro project README file], and the [https://github.com/dalers/maestro/wiki/SCC-QSM Swift Construction Company Quality System Manual].
 
 
 == Product Lifecycle Management ==
