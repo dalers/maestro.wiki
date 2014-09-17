@@ -32,7 +32,7 @@ The story largely starts after iteration 1 (or at least it does now). Frank Maso
 
 '''Iteration 2 - Revised PCB'''
 
-Tom first notices the printed circuit boards received for prototype construction and notices they don't match his notes, in particular the topology around the PCB-type inductor seems wrong. Tom double-checks and it appears the boards were made from the files sent for costing, not from the final design files. Tom creates an issue for the PCB while it's fresh in his mind (000028). The next day, Frank Mason sees Tom's new issue and creates a top-level issue of his own to collect the Tom's issue and others now that it's clear a new product iteration is on its way (Tom's issue is a "blocker"). Barcoe Jenks also sees Tom's issue (the issue is a new entry in Barcoe's assigned issues list, Tom assigned the issue directly to Barcoe he created it). 
+Tom notices the printed circuit boards received for prototype construction don't match his notes, in particular the topology around the PCB-type inductor seems wrong. Tom double-checks and it appears the boards were made from the files sent for costing, not from the final design files. Tom creates an issue for the PCB while it's fresh in his mind (000028). The next day, Frank Mason sees Tom's new issue and creates a top-level issue of his own to collect the Tom's issue and others now that it's clear a new product iteration is on its way (Tom's issue is a "blocker"). Barcoe Jenks also sees Tom's issue (the issue is a new entry in Barcoe's assigned issues list, Tom assigned the issue directly to Barcoe he created it). 
 
 '''Iteration 3 - Top-level Marketing Assembly (product release)'''
 
