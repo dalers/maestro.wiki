@@ -36,19 +36,19 @@ Frank Mason (Engineering Project Coordinator) created an issue (000017) to captu
 
 Tom Swift (Dir., Engineering) notices the printed circuit boards received for prototype construction don't match his notes, in particular the topology around the PCB-type inductor seems wrong. Tom double-checks and it appears the boards were made from the files sent for costing, not from the final design files. Tom creates an issue for the PCB while it's fresh in his mind (000028).
 
-The next day, Frank Mason sees Tom's new issue and creates a top-level issue of his own to collect the Tom's issue and others now that it's clear a new product iteration is on its way (Tom's issue is a "blocker").
+The next day, Frank Mason sees Tom's new issue and creates a top-level issue of his own (000018) to collect Tom's issue and also the others that will undoubtedly come now that a new product iteration is being planned (by implication, as Tom's issue is a "blocker").
 
-Barcoe Jenks also sees Tom's issue (the issue is a new entry in Barcoe's assigned issues list, as Tom assigned the issue directly to Barcoe when he created it). 
+Barcoe Jenks also sees Tom's issue (the issue is a new entry in Barcoe's assigned issues list, as Tom assigned the issue directly to Barcoe when he created it), and starts work on the resolution.
 
 '''Iteration 3 - Top-level Marketing Assembly (product release)'''
 
-TODO
+Frank Mason creates a top-level issue (000019) to have a bucket for capturing the work that will be related to the full product release.
 
 '''Iteration 4 - Cost and Quality Improvements'''
 
 On a trip through the production area, Tom watches Aircraft Wireless systems being assembled. He notices that the technicians are having trouble assembling and testing the final system, which could be alleviated by re-orienting the circuit board  in the housing. When Tom gets to his office he enters an issue in Mantis.
 
-Sometime later, Tom tells Frank Mason he wants to get some cost out of the Aircraft Wireless, production units still don't aren't coming down the cost curve, and there are too many coming back with quality-related defects. Frank creates a top-level issue for the next iteration of the Aircraft Wireless (00020), so have a bucket to start capturing work related to cost-reduction and quality-improvement.
+Sometime later, Tom tells Frank Mason he wants to get some cost out of the Aircraft Wireless, production units still don't aren't coming down the cost curve, and there are too many coming back with quality-related defects. Frank creates a top-level issue (00020) for the next iteration of the Aircraft Wireless, to have a bucket for capturing the work that will be related to the cost reduction and quality improvement.
 
 '''Iteration 5 - Field Service Kit'''
 
