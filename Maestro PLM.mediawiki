@@ -1,4 +1,4 @@
-[https://github.com/dalers/maestro/wiki Main page]
+[https://github.com/dalers/maestro/wiki (return to main page)]
 
 Maestro Product Lifecycle Management (PLM) is concerned with the parts and assemblies that make up a product, their manufacturing process, and changes made to this information over time.
 
