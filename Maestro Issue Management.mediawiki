@@ -52,4 +52,8 @@ Sometime later, Tom tells Frank Mason he wants to get some cost out of the Aircr
 
 '''Iteration 5 - Field Service Kit'''
 
-James Period (Dir., Sales & Marketing) is getting reports from the field that the quality improvements have been noticed, but some parts are still failing due to excessive abuse. Customers understand this, but have requested a field spares kit of commonly failing items, so they can keep a kit of two on hand.
+James Period (Dir., Sales & Marketing) is getting reports from the field that the quality improvements have been noticed, but some parts are still failing due to excessive abuse. Customers understand this, but have requested a field spares kit of commonly failing items, so they can keep a kit of two on hand. He creates an issue (000030) and assigns it directly to Tom. Tom reviews the issue and assigns it to Frank Mason to execute.
+
+Frank understands the Aircraft Wireless will iterate again, and creates an umbrella issue (000021) for the work that will be coming. Frank then edits the issue Tom created and assigned to him, and makes it a child of the new top-level umbrella issue.
+
+James Period recalls he had actually had requests from customers for specific spare parts, and had created a spreadsheet proposal spares parts list. He opens his original issue (000030) and uploads his proposal spreadsheet.
