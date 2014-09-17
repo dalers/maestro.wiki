@@ -1,3 +1,5 @@
+[https://github.com/dalers/maestro/wiki (return to main page)]
+
 Material Management is concerned with the use and condition of physical material (and not of parts, which are the design or manufacturing specification for material), starting with the transformation of raw material (potentially identified by serial number, lot or batch) into finished goods (typically identified by serial number), and continuing with the use of the material item until it has been consumed or disposed of. 
 
 SCC Material Management data is provided for Aircraft Wireless Receivers manufactured by the Swift Construction Company (SCC). Hierarchical serialized records are maintained over the full lifetime of a manufactured product, starting with raw materials and continuing though manufacturing, customer deployment (including repair, maintenance and support) and finally disposal.
