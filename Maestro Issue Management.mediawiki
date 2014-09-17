@@ -1,0 +1,48 @@
+Issue Management typically follows a lifecycle consisting of the following gates:
+* new - the issue is recorded, including identifying the parts or material involved, describing issue symptoms, etc.
+* feedback - the originator is requested to clarify the report by providing additional details
+* acknowledged - the issue report is accepted as valid
+* confirmed - the issue has been independently confirmed
+* assigned - the issue is assigned to someone for action (resolution)
+* resolved - the issue is acknowledged to be resolved
+* closed - the issue is closed, requiring no further action
+
+SCC Issue data follows the development of the ''Aircraft Wireless Receiver''. The wireless receives amplitude modulated (AM) signals in the commercial broadcast medium-wave spectrum of 530 kHz – 1710 kHz, and requires no external power.
+
+== Project Timeline ==
+
+{|
+|-
+| '''Iteration''' || '''Name''' || '''Date''' || '''Description'''
+|-
+| 1 || Prototype || 2013-01-01 || PCA-level for prototyping (no enclosure)
+|-
+| 2 || PCB Revision || 2013-01-02 || Revised PCB layout
+|-
+| 3 || Product Release || 2013-01-03 || Top-level marketing assembly
+|-
+| 4 || Manufacturing Improvements || 2013-01-04 || Cost and quality improvements
+|-
+| 5 || Field Service Kit || 2013-01-05 || Field service parts kit
+|}
+
+'''Iteration 1 - Prototype Printed-Circuit-Assembly'''
+
+The story largely starts after iteration 1 (or at least it does now). Frank Mason created an issue (000017) for the prototype design release, and closed it after getting confirmation from Barcoe Jenks that the design files were all filed appropriately.
+
+'''Iteration 2 - Revised PCB'''
+
+Tom first notices the printed circuit boards received for prototype construction and notices they don't match his notes, in particular the topology around the PCB-type inductor seems wrong. Tom double-checks and it appears the boards were made from the files sent for costing, not from the final design files. Tom creates an issue for the PCB while it's fresh in his mind (000028). The next day, Frank Mason sees Tom's new issue and creates a top-level issue of his own to collect the Tom's issue and others now that it's clear a new product iteration is on its way (Tom's issue is a "blocker"). Barcoe Jenks also sees Tom's issue (the issue is a new entry in Barcoe's assigned issues list, Tom assigned the issue directly to Barcoe he created it). 
+
+'''Iteration 3 - Top-level Marketing Assembly (product release)'''
+
+TODO
+
+'''Iteration 4 - Cost and Quality Improvements'''
+
+TODO
+
+'''Iteration 5 - Field Service Kit'''
+
+TODO
+
