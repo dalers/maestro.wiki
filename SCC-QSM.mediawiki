@@ -56,6 +56,12 @@ The Swift Construction Company (SCC) is a small to medium enterprise (SME) carry
 * SCC acquired Yoyodyne Proplusion Systems. The acquisition brought advanced spacecraft propulsion technologies, including the revolutionary ''Rocketship 1'' space exploration platform. 
 * SCC implemented Maestro as a business support system and immediately realized significant improvements in clarity and effectiveness of work practices, human resource efficiencies, increased accuracy and control over critical information, quality of decision making, dramatic cost reductions and increased employee satisfaction.
 
+=== Company purpose (2.3) ===
+* The Swift Construction Company (SCC) is first and foremost a provider of extreme engineering design and product manufacturing services ("engineer to order").
+* The SCC manufacturers and sells products associated with maintenance programs for provided product engineering services ("make to order").
+* The SCC manufactures and sells a small number of standard products ("make to stock")
+* The SCC's moto is "Excellence in Innovation".
+
 == Definitions and Conventions (3.) ==
 === Definitions and terminology (3.1) ===
 * The Quality Director is responsible for creating and maintaining a list of acceptable terminology for use in SCC activities, including definitions and acceptable abbreviations. All controlled documents shall adhere to this list when created or derived. Documents need only conform to terminology accepted at the date the document was created and/or maintained.
