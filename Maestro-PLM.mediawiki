@@ -41,332 +41,213 @@ To aid assembly and test, the circuit board orientation in the enclosure was inv
 
 A kit of parts useful for field service was released. The service kit and contents was created in response to requests from field service technicians to provide more effective and efficient field service.
 
-== Part Revision by Iteration ==
+== Change Reports by by Iteration ==
 
-{|
-|-
-| '''Part Number''' || '''Title''' || '''Iteration 1''' || '''Iteration 2''' || '''Iteration 3''' || '''Iteration 4''' || '''Iteration 5'''
-|-
-| 10000001 || ASSY,AIRCRAFT WIRELESS || 0 || 1 || 2 || 3 || 3
-|-
-| 10000002 || ENCL,AIRCRAFT WIRELESS || - || - || 0 || 1 || 1
-|-
-| 10000003 || ASSY,MKTG,AIRCRAFT WIRELESS || - || - || 0 || 1 || 1
-|-
-| 20000001 || IND,830UH,AIRCRAFT WIRELESS || 0 || 0 || 0 || 0 || 0
-|-
-| 20000002 || PCB,AIRCRAFT WIRELESS || 0 || 1 || 1 || 1 || 1
-|-
-| 20000003 || PCA,AIRCRAFT WIRELESS || 0 || 1 || 1 || 2 || 2
-|-
-| 50000001 || DOC,USER,AIRCRAFT WIRELESS || 0 || 0 || 1 || 1 || 1
-|-
-| 80000001 || BOX,IP54,4.74X3.13X2.17IN,ALUM,BLK,SCREWS || - || - || 0 || 0 || 0
-|-
-| 80000002 || STANDOFF,HEX,4-40,0.75IN,NYLON || - || - || 0 || 0 || 0
-|-
-| 80000003 || SCREW,MACHINE,PHIL,4-40X1/4,SS || - || - || 0 || 0 || 0
-|-
-| 80000004 || WASHER,FLAT,4-40 || - || - || 0 || 0 || 0
-|-
-| 80000005 || BOX,SHIPPING,5X4X2,CARDBOARD,WHITE || - || - || 0 || 0 || 0
-|-
-| 80000006 || STANDOFF,HEX,4-40,0.5IN,ALUM || - || - || - || 0 || 0
-|-
-| 80000007 || WASHER,LOCK,#4,INTERNAL TOOTH || - || - || 0 || 0 || 0
-|-
-| 90000001 || WIRE,MAGNET,38AWG,POLY || 0 || 0 || 0 || 0 || 0
-|-
-| 90000002 || MAG,FERRITE ROD,1/4IN X 4IN,MATL=61 || 0 || 0 || 0 || 0 || 0
-|-
-| 90000003 || TAPE,ELECTRICAL,3/4IN,BLUE,VINYL || 0 || 0 || 0 || 0 || 0
-|-
-| 90000004 || CONN,PHONE,F,MONO,PCB,3.5MM || 0 || 0 || 0 || 0 || 0
-|-
-| 90000005 || CAPV,150-230PF,TOP ADJUST,PCB || 0 || 0 || 0 || 0 || 0
-|-
-| 90000006 || DIO,SIG,GERM,0A95,AXIAL,D0-7,GLASS || 0 || 0 || 0 || 0 || 0
-|-
-| 90000007 || CAP,ELEC,10UF,16V,20%,RADIAL,ROHS || 0 || 0 || 0 || 0 || 0
-|-
-| 90000008 || CAP,CER,33PF,100V,10%,RADIAL,ROHS || 0 || 0 || 0 || 0 || 0
-|-
-| 90000009 || CAP,CER,3300PF,100V,10%,RADIAL,ROHS || 0 || 0 || 0 || 0 || 0
-|-
-| 90000010 || RES,AXIAL,2.0M,0.4W,1%,MF,ROHS || 0 || 0 || 0 || 0 || 0
-|-
-| 90000011 || RES,AXIAL,5.6M,0.4W,1%,MF,ROHS || 0 || 0 || 0 || 0 || 0
-|-
-| 90000012 || EARPH,MONO,HI-Z,3.5MM || 0 || 0 || 0 || 0 || 0
-|-
-| 90000013 || WIRE,SOLID,18AWG,WHITE,POLY || 0 || 0 || 0 || 0 || 0
-|-
-| 90000014 || CONN,BINDING POST BANANA,INSUL,GRN || - || - || 0 || 0 || 0
-|-
-| 90000015 || CONN,BINDING POST BANANA,INSUL,YEL || - || - || 0 || 0 || 0
-|-
-| 90000016 || CONN,RING,16-22AWG,#4,RED || - || - || 0 || 0 || 0
-|-
-| 90000017 || WIRE,STRANDED,16AWG,GREEN,POLY || - || - || 0 || 0 || 0
-|-
-| 90000018 || WIRE,STRANDED,16AWG,YELLOW,POLY || - || - || 0 || 0 || 0
-|}
+=== Iteration 1 Prototype Release ===
 
-== Documents by Iteration ==
-Document additions and changes are identified by iteration.
+ Part Numbers
+ ========================================
+ --- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:44.174648991 -0700
+ +++ /home/maestro/scc/csv/pv_pn_details_sort.csv        2015-01-21 11:24:44.825654256 -0700
+ @@ -1 +1,19 @@
+ +10000001,"ASSY,AIRCRAFT WIRELESS",
+ +20000001,"IND,830UH,AIRCRAFT WIRELESS",
+ +20000002,"PCB,AIRCRAFT WIRELESS",
+ +20000003,"PCA,AIRCRAFT WIRELESS",
+ +50000001,"DOC,USER,AIRCRAFT WIRELESS",
+ +90000001,"WIRE,MAGNET,38AWG,POLY",
+ +90000002,"MAG,FERRITE ROD,1/4IN X 4IN,MATL=61",
+ +90000003,"TAPE,ELECTRICAL,3/4"",BLUE,VINYL",
+ +90000004,"CONN,PHONE,F,MONO,PCB,3.5MM",
+ +90000005,"CAPV,150-230PF,TOP ADJUST,PCB",
+ +90000006,"DIO,SIG,GERM,0A95,AXIAL,D0-7,GLASS",
+ +90000007,"CAP,ELEC,10UF,16V,20%,RADIAL,ROHS",
+ +90000008,"CAP,CER,33PF,100V,10%,RADIAL,ROHS",
+ +90000009,"CAP,CER,3300PF,100V,10%,RADIAL,ROHS",
+ +90000010,"RES,AXIAL,2.0M,0.4W,1%,MF,ROHS",
+ +90000011,"RES,AXIAL,5.6M,0.4W,1%,MF,ROHS",
+ +90000012,"EARPH,MONO,HI-Z,3.5MM",
+ +90000013,"WIRE,SOLID,18AWG,WHITE,POLY",
+ 
+ Documents
+ ========================================
+ >f+++++++++ 10000001/10000001_PBS-00.odg
+ >f+++++++++ 10000001/10000001_PBS-00.pdf
+ >f+++++++++ 10000001/10000001_WI-00.odt
+ >f+++++++++ 10000001/10000001_WI-00.pdf
+ >f+++++++++ 20000001/20000001_WI-00.odt
+ >f+++++++++ 20000001/20000001_WI-00.pdf
+ >f+++++++++ 20000001/20000001_WI-00_graphics.odg
+ >f+++++++++ 20000002/20000002_CAM-00.pdf
+ >f+++++++++ 20000002/20000002_CAM-00.zip
+ >f+++++++++ 20000002/20000002_QUO-00-APC-2004-12-23.pdf
+ >f+++++++++ 20000003/20000003_DSN-00.zip
+ >f+++++++++ 20000003/20000003_SCH-00.pdf
+ >f+++++++++ 50000001/50000001_DSN-00.odt
+ >f+++++++++ 50000001/50000001_DSN-00.pdf
+ >f+++++++++ 90000001/Belden-8085.pdf
+ >f+++++++++ 90000002/CWS-ByteMark-2009-12-04.pdf
+ >f+++++++++ 90000002/CWS-ByteMark-ferrite-appnote.pdf
+ >f+++++++++ 90000002/CWS-ByteMark-ferrite-datasheet.pdf
+ >f+++++++++ 90000003/MSDS-Scotch-Vinyl-Electrical-Tape-2007-01-05.pdf
+ >f+++++++++ 90000003/Scotch-Vinyl-Electrical-Tape.pdf
+ >f+++++++++ 90000004/DS-CUI-MJ-3536NG.pdf
+ >f+++++++++ 90000005/Sprague-Goodman-GM-Series.pdf
+ >f+++++++++ 90000006/Magnatec-OA95.pdf
+ >f+++++++++ 90000007/Panasonic-RadLead-KS.pdf
+ >f+++++++++ 90000008/AVX-Radial-SkyCap.pdf
+ >f+++++++++ 90000009/Kemet-Ceramic.pdf
+ >f+++++++++ 90000010/Vishay-5063JD-Spacemiser.pdf
+ >f+++++++++ 90000011/Vishay-5063JD-Spacemiser.pdf
+ >f+++++++++ 90000012/Maplin-crystal-earph-LB25C.pdf
+ >f+++++++++ 90000013/BICC-General-Carol-Hookup-Wire.pdf
 
-* Document Action (by Iteration)
-** A - Added to File List (remains until deleted)
-** S - Superseded (deleted, overwritten or intentional reference in Part data)
+=== Iteration 2 Revised PCA ===
 
-{|
-|-
-| '''Part Number''' || '''Title''' || '''Iteration 1''' || '''Iteration 2''' || '''Iteration 3''' || '''Iteration 4''' || '''Iteration 5'''
-|-
-| 10000001 || ASSY,AIRCRAFT WIRELESS || 0 || 1 || 2 || 3 || -
-|-
-| ^^^^^^^^ || 10000001_ASSY-00.odg || - || - || A || S || -
-|-
-| ^^^^^^^^ || 10000001_ASSY-00.pdf || - || - || A || S || -
-|-
-| ^^^^^^^^ || 10000001_ASSY-01.odg || - || - || - || A || -
-|-
-| ^^^^^^^^ || 10000001_ASSY-01.pdf || - || - || - || A || -
-|-
-| ^^^^^^^^ || 10000001_PBS-00.odg || A || - || S || - || -
-|-
-| ^^^^^^^^ || 10000001_PBS-00.pdf || A || -  || S || - || -
-|-
-| ^^^^^^^^ || 10000001_PBS-01.odg || - || - || A || S || -
-|-
-| ^^^^^^^^ || 10000001_PBS-01.pdf || - || - || A || S || -
-|-
-| ^^^^^^^^ || 10000001_PBS-02.odg || - || - || - || A || -
-|-
-| ^^^^^^^^ || 10000001_PBS-02.pdf || - || - || - || A || -
-|-
-| ^^^^^^^^ || 10000001_WI-00.odt || A || - || S || - || -
-|-
-| ^^^^^^^^ || 10000001_WI-00.pdf || A || - || S || - || -
-|-
-| ^^^^^^^^ || 10000001_WI-01.odt || - || - || A || S || -
-|-
-| ^^^^^^^^ || 10000001_WI-01.pdf || - || - || A || S || -
-|-
-| ^^^^^^^^ || 10000001_WI-02.odt || - || - || - || A || -
-|-
-| ^^^^^^^^ || 10000001_WI-02.pdf || - || - || - || A || -
-|-
-| 10000002 || ENCL,AIRCRAFT WIRELESS || - || - || 0 || 1 || 1
-|-
-| ^^^^^^^^ || 10000002_ART-00.odg || -  || - || A || S || -
-|-
-| ^^^^^^^^ || 10000002_ART-00.pdf || - || - || A || S || -
-|-
-| ^^^^^^^^ || 10000002_ART-01.odg || - || - || - || A || -
-|-
-| ^^^^^^^^ || 10000002_ART-01.pdf || - || - || -  || A || -
-|-
-| ^^^^^^^^ || 10000002_FAB-00.odg || - || - || A || S || -
-|-
-| ^^^^^^^^ || 10000002_FAB-00.pdf || - || - || A || S || -
-|-
-| ^^^^^^^^ || 10000002_FAB-01.odg || - || -  || - || A || -
-|-
-| ^^^^^^^^ || 10000002_FAB-01.pdf || - || - || - || A || -
-|-
-| 10000003 || ASSY,MKTG,AIRCRAFT WIRELESS || - || - || 0 || 1 || -
-|-
-| ^^^^^^^^ || 10000003_PBS-00.odg || - || - || A || - || -
-|-
-| ^^^^^^^^ || 10000003_PBS-00.pdf || - || - || A || - || -
-|-
-| ^^^^^^^^ || 10000003_WI-00.odt || - || - || A || - || -
-|-
-| ^^^^^^^^ || 10000003_WI-00.pdf || - || - || A || - || -
-|-
-| 20000001 || IND,830UH,AIRCRAFT WIRELESS || 0 || 0 || 0 || 0 || - 
-|-
-| ^^^^^^^^ || 20000001_WI-00.odt || A || S || - || - || -
-|-
-| ^^^^^^^^ || 20000001_WI-00.pdf || A || S || - || - || -
-|-
-| ^^^^^^^^ || 20000001_WI-00_graphics.odg || A || - || - || - || -
-|-
-| ^^^^^^^^ || 20000001_WI-01.odt || - || A || - || - || -
-|-
-| ^^^^^^^^ || 20000001_WI-01.pdf || - || A || - || - || -
-|-
-| 20000002 || PCB,AIRCRAFT WIRELESS || 0 || 1 || 1 || 1 || -
-|-
-| ^^^^^^^^ || 20000002_CAM-00.pdf || A || S || - || - || -
-|-
-| ^^^^^^^^ || 20000002_CAM-00.zip || A || S || - || - || -
-|-
-| ^^^^^^^^ || 20000002_CAM-01.pdf || - || A || - || - || -
-|-
-| ^^^^^^^^ || 20000002_CAM-01.zip || - || A || - || - || -
-|-
-| ^^^^^^^^ || 20000002_MA-00.odg || - || A || - || - || -
-|-
-| ^^^^^^^^ || 20000002_MA-00.pdf || - || A || - || - || -
-|-
-| ^^^^^^^^ || 20000002_QUO-00-APC-2004-12-23.pdf || A || - || - || - || -
-|-
-| 20000003 || PCA,AIRCRAFT WIRELESS || 0 || 1 || 1 || 2 || -
-|-
-| ^^^^^^^^ || 20000003_ASSY-00.odg || - || A || - || S || -
-|-
-| ^^^^^^^^ || 20000003_ASSY-00.pdf || - || A || - || S || -
-|-
-| ^^^^^^^^ || 20000003_ASSY-01.odg || - || - || - || A || -
-|-
-| ^^^^^^^^ || 20000003_ASSY-01.pdf || - || - || - || A || -
-|-
-| ^^^^^^^^ || 20000003_DSN-00.zip || A || S || - || - || -
-|-
-| ^^^^^^^^ || 20000003_DSN-01.zip || - || A || - || - || -
-|-
-| ^^^^^^^^ || 20000003_SCH-00.pdf || A || S || - || - || -
-|-
-| ^^^^^^^^ || 20000003_SCH-01.pdf || - || A || - || - || -
-|-
-| ^^^^^^^^ || 20000003_WI-00.odt || - || A || - || S || -
-|-
-| ^^^^^^^^ || 20000003_WI-00.pdf || - || A || - || S || -
-|-
-| ^^^^^^^^ || 20000003_WI-01.odt || - || - || - || A || -
-|-
-| ^^^^^^^^ || 20000003_WI-01.pdf || - || - || - || A || -
-|-
-| 50000001 || DOC,USER,AIRCRAFT WIRELESS || 0 || 0 || 1 || 1 || -
-|-
-| ^^^^^^^^ || 50000001_DSN-00.odt || A || - || S || - || -
-|-
-| ^^^^^^^^ || 50000001_DSN-00.pdf || A || - || S || - || -
-|-
-| ^^^^^^^^ || 50000001_DSN-01.odt || - || - || A || - || -
-|-
-| ^^^^^^^^ || 50000001_DSN-01.pdf || - || - || A || - || -
-|-
-| ^^^^^^^^ || 50000001_DSN-01-graphics.zip || - || - || A || - || -
-|-
-| 80000001 || BOX,IP54,4.74X3.13X2.17IN,ALUM,BLK,SCREWS || - || - || 0 || 0 || -
-|-
-| ^^^^^^^^ || Hammond-1590T.dwg || - || - || A || - || -
-|-
-| ^^^^^^^^ || Hammond-1590T.pdf || - || - || A || - || -
-|-
-| ^^^^^^^^ || Hammond-9c2pg42-43.pdf || - || - || A || - || -
-|-
-| 80000002 || STANDOFF,HEX,4-40,0.75IN,NYLON || - || - || 0 || - || -
-|-
-| ^^^^^^^^ || Keystone-M55-prod31.pdf || - || - || A || - || -
-|-
-| 80000003 || SCREW,MACHINE,PHIL,4-40X1/4,SS || - || - || 0 || 0 || -
-|-
-| ^^^^^^^^ || Machinepancombo.pdf || - || - || A || - || -
-|-
-| 80000004 || WASHER,FLAT,4-40 || - || - || 0 || 0 || -
-|-
-| ^^^^^^^^ || TYCO-ENG_CD_5205820_O.pdf || - || - || A || - || -
-|-
-| 80000005 || BOX,SHIPPING,5X4X2,CARDBOARD,WHITE || - || - || 0 || 0 || -
-|-
-| ^^^^^^^^ || IS-435.PDF || - || - || A || - || -
-|-
-| ^^^^^^^^ || MSDS-MS-4040.pdf || - || - || A || - || -
-|-
-| ^^^^^^^^ || Quote-ULINE-S-463.pdf || - || - || A || - || -
-|-
-| ^^^^^^^^ || ULINE-S463.pdf || - || - || A || - || -
-|-
-| 80000006 || STANDOFF,HEX,4-40,0.5IN,ALUM || - || - || - || 0 || -
-|-
-| ^^^^^^^^ || Keystone-M55-prod31.pdf || - || - || - || A || -
-|-
-| 80000007 || WASHER,LOCK,#4,INTERNAL TOOTH || - || - || 0 || 0 || -
-|-
-| ^^^^^^^^ || INT LWZ 004.jpg || - || - || A || - || -
-|-
-| 90000001 || WIRE,MAGNET,38AWG,POLY || 0 || 0 || 0 || 0 || -
-|-
-| ^^^^^^^^ || Belden-8085.pdf || A || - || - || - || -
-|-
-| 90000002 || MAG,FERRITE ROD,1/4IN X 4IN,MATL=61 || 0 || 0 || 0 || 0 || -
-|-
-| ^^^^^^^^ || CWS-ByteMark-2009-12-04.pdf || A || - || - || - || -
-|-
-| ^^^^^^^^ || CWS-ByteMark-ferrite-appnote.pdf || A || - || - || - || -
-|-
-| ^^^^^^^^ || CWS-ByteMark-ferrite-datasheet.pdf || A || - || - || - || -
-|-
-| 90000003 || TAPE,ELECTRICAL,3/4IN,BLUE,VINYL || 0 || 0 || 0 || 0 || -
-|-
-| ^^^^^^^^ || MSDS-Scotch-Vinyl-Electrical-Tape-2007-01-05.pdf || A || - || - || - || -
-|-
-| ^^^^^^^^ || Scotch-Vinyl-Electrical-Tape.pdf || A || - || - || - || -
-|-
-| 90000004 || CONN,PHONE,F,MONO,PCB,3.5MM || 0 || 0 || 0 || 0 || -
-|-
-| ^^^^^^^^ || DS-CUI-MJ-3536NG.pdf || A || - || - || - || -
-|-
-| 90000005 || CAPV,150-230PF,TOP ADJUST,PCB || 0 || 0 || 0 || 0 || -
-|-
-| ^^^^^^^^ || Sprague-Goodman-GM-Series.pdf || A || - || - || - || -
-|-
-| 90000006 || DIO,SIG,GERM,0A95,AXIAL,D0-7,GLASS || 0 || 0 || 0 || 0 || -
-|-
-| ^^^^^^^^ || Magnatec-OA95.pdf || A || - || - || - || -
-|-
-| 90000007 || CAP,ELEC,10UF,16V,20%,RADIAL,ROHS || 0 || 0 || 0 || 0 || -
-|-
-| ^^^^^^^^ || Panasonic-RadLead-KS.pdf || A || - || - || - || -
-|-
-| 90000008 || CAP,CER,33PF,100V,10%,RADIAL,ROHS || 0 || 0 || 0 || 0 || -
-|-
-| ^^^^^^^^ || AVX-Radial-SkyCap.pdf || A || - || - || - || -
-|-
-| 90000009 || CAP,CER,3300PF,100V,10%,RADIAL,ROHS || 0 || 0 || 0 || 0 || -
-|-
-| ^^^^^^^^ || Kemet-Ceramic.pdf || A || - || - || - || -
-|-
-| 90000010 || RES,AXIAL,2.0M,0.4W,1%,MF,ROHS || 0 || 0 || 0 || 0 || -
-|-
-| ^^^^^^^^ || Vishay-5063JD-Spacemiser.pdf || A || - || - || - || -
-|-
-| 90000011 || RES,AXIAL,5.6M,0.4W,1%,MF,ROHS || 0 || 0 || 0 || 0 || -
-|-
-| ^^^^^^^^ || Vishay-5063JD-Spacemiser.pdf || A || - || - || - || -
-|-
-| 90000012 || EARPH,MONO,HI-Z,3.5MM || 0 || 0 || 0 || 0 || -
-|-
-| ^^^^^^^^ || Maplin-crystal-earph-LB25C.pdf || A || - || - || - || -
-|-
-| 90000013 || WIRE,SOLID,18AWG,WHITE,POLY || 0 || 0 || - || - || -
-|-
-| ^^^^^^^^ || BICC-General-Carol-Hookup-Wire.pdf || A || - || - || - || -
-|-
-| 90000014 || CONN,BINDING POST BANANA,INSUL,GRN || - || - || 0 || 0 || -
-|-
-| ^^^^^^^^ || 1110104001.pdf || - || - || A || - || -
-|-
-| 90000015 || CONN,BINDING POST BANANA,INSUL,YEL || - || - || 0 || 0 || -
-|-
-| ^^^^^^^^ || 1110107001.pdf || - || - || A || - || -
-|-
-| 90000016 || CONN,RING,16-22AWG,#4,RED || - || - || 0 || 0 || -
-|-
-| ^^^^^^^^ || ENG_CD_330648_F1.pdf || - || - || A || - || -
-|-
-| 90000017 || WIRE,STRANDED,16AWG,GREEN,POLY || - || - || 0 || 0 || -
-|-
-| ^^^^^^^^ || Hookup.pdf || - || - || A || - || -
-|-
-| 90000018 || WIRE,STRANDED,16AWG,YELLOW,POLY || - || - || 0 || 0 || -
-|-
-| ^^^^^^^^ || Hookup.pdf || - || - || A || - || -
-|}
+ Part Numbers
+ ========================================
+ 
+ Documents
+ ========================================
+ >f+++++++++ 20000001/20000001_WI-01.odt
+ >f+++++++++ 20000001/20000001_WI-01.pdf
+ >f+++++++++ 20000002/20000002_CAM-01.pdf
+ >f+++++++++ 20000002/20000002_CAM-01.zip
+ >f+++++++++ 20000002/20000002_MA-00.odg
+ >f+++++++++ 20000002/20000002_MA-00.pdf
+ >f+++++++++ 20000003/20000003_ASSY-00.odg
+ >f+++++++++ 20000003/20000003_ASSY-00.pdf
+ >f+++++++++ 20000003/20000003_DSN-01.zip
+ >f+++++++++ 20000003/20000003_SCH-01.pdf
+ >f+++++++++ 20000003/20000003_WI-00.odt
+ >f+++++++++ 20000003/20000003_WI-00.pdf
+
+=== Iteration 3 Product Release ===
+
+ Part Numbers
+ ========================================
+ --- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:50.705701801 -0700
+ +++ /home/maestro/scc/csv/pv_pn_details_sort.csv        2015-01-21 11:24:51.424707616 -0700
+ @@ -1,8 +1,16 @@
+  10000001,"ASSY,AIRCRAFT WIRELESS",
+ +10000002,"ENCL,AIRCRAFT WIRELESS",
+ +10000003,"ASSY,MKTG,AIRCRAFT WIRELESS",
+  20000001,"IND,830UH,AIRCRAFT WIRELESS",
+  20000002,"PCB,AIRCRAFT WIRELESS",
+  20000003,"PCA,AIRCRAFT WIRELESS",
+  50000001,"DOC,USER,AIRCRAFT WIRELESS",
+ +80000001,"BOX,IP54,4.74X3.13X2.17"",ALUM,BLK,SCREWS",
+ +80000002,"STANDOFF,HEX,4-40,0.75""L,NYLON",
+ +80000003,"SCREW,MACHINE,PHIL,4-40X1/4,SS",
+ +80000004,"WASHER,FLAT,4-40",
+ +80000005,"BOX,SHIPPING,5X4X2,CARDBOARD,WHITE",
+ +80000007,"WASHER,LOCK,#4,INTERNAL TOOTH",
+  90000001,"WIRE,MAGNET,38AWG,POLY",
+  90000002,"MAG,FERRITE ROD,1/4IN X 4IN,MATL=61",
+  90000003,"TAPE,ELECTRICAL,3/4"",BLUE,VINYL",
+ @@ -16,4 +24,9 @@
+  90000011,"RES,AXIAL,5.6M,0.4W,1%,MF,ROHS",
+  90000012,"EARPH,MONO,HI-Z,3.5MM",
+  90000013,"WIRE,SOLID,18AWG,WHITE,POLY",
+ +90000014,"CONN,BINDING POST BANANA,INSUL,GRN",
+ +90000015,"CONN,BINDING POST BANANA,INSUL,YEL",
+ +90000016,"CONN,RING,16-22AWG,#4,RED",
+ +90000017,"WIRE,STRANDED,16AWG,GREEN,POLY",
+ +90000018,"WIRE,STRANDED,16AWG,YELLOW,POLY",
+ 
+ Documents
+ ========================================
+ >f+++++++++ 10000001/10000001_ASSY-00.odg
+ >f+++++++++ 10000001/10000001_ASSY-00.pdf
+ >f+++++++++ 10000001/10000001_PBS-01.odg
+ >f+++++++++ 10000001/10000001_PBS-01.pdf
+ >f+++++++++ 10000001/10000001_WI-01.odt
+ >f+++++++++ 10000001/10000001_WI-01.pdf
+ >f+++++++++ 10000002/10000002_ART-00.odg
+ >f+++++++++ 10000002/10000002_ART-00.pdf
+ >f+++++++++ 10000002/10000002_FAB-00.odg
+ >f+++++++++ 10000002/10000002_FAB-00.pdf
+ >f+++++++++ 10000003/10000003_PBS-00.odg
+ >f+++++++++ 10000003/10000003_PBS-00.pdf
+ >f+++++++++ 10000003/10000003_WI-00.odt
+ >f+++++++++ 10000003/10000003_WI-00.pdf
+ >f+++++++++ 50000001/50000001_DSN-01-graphics.zip
+ >f+++++++++ 50000001/50000001_DSN-01.odt
+ >f+++++++++ 50000001/50000001_DSN-01.pdf
+ >f+++++++++ 80000001/Hammond-1590T.dwg
+ >f+++++++++ 80000001/Hammond-1590T.pdf
+ >f+++++++++ 80000001/Hammond-9c2pg42-43.pdf
+ >f+++++++++ 80000002/Keystone-M55-prod31.pdf
+ >f+++++++++ 80000003/Machinepancombo.pdf
+ >f+++++++++ 80000004/TYCO-ENG_CD_5205820_O.pdf
+ >f+++++++++ 80000005/IS-435.PDF
+ >f+++++++++ 80000005/MSDS-MS-4040.pdf
+ >f+++++++++ 80000005/Quote-ULINE-S-463.pdf
+ >f+++++++++ 80000005/ULINE-S463.pdf
+ >f+++++++++ 80000007/INT LWZ 004.jpg
+ >f+++++++++ 90000014/1110104001.pdf
+ >f+++++++++ 90000015/1110107001.pdf
+ >f+++++++++ 90000016/ENG_CD_330648_F1.pdf
+ >f+++++++++ 90000017/Hookup.pdf
+ >f+++++++++ 90000018/Hookup.pdf
+
+=== Iteration 4 Manufacturing Improvements ===
+
+ Part Numbers
+ ========================================
+ --- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:52.211713979 -0700
+ +++ /home/maestro/scc/csv/pv_pn_details_sort.csv        2015-01-21 11:24:52.767718478 -0700
+ @@ -10,6 +10,7 @@
+  80000003,"SCREW,MACHINE,PHIL,4-40X1/4,SS",
+  80000004,"WASHER,FLAT,4-40",
+  80000005,"BOX,SHIPPING,5X4X2,CARDBOARD,WHITE",
+ +80000006,"STANDOFF,HEX,4-40,0.5""L,ALUM",
+  80000007,"WASHER,LOCK,#4,INTERNAL TOOTH",
+  90000001,"WIRE,MAGNET,38AWG,POLY",
+  90000002,"MAG,FERRITE ROD,1/4IN X 4IN,MATL=61",
+ 
+ Documents
+ ========================================
+ >f+++++++++ 10000001/10000001_ASSY-01.odg
+ >f+++++++++ 10000001/10000001_ASSY-01.pdf
+ >f+++++++++ 10000001/10000001_PBS-02.odg
+ >f+++++++++ 10000001/10000001_PBS-02.pdf
+ >f+++++++++ 10000001/10000001_WI-02.odt
+ >f+++++++++ 10000001/10000001_WI-02.pdf
+ >f+++++++++ 10000002/10000002_ART-01.odg
+ >f+++++++++ 10000002/10000002_ART-01.pdf
+ >f+++++++++ 10000002/10000002_FAB-01.odg
+ >f+++++++++ 10000002/10000002_FAB-01.pdf
+ >f+++++++++ 10000003/10000003_PBS-01.odg
+ >f+++++++++ 10000003/10000003_PBS-01.pdf
+ >f+++++++++ 20000003/20000003_ASSY-01.odg
+ >f+++++++++ 20000003/20000003_ASSY-01.pdf
+ >f+++++++++ 20000003/20000003_WI-01.odt
+ >f+++++++++ 20000003/20000003_WI-01.pdf
+ >f+++++++++ 80000006/Keystone-M55-prod31.pdf
+
+=== Iteration 5 Field Service Support ===
+
+ Part Numbers
+ ========================================
+ --- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:53.652725636 -0700
+ +++ /home/maestro/scc/csv/pv_pn_details_sort.csv        2015-01-21 11:24:54.381731532 -0700
+ @@ -5,6 +5,7 @@
+  20000002,"PCB,AIRCRAFT WIRELESS",
+  20000003,"PCA,AIRCRAFT WIRELESS",
+  50000001,"DOC,USER,AIRCRAFT WIRELESS",
+ +60000001,"ASSY,FIELD SPARES,AIRCRAFT WIRELESS",
+  80000001,"BOX,IP54,4.74X3.13X2.17"",ALUM,BLK,SCREWS",
+  80000002,"STANDOFF,HEX,4-40,0.75""L,NYLON",
+  80000003,"SCREW,MACHINE,PHIL,4-40X1/4,SS",
+ 
+ Documents
+ ========================================
+ >f+++++++++ 60000001/60000001_PBS-00.odg
+ >f+++++++++ 60000001/60000001_PBS-00.pdf
+ >f+++++++++ 60000001/60000001_WI-00.odt
+ >f+++++++++ 60000001/60000001_WI-00.pdf
+
 
 == Part Identification (Part Number and Title) ==
 Each part is assigned a unique number and descriptive title for references. A part can be revised to correct defects or enhance functionality, but a revised part must remain backwards compatible - otherwise a new part (i.e. a new part number) should be created. A part also has a revision level (sometimes called the ''version''), which identifies a specific stable design state of the part. 
