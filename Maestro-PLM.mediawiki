@@ -45,29 +45,28 @@ A kit of parts useful for field service was released. The service kit and conten
 
 === Iteration 1 Prototype Release ===
 
+A prototype circuit board and required accessories is created for initial testing.
+
  Part Numbers
  ========================================
- <nowiki>--- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:44.174648991 -0700
- +++ /home/maestro/scc/csv/pv_pn_details_sort.csv        2015-01-21 11:24:44.825654256 -0700
- @@ -1 +1,19 @@</nowiki>
- +10000001,"ASSY,AIRCRAFT WIRELESS",
- +20000001,"IND,830UH,AIRCRAFT WIRELESS",
- +20000002,"PCB,AIRCRAFT WIRELESS",
- +20000003,"PCA,AIRCRAFT WIRELESS",
- +50000001,"DOC,USER,AIRCRAFT WIRELESS",
- +90000001,"WIRE,MAGNET,38AWG,POLY",
- +90000002,"MAG,FERRITE ROD,1/4IN X 4IN,MATL=61",
- +90000003,"TAPE,ELECTRICAL,3/4"",BLUE,VINYL",
- +90000004,"CONN,PHONE,F,MONO,PCB,3.5MM",
- +90000005,"CAPV,150-230PF,TOP ADJUST,PCB",
- +90000006,"DIO,SIG,GERM,0A95,AXIAL,D0-7,GLASS",
- +90000007,"CAP,ELEC,10UF,16V,20%,RADIAL,ROHS",
- +90000008,"CAP,CER,33PF,100V,10%,RADIAL,ROHS",
- +90000009,"CAP,CER,3300PF,100V,10%,RADIAL,ROHS",
- +90000010,"RES,AXIAL,2.0M,0.4W,1%,MF,ROHS",
- +90000011,"RES,AXIAL,5.6M,0.4W,1%,MF,ROHS",
- +90000012,"EARPH,MONO,HI-Z,3.5MM",
- +90000013,"WIRE,SOLID,18AWG,WHITE,POLY",
+ 10000001,"ASSY,AIRCRAFT WIRELESS",
+ 20000001,"IND,830UH,AIRCRAFT WIRELESS",
+ 20000002,"PCB,AIRCRAFT WIRELESS",
+ 20000003,"PCA,AIRCRAFT WIRELESS",
+ 50000001,"DOC,USER,AIRCRAFT WIRELESS",
+ 90000001,"WIRE,MAGNET,38AWG,POLY",
+ 90000002,"MAG,FERRITE ROD,1/4IN X 4IN,MATL=61",
+ 90000003,"TAPE,ELECTRICAL,3/4"",BLUE,VINYL",
+ 90000004,"CONN,PHONE,F,MONO,PCB,3.5MM",
+ 90000005,"CAPV,150-230PF,TOP ADJUST,PCB",
+ 90000006,"DIO,SIG,GERM,0A95,AXIAL,D0-7,GLASS",
+ 90000007,"CAP,ELEC,10UF,16V,20%,RADIAL,ROHS",
+ 90000008,"CAP,CER,33PF,100V,10%,RADIAL,ROHS",
+ 90000009,"CAP,CER,3300PF,100V,10%,RADIAL,ROHS",
+ 90000010,"RES,AXIAL,2.0M,0.4W,1%,MF,ROHS",
+ 90000011,"RES,AXIAL,5.6M,0.4W,1%,MF,ROHS",
+ 90000012,"EARPH,MONO,HI-Z,3.5MM",
+ 90000013,"WIRE,SOLID,18AWG,WHITE,POLY",
  
  Documents
  ========================================
@@ -126,9 +125,6 @@ A kit of parts useful for field service was released. The service kit and conten
 
  Part Numbers
  ========================================
- --- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:50.705701801 -0700
- +++ /home/maestro/scc/csv/pv_pn_details_sort.csv        2015-01-21 11:24:51.424707616 -0700
- @@ -1,8 +1,16 @@
   10000001,"ASSY,AIRCRAFT WIRELESS",
  +10000002,"ENCL,AIRCRAFT WIRELESS",
  +10000003,"ASSY,MKTG,AIRCRAFT WIRELESS",
@@ -195,16 +191,13 @@ A kit of parts useful for field service was released. The service kit and conten
 
  Part Numbers
  ========================================
- --- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:52.211713979 -0700
- +++ /home/maestro/scc/csv/pv_pn_details_sort.csv        2015-01-21 11:24:52.767718478 -0700
- @@ -10,6 +10,7 @@
-  80000003,"SCREW,MACHINE,PHIL,4-40X1/4,SS",
-  80000004,"WASHER,FLAT,4-40",
-  80000005,"BOX,SHIPPING,5X4X2,CARDBOARD,WHITE",
+ 80000003,"SCREW,MACHINE,PHIL,4-40X1/4,SS",
+ 80000004,"WASHER,FLAT,4-40",
+ 80000005,"BOX,SHIPPING,5X4X2,CARDBOARD,WHITE",
  +80000006,"STANDOFF,HEX,4-40,0.5""L,ALUM",
-  80000007,"WASHER,LOCK,#4,INTERNAL TOOTH",
-  90000001,"WIRE,MAGNET,38AWG,POLY",
-  90000002,"MAG,FERRITE ROD,1/4IN X 4IN,MATL=61",
+ 80000007,"WASHER,LOCK,#4,INTERNAL TOOTH",
+ 90000001,"WIRE,MAGNET,38AWG,POLY",
+ 90000002,"MAG,FERRITE ROD,1/4IN X 4IN,MATL=61",
  
  Documents
  ========================================
@@ -230,16 +223,13 @@ A kit of parts useful for field service was released. The service kit and conten
 
  Part Numbers
  ========================================
- --- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:53.652725636 -0700
- +++ /home/maestro/scc/csv/pv_pn_details_sort.csv        2015-01-21 11:24:54.381731532 -0700
- @@ -5,6 +5,7 @@
-  20000002,"PCB,AIRCRAFT WIRELESS",
-  20000003,"PCA,AIRCRAFT WIRELESS",
-  50000001,"DOC,USER,AIRCRAFT WIRELESS",
+ 20000002,"PCB,AIRCRAFT WIRELESS",
+ 20000003,"PCA,AIRCRAFT WIRELESS",
+ 50000001,"DOC,USER,AIRCRAFT WIRELESS",
  +60000001,"ASSY,FIELD SPARES,AIRCRAFT WIRELESS",
-  80000001,"BOX,IP54,4.74X3.13X2.17"",ALUM,BLK,SCREWS",
-  80000002,"STANDOFF,HEX,4-40,0.75""L,NYLON",
-  80000003,"SCREW,MACHINE,PHIL,4-40X1/4,SS",
+ 80000001,"BOX,IP54,4.74X3.13X2.17"",ALUM,BLK,SCREWS",
+ 80000002,"STANDOFF,HEX,4-40,0.75""L,NYLON",
+ 80000003,"SCREW,MACHINE,PHIL,4-40X1/4,SS",
  
  Documents
  ========================================
