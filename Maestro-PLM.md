@@ -1,4 +1,4 @@
-[https://github.com/dalers/maestro/wiki (return to main page)]
+[return to main page](https://github.com/dalers/maestro/wiki)
 
 Maestro Product Lifecycle Management (PLM) is concerned with the parts and assemblies that make up a product, their manufacturing process, and changes made to this information over time.
 
@@ -6,20 +6,13 @@ SCC PLM data follows the development of the ''Aircraft Wireless Receiver''. The 
 
 ## Project Timeline
 
-{|
-|-
-| '''Iteration''' || '''Name''' || '''Date''' || '''Description'''
-|-
-| 1 || Prototype || 2013-01-01 || PCA-level for prototyping (no enclosure)
-|-
-| 2 || PCB Revision || 2013-01-02 || Revised PCB layout
-|-
-| 3 || Product Release || 2013-01-03 || Top-level marketing assembly
-|-
-| 4 || Manufacturing Improvements || 2013-01-04 || Cost and quality improvements
-|-
-| 5 || Field Service Kit || 2013-01-05 || Field service parts kit
-|}
+| Iteration | Name              | Date       | Description                              |
+| --------- | ----------------- | ---------- | ---------------------------------------- |
+| 1         | Prototype         | 2013-01-01 | PCA-level for prototyping (no enclosure) |
+| 2         | PCB Revision      | 2013-01-02 | Revised PCB layout                       |
+| 3         | Product Release   | 2013-01-03 | Top-level marketing assembly             |
+| 4         | Mfg Improvements  | 2013-01-04 | Cost and quality improvements            |
+| 5         | Field Service Kit | 2013-01-05 | Field service parts kit                  |
 
 ### Iteration 1 - Prototype Printed-Circuit-Assembly
 
@@ -108,134 +101,133 @@ The electrical schematic was revised to correct connectivity of the PCB-type ind
 
 The product Parts List was restructured for release of the product, and a new top-level marketing assembly part number was created. An enclosure with hardware was added, the manual and earphone were moved to the marketing assembly, and the stubby antenna was removed and the user manual was updated. 
 
- Part Numbers
- ========================================
- --- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:50.705701801 -0700
- +++ /home/maestro/scc/csv/pv_pn_details_sort.csv        2015-01-21 11:24:51.424707616 -0700
- @@ -1,8 +1,16 @@
-  10000001,"ASSY,AIRCRAFT WIRELESS",
- +10000002,"ENCL,AIRCRAFT WIRELESS",
- +10000003,"ASSY,MKTG,AIRCRAFT WIRELESS",
-  20000001,"IND,830UH,AIRCRAFT WIRELESS",
-  20000002,"PCB,AIRCRAFT WIRELESS",
-  20000003,"PCA,AIRCRAFT WIRELESS",
-  50000001,"DOC,USER,AIRCRAFT WIRELESS",
- +80000001,"BOX,IP54,4.74X3.13X2.17"",ALUM,BLK,SCREWS",
- +80000002,"STANDOFF,HEX,4-40,0.75""L,NYLON",
- +80000003,"SCREW,MACHINE,PHIL,4-40X1/4,SS",
- +80000004,"WASHER,FLAT,4-40",
- +80000005,"BOX,SHIPPING,5X4X2,CARDBOARD,WHITE",
- +80000007,"WASHER,LOCK,#4,INTERNAL TOOTH",
-  90000001,"WIRE,MAGNET,38AWG,POLY",
-  90000002,"MAG,FERRITE ROD,1/4IN X 4IN,MATL=61",
-  90000003,"TAPE,ELECTRICAL,3/4"",BLUE,VINYL",
- @@ -16,4 +24,9 @@
-  90000011,"RES,AXIAL,5.6M,0.4W,1%,MF,ROHS",
-  90000012,"EARPH,MONO,HI-Z,3.5MM",
-  90000013,"WIRE,SOLID,18AWG,WHITE,POLY",
- +90000014,"CONN,BINDING POST BANANA,INSUL,GRN",
- +90000015,"CONN,BINDING POST BANANA,INSUL,YEL",
- +90000016,"CONN,RING,16-22AWG,#4,RED",
- +90000017,"WIRE,STRANDED,16AWG,GREEN,POLY",
- +90000018,"WIRE,STRANDED,16AWG,YELLOW,POLY",
- 
- Documents
- ========================================
- >f+++++++++ 10000001/10000001_ASSY-00.odg
- >f+++++++++ 10000001/10000001_ASSY-00.pdf
- >f+++++++++ 10000001/10000001_PBS-01.odg
- >f+++++++++ 10000001/10000001_PBS-01.pdf
- >f+++++++++ 10000001/10000001_WI-01.odt
- >f+++++++++ 10000001/10000001_WI-01.pdf
- >f+++++++++ 10000002/10000002_ART-00.odg
- >f+++++++++ 10000002/10000002_ART-00.pdf
- >f+++++++++ 10000002/10000002_FAB-00.odg
- >f+++++++++ 10000002/10000002_FAB-00.pdf
- >f+++++++++ 10000003/10000003_PBS-00.odg
- >f+++++++++ 10000003/10000003_PBS-00.pdf
- >f+++++++++ 10000003/10000003_WI-00.odt
- >f+++++++++ 10000003/10000003_WI-00.pdf
- >f+++++++++ 50000001/50000001_DSN-01-graphics.zip
- >f+++++++++ 50000001/50000001_DSN-01.odt
- >f+++++++++ 50000001/50000001_DSN-01.pdf
- >f+++++++++ 80000001/Hammond-1590T.dwg
- >f+++++++++ 80000001/Hammond-1590T.pdf
- >f+++++++++ 80000001/Hammond-9c2pg42-43.pdf
- >f+++++++++ 80000002/Keystone-M55-prod31.pdf
- >f+++++++++ 80000003/Machinepancombo.pdf
- >f+++++++++ 80000004/TYCO-ENG_CD_5205820_O.pdf
- >f+++++++++ 80000005/IS-435.PDF
- >f+++++++++ 80000005/MSDS-MS-4040.pdf
- >f+++++++++ 80000005/Quote-ULINE-S-463.pdf
- >f+++++++++ 80000005/ULINE-S463.pdf
- >f+++++++++ 80000007/INT LWZ 004.jpg
- >f+++++++++ 90000014/1110104001.pdf
- >f+++++++++ 90000015/1110107001.pdf
- >f+++++++++ 90000016/ENG_CD_330648_F1.pdf
- >f+++++++++ 90000017/Hookup.pdf
- >f+++++++++ 90000018/Hookup.pdf
+    Part Numbers
+    ========================================
+    --- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:50.705701801 -0700
+    +++ /home/maestro/scc/csv/pv_pn_details_sort.csv        2015-01-21 11:24:51.424707616 -0700
+    @@ -1,8 +1,16 @@
+     10000001,"ASSY,AIRCRAFT WIRELESS",
+    +10000002,"ENCL,AIRCRAFT WIRELESS",
+    +10000003,"ASSY,MKTG,AIRCRAFT WIRELESS",
+     20000001,"IND,830UH,AIRCRAFT WIRELESS",
+     20000002,"PCB,AIRCRAFT WIRELESS",
+     20000003,"PCA,AIRCRAFT WIRELESS",
+     50000001,"DOC,USER,AIRCRAFT WIRELESS",
+    +80000001,"BOX,IP54,4.74X3.13X2.17"",ALUM,BLK,SCREWS",
+    +80000002,"STANDOFF,HEX,4-40,0.75""L,NYLON",
+    +80000003,"SCREW,MACHINE,PHIL,4-40X1/4,SS",
+    +80000004,"WASHER,FLAT,4-40",
+    +80000005,"BOX,SHIPPING,5X4X2,CARDBOARD,WHITE",
+    +80000007,"WASHER,LOCK,#4,INTERNAL TOOTH",
+     90000001,"WIRE,MAGNET,38AWG,POLY",
+     90000002,"MAG,FERRITE ROD,1/4IN X 4IN,MATL=61",
+     90000003,"TAPE,ELECTRICAL,3/4"",BLUE,VINYL",
+    @@ -16,4 +24,9 @@
+     90000011,"RES,AXIAL,5.6M,0.4W,1%,MF,ROHS",
+     90000012,"EARPH,MONO,HI-Z,3.5MM",
+     90000013,"WIRE,SOLID,18AWG,WHITE,POLY",
+    +90000014,"CONN,BINDING POST BANANA,INSUL,GRN",
+    +90000015,"CONN,BINDING POST BANANA,INSUL,YEL",
+    +90000016,"CONN,RING,16-22AWG,#4,RED",
+    +90000017,"WIRE,STRANDED,16AWG,GREEN,POLY",
+    +90000018,"WIRE,STRANDED,16AWG,YELLOW,POLY",
+    
+    Documents
+    ========================================
+    >f+++++++++ 10000001/10000001_ASSY-00.odg
+    >f+++++++++ 10000001/10000001_ASSY-00.pdf
+    >f+++++++++ 10000001/10000001_PBS-01.odg
+    >f+++++++++ 10000001/10000001_PBS-01.pdf
+    >f+++++++++ 10000001/10000001_WI-01.odt
+    >f+++++++++ 10000001/10000001_WI-01.pdf
+    >f+++++++++ 10000002/10000002_ART-00.odg
+    >f+++++++++ 10000002/10000002_ART-00.pdf
+    >f+++++++++ 10000002/10000002_FAB-00.odg
+    >f+++++++++ 10000002/10000002_FAB-00.pdf
+    >f+++++++++ 10000003/10000003_PBS-00.odg
+    >f+++++++++ 10000003/10000003_PBS-00.pdf
+    >f+++++++++ 10000003/10000003_WI-00.odt
+    >f+++++++++ 10000003/10000003_WI-00.pdf
+    >f+++++++++ 50000001/50000001_DSN-01-graphics.zip
+    >f+++++++++ 50000001/50000001_DSN-01.odt
+    >f+++++++++ 50000001/50000001_DSN-01.pdf
+    >f+++++++++ 80000001/Hammond-1590T.dwg
+    >f+++++++++ 80000001/Hammond-1590T.pdf
+    >f+++++++++ 80000001/Hammond-9c2pg42-43.pdf
+    >f+++++++++ 80000002/Keystone-M55-prod31.pdf
+    >f+++++++++ 80000003/Machinepancombo.pdf
+    >f+++++++++ 80000004/TYCO-ENG_CD_5205820_O.pdf
+    >f+++++++++ 80000005/IS-435.PDF
+    >f+++++++++ 80000005/MSDS-MS-4040.pdf
+    >f+++++++++ 80000005/Quote-ULINE-S-463.pdf
+    >f+++++++++ 80000005/ULINE-S463.pdf
+    >f+++++++++ 80000007/INT LWZ 004.jpg
+    >f+++++++++ 90000014/1110104001.pdf
+    >f+++++++++ 90000015/1110107001.pdf
+    >f+++++++++ 90000016/ENG_CD_330648_F1.pdf
+    >f+++++++++ 90000017/Hookup.pdf
+    >f+++++++++ 90000018/Hookup.pdf
 
 ### Iteration 4 - Cost and Quality Improvements
 
 To aid assembly and test, the circuit board orientation in the enclosure was inverted (mounting copper-side up now instead of component-side up), allowing direct access to circuit board components and off-board wiring while mounted in the enclosure. The location of the holes in the enclosure base and lid were adjusted for the new circuit board orientation, and the enclosure artwork modified accordingly. To document the changes, the PCA assembly diagram and work instruction were updated for the tuning capacitor being mounted on the opposite side of the PCB, and the enclosure-level assembly diagram and work instruction were updated for PCA mounting change (orientation and new shorter standoffs).
 
- Part Numbers
- ========================================
- --- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:52.211713979 -0700
- +++ /home/maestro/scc/csv/pv_pn_details_sort.csv        2015-01-21 11:24:52.767718478 -0700
- @@ -10,6 +10,7 @@
-  80000003,"SCREW,MACHINE,PHIL,4-40X1/4,SS",
-  80000004,"WASHER,FLAT,4-40",
-  80000005,"BOX,SHIPPING,5X4X2,CARDBOARD,WHITE",
- +80000006,"STANDOFF,HEX,4-40,0.5""L,ALUM",
-  80000007,"WASHER,LOCK,#4,INTERNAL TOOTH",
-  90000001,"WIRE,MAGNET,38AWG,POLY",
-  90000002,"MAG,FERRITE ROD,1/4IN X 4IN,MATL=61",
- 
- Documents
- ========================================
- >f+++++++++ 10000001/10000001_ASSY-01.odg
- >f+++++++++ 10000001/10000001_ASSY-01.pdf
- >f+++++++++ 10000001/10000001_PBS-02.odg
- >f+++++++++ 10000001/10000001_PBS-02.pdf
- >f+++++++++ 10000001/10000001_WI-02.odt
- >f+++++++++ 10000001/10000001_WI-02.pdf
- >f+++++++++ 10000002/10000002_ART-01.odg
- >f+++++++++ 10000002/10000002_ART-01.pdf
- >f+++++++++ 10000002/10000002_FAB-01.odg
- >f+++++++++ 10000002/10000002_FAB-01.pdf
- >f+++++++++ 10000003/10000003_PBS-01.odg
- >f+++++++++ 10000003/10000003_PBS-01.pdf
- >f+++++++++ 20000003/20000003_ASSY-01.odg
- >f+++++++++ 20000003/20000003_ASSY-01.pdf
- >f+++++++++ 20000003/20000003_WI-01.odt
- >f+++++++++ 20000003/20000003_WI-01.pdf
- >f+++++++++ 80000006/Keystone-M55-prod31.pdf
+    Part Numbers
+    ========================================
+    --- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:52.211713979 -0700
+    +++ /home/maestro/scc/csv/pv_pn_details_sort.csv        2015-01-21 11:24:52.767718478 -0700
+    @@ -10,6 +10,7 @@
+     80000003,"SCREW,MACHINE,PHIL,4-40X1/4,SS",
+     80000004,"WASHER,FLAT,4-40",
+     80000005,"BOX,SHIPPING,5X4X2,CARDBOARD,WHITE",
+    +80000006,"STANDOFF,HEX,4-40,0.5""L,ALUM",
+     80000007,"WASHER,LOCK,#4,INTERNAL TOOTH",
+     90000001,"WIRE,MAGNET,38AWG,POLY",
+     90000002,"MAG,FERRITE ROD,1/4IN X 4IN,MATL=61",
+    
+    Documents
+    ========================================
+    >f+++++++++ 10000001/10000001_ASSY-01.odg
+    >f+++++++++ 10000001/10000001_ASSY-01.pdf
+    >f+++++++++ 10000001/10000001_PBS-02.odg
+    >f+++++++++ 10000001/10000001_PBS-02.pdf
+    >f+++++++++ 10000001/10000001_WI-02.odt
+    >f+++++++++ 10000001/10000001_WI-02.pdf
+    >f+++++++++ 10000002/10000002_ART-01.odg
+    >f+++++++++ 10000002/10000002_ART-01.pdf
+    >f+++++++++ 10000002/10000002_FAB-01.odg
+    >f+++++++++ 10000002/10000002_FAB-01.pdf
+    >f+++++++++ 10000003/10000003_PBS-01.odg
+    >f+++++++++ 10000003/10000003_PBS-01.pdf
+    >f+++++++++ 20000003/20000003_ASSY-01.odg
+    >f+++++++++ 20000003/20000003_ASSY-01.pdf
+    >f+++++++++ 20000003/20000003_WI-01.odt
+    >f+++++++++ 20000003/20000003_WI-01.pdf
+    >f+++++++++ 80000006/Keystone-M55-prod31.pdf
 
 ### Iteration 5 - Field Service Kit
 
 A kit of parts useful for field service was released. The service kit and contents was created in response to requests from field service technicians to provide more effective and efficient field service.
 
- Part Numbers
- ========================================
- --- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:53.652725636 -0700
- +++ /home/maestro/scc/csv/pv_pn_details_sort.csv        2015-01-21 11:24:54.381731532 -0700
- @@ -5,6 +5,7 @@
-  20000002,"PCB,AIRCRAFT WIRELESS",
-  20000003,"PCA,AIRCRAFT WIRELESS",
-  50000001,"DOC,USER,AIRCRAFT WIRELESS",
- +60000001,"ASSY,FIELD SPARES,AIRCRAFT WIRELESS",
-  80000001,"BOX,IP54,4.74X3.13X2.17"",ALUM,BLK,SCREWS",
-  80000002,"STANDOFF,HEX,4-40,0.75""L,NYLON",
-  80000003,"SCREW,MACHINE,PHIL,4-40X1/4,SS",
- 
- Documents
- ========================================
- >f+++++++++ 60000001/60000001_PBS-00.odg
- >f+++++++++ 60000001/60000001_PBS-00.pdf
- >f+++++++++ 60000001/60000001_WI-00.odt
- >f+++++++++ 60000001/60000001_WI-00.pdf
-
+    Part Numbers
+    ========================================
+    --- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:53.652725636 -0700
+    +++ /home/maestro/scc/csv/pv_pn_details_sort.csv        2015-01-21 11:24:54.381731532 -0700
+    @@ -5,6 +5,7 @@
+     20000002,"PCB,AIRCRAFT WIRELESS",
+     20000003,"PCA,AIRCRAFT WIRELESS",
+     50000001,"DOC,USER,AIRCRAFT WIRELESS",
+    +60000001,"ASSY,FIELD SPARES,AIRCRAFT WIRELESS",
+     80000001,"BOX,IP54,4.74X3.13X2.17"",ALUM,BLK,SCREWS",
+     80000002,"STANDOFF,HEX,4-40,0.75""L,NYLON",
+     80000003,"SCREW,MACHINE,PHIL,4-40X1/4,SS",
+    
+    Documents
+    ========================================
+    >f+++++++++ 60000001/60000001_PBS-00.odg
+    >f+++++++++ 60000001/60000001_PBS-00.pdf
+    >f+++++++++ 60000001/60000001_WI-00.odt
+    >f+++++++++ 60000001/60000001_WI-00.pdf
 
 ## Part Identification (Part Number and Title)
 Each part is assigned a unique number and descriptive title for references. A part can be revised to correct defects or enhance functionality, but a revised part must remain backwards compatible - otherwise a new part (i.e. a new part number) should be created. A part also has a revision level (sometimes called the ''version''), which identifies a specific stable design state of the part. 
@@ -244,43 +236,26 @@ Each part is assigned a unique number and descriptive title for references. A pa
 
 An SCC part number is an 8-digit numeric value, the first digit signifies a category, called the ''Part Class'', and is assigned according to the following table. The following 7 digits are sequentially assigned for each class as parts are defined, starting with 1 (e.g. 10000001, 20000001, etc.).
 
-{| border=1
-|- bgcolor=grey
-!  1st Digit !! Class !! Description
-|-
-| 0 || - || Not defined.
-|-
-| 1 || Mechanical Custom || Custom mechanical part.
-|-
-| 2 || Electronic Custom || Custom electronic or electrical part.
-|-
-| 3 || Software || Software files managed as a part, e.g. a desktop application. Software files that support a physical part, such as a hex file loaded onto a PCA during manufacturing, are identified with the part number of the supported part.
-|-
-| 4 || Chemical || Chemical products, typically used in the manufacturing process.
-|-
-| 5 || Document || Documents that are managed as a part, e.g. a user's manual. Documents that support a physical part, such as a work instruction, are identified with the part number of the supported part. 
-|-
-| 6 || Field Repair Kit || Collection of typical parts required for field maintenance.
-|-
-| 7 || - || Not defined.
-|-
-| 8 || Mechanical COTS || COTS mechanical part.
-|-
-| 9 || Electronic COTS || Electronic or electrical COTS part.
-|}
+|  Class | Name              | Description
+| ------ | ----------------- | -------------------------------
+| 0      |                   | Not defined.
+| 1      | Mechanical Custom | Custom mechanical part.
+| 2      | Electronic Custom | Custom electronic or electrical part.
+| 3      | Software          | Software files managed as a part, e.g. a desktop application. Software files that support a physical part, such as a hex file loaded onto a PCA during manufacturing, are identified with the part number of the supported part.
+| 4      | Chemical          | Chemical products, typically used in the manufacturing process.
+| 5      | Document          | Documents that are managed as a part, e.g. a user's manual. Documents that support a physical part, such as a work instruction, are identified with the part number of the supported part. 
+| 6      | Field Repair Kit  | Collection of typical parts required for field maintenance.
+| 7      |                   | Not defined.
+| 8      | Mechanical COTS   | COTS mechanical part.
+| 9      | Electronic COTS   | Electronic or electrical COTS part.
 
 Examples:
 
-{| border=1
-|- bgcolor=grey
-! Part Number !! Class
-|-
-| 10245632 || Mechanical Custom 
-|-
-| 21234567 || Electronic Custom
-|-
-| 81234567 || Mechanical COTS
-|}
+| Part Number | Class
+| ----------- | -----------------------
+| 10245632    | Mechanical Custom 
+| 21234567    | Electronic Custom
+| 81234567    | Mechanical COTS
 
 ### Revision Level
 
@@ -294,22 +269,14 @@ An SCC part name is determined by referring to the SCC Part Naming Standard.
 
 Parts are members of a stock class, which is used for managing and reporting on stock on hand. Although not directly related to product data, the stock class helps to understand the impact of making a change to product data.
 
-{| border=1
-|- bgcolor=grey
-!  Code !! Stock Class !! Definition
-|-
-| FIN   || Final Assembly || aka Catalog
-|-
-| SUB   || Sub-Assembly || aka Assembly
-|-
-| DET   || Detail || aka Made-From
-|-
-| BOF   || Bought-Out-Finished || aka COTS
-|-
-| HDWR  || Hardware || aka Shop Supplies
-|-
-| RAW   || RAW || in same condition as received
-|}
+|  Code | Stock Class         | Definition
+| ----- | ------------------- | -------------------------
+| FIN   | Final Assembly      | aka Catalog
+| SUB   | Sub-Assembly        | aka Assembly
+| DET   | Detail              | aka Made-From
+| BOF   | Bought-Out-Finished | aka COTS
+| HDWR  | Hardware            | aka Shop Supplies
+| RAW   | RAW                 | in same condition as received
 
 ## Supporting Documents
 It is not often not enough to know a part number to understand the part. Often there are supporting documents, such as fabrication and assembly drawings, test procedures, and CAD/CAM files to name a few.
