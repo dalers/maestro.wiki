@@ -284,54 +284,30 @@ It is not often not enough to know a part number to understand the part. Often t
 ### Document Type
 Documents are categorized by type to simplify management. When submitting a document to Maestro, the type will be selected from the following table:
 
-{| border=1
-|- bgcolor=grey
-! Code !! Type !! Description
-|-
-| APP || Application Note || Document describing application, use, and/or operation of an item.
-|-
-| ART || Artwork || Artwork file used in the fabrication of an item (E.g. chassis silkscreen artwork, display bezel artwork, etc.).
-|-
-| ASSY || Assembly Drawing || Mechanical assembly drawing used for reference in manufacturing or assembly process.
-|-
-| CAM || CAM Files || Data file or files for the Computer Aided Manufacturing (CAM) of a part. For PCB manufacturing, typically a ZIP-format archive containing Gerber-format files, a photo-aperture specification file, a drill specification file, and a text readme file, and sometimes also accompanied by a PCB master drawing and SMT manufacturing files.
-|-
-| DOC || Ad Hoc Document || Document not having an applicable specific category.
-|-
-| DS || Data Sheet || Vendor or manufacturer data sheet for a bought-out-finished item.
-|-
-| DSN || Design Archive || Native-format application design file (e.g. *.DWG, *.SCH, *.PCB) or ZIP-format archive containing multiple related design files.
-|-
-| ECO || Engineering Change Order || Description and approval document for a product data change.
-|-
-| FAB || Fabrication Drawing || Reference drawing for mechanical fabrication of a custom item.
-|-
-| MA || Master Drawing || Typically in reference to printed circuit board fabrication and specifies mechanical features of the board, including layer stackup, and also includes specifications for the manufacturing process and acceptance criteria for the finished product.
-|-
-| MSDS || Material Safety Data Sheet || Material Safety Data Sheet (or equivalent) for a  a bought-out-finished item.
-|-
-| PBS || Product Breakdown Structure || Diagram illustrating how a product is constructed using a hierarchical tree structure.
-|-
-| PRJP || Project Plan || Guiding document for the execution and management of a product development project, including product requirements, schedule, business case analysis, etc. (optionally multiple documents in a ZIP-format archive file)
-|-
-| QSF || Quality System Form || A template document which when completed or annotated becomes a QSR (quality system record).
-|-
-| QSP || Quality System Procedure || A procedure referenced in the SCC QSM, but of sufficient complexity to warrant management in the DMS instead of the Knowledge Base.
-|-
-| QSR || Quality System Record || A document or data '''demonstrating''' compliance with a QSP (quality system procedure) or WI (work instruction). A QSR may be a completed QSF (quality system form), but can also be an ad hoc record as directed by the QSP or WI, or even a copy of a log book entry.
-|-
-| QUO || Quotation || Estimated price for item or process. Provides an example at the time the item was released in anticipation of possible future reference. No attempt is made to keep the quote current.
-|-
-| SCH || Schematic Drawing || Symbolic electrical connectivity drawing. Note that a schematic is associated with the PCA (assembly level), as the schematic shows the connectivity of the components in the assembly.
-|-
-| SW || Software File || Source code or binary software application program file or hardware description file.
-|-
-| TDN || Temporary Deviation Notice || Description and approval for a informal change to product document set, similar in function to an ECO but temporarily in effect and without any changes to product documentation. Most often used to accommodate temporary minor issues affecting a manufacturing process currently underway. If the change described by the TDN has significant risk, an ECO should be used instead and the change fully documented.
-|-
-| TST || Test Procedure || A manufacturing test procedure including pass/fail criteria. In very simple cases, the manufacturing test procedure may be incorporated into a Work Instruction. In complex cases, there may be multiple test procedures, and may include design verification test procedures, and automated test program files.
-|-
-| WI || Work Instruction || A process description, most often for manufacturing, assembly, test or inspection of a item. May include a simple Test Procedure and pass/fail criteria.
-|}
+| Code | Type | Description
+| ---- | ---- | ------------------------------------------------
+| APP | Application Note | Document describing application, use, and/or operation of an item.
+| ART | Artwork | Artwork file used in the fabrication of an item (E.g. chassis silkscreen artwork, display bezel artwork, etc.).
+| ASSY | Assembly Drawing | Mechanical assembly drawing used for reference in manufacturing or assembly process.
+| CAM | CAM Files | Data file or files for the Computer Aided Manufacturing (CAM) of a part. For PCB manufacturing, typically a ZIP-format archive containing Gerber-format files, a photo-aperture specification file, a drill specification file, and a text readme file, and sometimes also accompanied by a PCB master drawing and SMT manufacturing files.
+| DOC | Ad Hoc Document | Document not having an applicable specific category.
+| DS | Data Sheet | Vendor or manufacturer data sheet for a bought-out-finished item.
+| DSN | Design Archive | Native-format application design file (e.g. *.DWG, *.SCH, *.PCB) or ZIP-format archive containing multiple related design files.
+| ECO | Engineering Change Order | Description and approval document for a product data change.
+| FAB | Fabrication Drawing | Reference drawing for mechanical fabrication of a custom item.
+| MA | Master Drawing | Typically in reference to printed circuit board fabrication and specifies mechanical features of the board, including layer stackup, and also includes specifications for the manufacturing process and acceptance criteria for the finished product.
+| MSDS | Material Safety Data Sheet | Material Safety Data Sheet (or equivalent) for a  a bought-out-finished item.
+| PBS | Product Breakdown Structure | Diagram illustrating how a product is constructed using a hierarchical tree structure.
+| PRJP | Project Plan | Guiding document for the execution and management of a product development project, including product requirements, schedule, business case analysis, etc. (optionally multiple documents in a ZIP-format archive file)
+| QSF | Quality System Form | A template document which when completed or annotated becomes a QSR (quality system record).
+| QSP | Quality System Procedure | A procedure referenced in the SCC QSM, but of sufficient complexity to warrant management in the DMS instead of the Knowledge Base.
+| QSR | Quality System Record | A document or data '''demonstrating''' compliance with a QSP (quality system procedure) or WI (work instruction). A QSR may be a completed QSF (quality system form), but can also be an ad hoc record as directed by the QSP or WI, or even a copy of a log book entry.
+| QUO | Quotation | Estimated price for item or process. Provides an example at the time the item was released in anticipation of possible future reference. No attempt is made to keep the quote current.
+| SCH | Schematic Drawing | Symbolic electrical connectivity drawing. Note that a schematic is associated with the PCA (assembly level), as the schematic shows the connectivity of the components in the assembly.
+| SW | Software File | Source code or binary software application program file or hardware description file.
+| TDN | Temporary Deviation Notice | Description and approval for a informal change to product document set, similar in function to an ECO but temporarily in effect and without any changes to product documentation. Most often used to accommodate temporary minor issues affecting a manufacturing process currently underway. If the change described by the TDN has significant risk, an ECO should be used instead and the change fully documented.
+| TST | Test Procedure | A manufacturing test procedure including pass/fail criteria. In very simple cases, the manufacturing test procedure may be incorporated into a Work Instruction. In complex cases, there may be multiple test procedures, and may include design verification test procedures, and automated test program files.
+| WI | Work Instruction | A process description, most often for manufacturing, assembly, test or inspection of a item. May include a simple Test Procedure and pass/fail criteria.
 
 ### Document Filename
 The filename for a document submitted to Maestro is arbitrary, but the following conventions are recommended for clarity.
@@ -356,18 +332,12 @@ Syntax:
 
 Examples:
 
-{| border=1
-|- bgcolor=grey
-! Filename !! Interpretation
-|-
-| 20000001_WI-01.odt || Work instruction revision 01 for part 20000001
-|-
-| 20000002_QUO-00-APC-2010-02-02.pdf || Quote from vendor APC for part 20000002, provided 2010-02-02
-|-
-| 90000001_DSN-00.odt || Design file version 00 for part 90000001 in ODT format 
-|-
-| 90000001_DSN-00.pdf || Design file version 00 for part 90000001 in PDF format
-|}
+| Filename | Interpretation
+| -------- | ---------------
+| 20000001_WI-01.odt | Work instruction revision 01 for part 20000001
+| 20000002_QUO-00-APC-2010-02-02.pdf | Quote from vendor APC for part 20000002, provided 2010-02-02
+| 90000001_DSN-00.odt | Design file version 00 for part 90000001 in ODT format 
+| 90000001_DSN-00.pdf | Design file version 00 for part 90000001 in PDF format
 
 '''COTS Parts'''
 
@@ -382,18 +352,12 @@ Syntax:
 
 Examples:
 
-{| border=1
-|- bgcolor=grey
-! Filename !! Interpretation
-|-
-| Hammond-9c2pg42-43.pdf || Hammond datasheet for model 9c2, page 43-43 in catalogue
-|-
-| Keystone-M55-prod31.pdf || Keystone datasheet for product M55
-|-
-| Belden-8085.pdf || Belden datasheet for product 8085
-|-
-| Scotch-Vinyl-Electrical-Tape.pdf || Scotch-brand datasheet for vinyl electrical tape
-|}
+| Filename                | Interpretation
+| ----------------------- | -------------------------
+| Hammond-9c2pg42-43.pdf  | Hammond datasheet for model 9c2, page 43-43 in catalogue
+| Keystone-M55-prod31.pdf | Keystone datasheet for product M55
+| Belden-8085.pdf         | Belden datasheet for product 8085
+| Scotch-Vinyl-Electrical-Tape.pdf | Scotch-brand datasheet for vinyl electrical tape
 
 ## Part Sources
 
@@ -486,32 +450,17 @@ Reports are any regular information being reported on, and may be a live dashboa
 
 ## Glossary
 
-{| border=1
-|+ Definitions
-|- bgcolor=grey
-! Common !! Long Term !! Description
-|-
-| Controlled Data || - || Data in Maestro is controlled, meaning any changes are made following a formal process with logging and auditing capability.
-|-
-| COTS || Commercial-off-the-shelf ||  Means the item is generally available in the market as a standard product, and can be readily purchased from a reseller or direct from its manufacturer.
-|-
-| Current Data || - || Current data is uncontrolled data with no history being brought into Maestro for control. Compared to controlled data, current data is "new" (not yet in Maestro), "modified" (changes to data already controlled), or "old" (already controlled and unchanged).
-|-
-| Iteration || - || A stable product data state or baseline. A part iterates when critical product data has changed, such as when the parts on a parent part's Parts List are changed.
-|-
-| OEM || Original Equipment Manufacturer || The original manufacturer of an item. Distinguishes a vendor or value-added reseller from the manufacturer of an item
-|-
-| Part || - || An design element in the hierarchical product structure. A part may be composed of one or more child parts, or may itself be a child of a parent part. 
-|-
-| PBS || Product Breakdown Structure || A diagram which provides a clear and unambiguous statement of how the product is constructed in an exhaustive, hierarchical tree structure arranged in whole-part relationship. A PBS is similar to a work breakdown structure (WBS) diagram, but includes only the physical architecture of a product.
-|-
-| PCA || Printed Circuit Assembly || An assembly consisting of a printed circuit board (aka printed wiring board) with mounted or soldered components.
-|-
-| PCB || Printed Circuit Board || A bare printed circuit board (aka printed wiring board), with no mounted or attached components.
-|-
-| PN || Part Number || A unique identifier for a part. SCC part numbers are entirely numeric, but some companies may use alpha-numeric part numbers, or even fully alphabetic part numbers
-|-
-| Rev || Revision Level || An arbitrary identifier assigned by the originator or author to a stable part or document state (e.g. Revision 0, 1, 1A, 1B, 2).
-|-
-| Release || - || A release is the act of publishing product data at an arbitrary stable point, tagged for common reference using a unique "Rev" identifier. A release can be for a single part, or a complete complete hierarchical assembly can be released, including any child parts not already released. A part should be ''Released'' when information about the part must be formally shared with others (e.g. for purchasing or manufacturing). Releasing a part may include a formal review and approval process. 
-|}
+| Common | Long Term | Description
+| ------ | --------- | ---------------------------------------
+| Controlled Data | - | Data in Maestro is controlled, meaning any changes are made following a formal process with logging and auditing capability.
+| COTS | Commercial-off-the-shelf |  Means the item is generally available in the market as a standard product, and can be readily purchased from a reseller or direct from its manufacturer.
+| Current Data | - | Current data is uncontrolled data with no history being brought into Maestro for control. Compared to controlled data, current data is "new" (not yet in Maestro), "modified" (changes to data already controlled), or "old" (already controlled and unchanged).
+| Iteration | - | A stable product data state or baseline. A part iterates when critical product data has changed, such as when the parts on a parent part's Parts List are changed.
+| OEM | Original Equipment Manufacturer | The original manufacturer of an item. Distinguishes a vendor or value-added reseller from the manufacturer of an item
+| Part | - | An design element in the hierarchical product structure. A part may be composed of one or more child parts, or may itself be a child of a parent part. 
+| PBS | Product Breakdown Structure | A diagram which provides a clear and unambiguous statement of how the product is constructed in an exhaustive, hierarchical tree structure arranged in whole-part relationship. A PBS is similar to a work breakdown structure (WBS) diagram, but includes only the physical architecture of a product.
+| PCA | Printed Circuit Assembly | An assembly consisting of a printed circuit board (aka printed wiring board) with mounted or soldered components.
+| PCB | Printed Circuit Board | A bare printed circuit board (aka printed wiring board), with no mounted or attached components.
+| PN | Part Number | A unique identifier for a part. SCC part numbers are entirely numeric, but some companies may use alpha-numeric part numbers, or even fully alphabetic part numbers
+| Rev | Revision Level | An arbitrary identifier assigned by the originator or author to a stable part or document state (e.g. Revision 0, 1, 1A, 1B, 2).
+| Release | - | A release is the act of publishing product data at an arbitrary stable point, tagged for common reference using a unique "Rev" identifier. A release can be for a single part, or a complete complete hierarchical assembly can be released, including any child parts not already released. A part should be ''Released'' when information about the part must be formally shared with others (e.g. for purchasing or manufacturing). Releasing a part may include a formal review and approval process. 
