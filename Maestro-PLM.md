@@ -4,7 +4,7 @@ Maestro Product Lifecycle Management (PLM) is concerned with the parts and assem
 
 SCC PLM data follows the development of the ''Aircraft Wireless Receiver''. The wireless receives amplitude modulated (AM) signals in the commercial broadcast medium-wave spectrum of 530 kHz – 1710 kHz, and requires no external power.
 
-== Project Timeline ==
+## Project Timeline
 
 {|
 |-
@@ -21,108 +21,92 @@ SCC PLM data follows the development of the ''Aircraft Wireless Receiver''. The 
 | 5 || Field Service Kit || 2013-01-05 || Field service parts kit
 |}
 
-'''Iteration 1 - Prototype Printed-Circuit-Assembly'''
+### Iteration 1 - Prototype Printed-Circuit-Assembly
 
 The 20000004 Rev 00 Parts List was released with child parts and assemblies for building a small number of prototype units. The assembly included an earphone, wire for a stubby antenna and preliminary user manual, but no enclosure. Manufacturing process documentation included a product part breakdown structure diagram, a work instruction for packing beta test units and a work instruction for fabricating PN 20000001, a custom inductor.
 
-'''Iteration 2 - Revised PCB'''
+    Part Numbers
+    ========================================
+    --- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:44.174648991 -0700
+    +++ /home/maestro/scc/csv/pv_pn_details_sort.csv        2015-01-21 11:24:44.825654256 -0700
+    @@ -1 +1,19 @@
+    +10000001,"ASSY,AIRCRAFT WIRELESS",
+    +20000001,"IND,830UH,AIRCRAFT WIRELESS",
+    +20000002,"PCB,AIRCRAFT WIRELESS",
+    +20000003,"PCA,AIRCRAFT WIRELESS",
+    +50000001,"DOC,USER,AIRCRAFT WIRELESS",
+    +90000001,"WIRE,MAGNET,38AWG,POLY",
+    +90000002,"MAG,FERRITE ROD,1/4IN X 4IN,MATL=61",
+    +90000003,"TAPE,ELECTRICAL,3/4"",BLUE,VINYL",
+    +90000004,"CONN,PHONE,F,MONO,PCB,3.5MM",
+    +90000005,"CAPV,150-230PF,TOP ADJUST,PCB",
+    +90000006,"DIO,SIG,GERM,0A95,AXIAL,D0-7,GLASS",
+    +90000007,"CAP,ELEC,10UF,16V,20%,RADIAL,ROHS",
+    +90000008,"CAP,CER,33PF,100V,10%,RADIAL,ROHS",
+    +90000009,"CAP,CER,3300PF,100V,10%,RADIAL,ROHS",
+    +90000010,"RES,AXIAL,2.0M,0.4W,1%,MF,ROHS",
+    +90000011,"RES,AXIAL,5.6M,0.4W,1%,MF,ROHS",
+    +90000012,"EARPH,MONO,HI-Z,3.5MM",
+    +90000013,"WIRE,SOLID,18AWG,WHITE,POLY",
+    
+    Documents
+    ========================================
+    >f+++++++++ 10000001/10000001_PBS-00.odg
+    >f+++++++++ 10000001/10000001_PBS-00.pdf
+    >f+++++++++ 10000001/10000001_WI-00.odt
+    >f+++++++++ 10000001/10000001_WI-00.pdf
+    >f+++++++++ 20000001/20000001_WI-00.odt
+    >f+++++++++ 20000001/20000001_WI-00.pdf
+    >f+++++++++ 20000001/20000001_WI-00_graphics.odg
+    >f+++++++++ 20000002/20000002_CAM-00.pdf
+    >f+++++++++ 20000002/20000002_CAM-00.zip
+    >f+++++++++ 20000002/20000002_QUO-00-APC-2004-12-23.pdf
+    >f+++++++++ 20000003/20000003_DSN-00.zip
+    >f+++++++++ 20000003/20000003_SCH-00.pdf
+    >f+++++++++ 50000001/50000001_DSN-00.odt
+    >f+++++++++ 50000001/50000001_DSN-00.pdf
+    >f+++++++++ 90000001/Belden-8085.pdf
+    >f+++++++++ 90000002/CWS-ByteMark-2009-12-04.pdf
+    >f+++++++++ 90000002/CWS-ByteMark-ferrite-appnote.pdf
+    >f+++++++++ 90000002/CWS-ByteMark-ferrite-datasheet.pdf
+    >f+++++++++ 90000003/MSDS-Scotch-Vinyl-Electrical-Tape-2007-01-05.pdf
+    >f+++++++++ 90000003/Scotch-Vinyl-Electrical-Tape.pdf
+    >f+++++++++ 90000004/DS-CUI-MJ-3536NG.pdf
+    >f+++++++++ 90000005/Sprague-Goodman-GM-Series.pdf
+    >f+++++++++ 90000006/Magnatec-OA95.pdf
+    >f+++++++++ 90000007/Panasonic-RadLead-KS.pdf
+    >f+++++++++ 90000008/AVX-Radial-SkyCap.pdf
+    >f+++++++++ 90000009/Kemet-Ceramic.pdf
+    >f+++++++++ 90000010/Vishay-5063JD-Spacemiser.pdf
+    >f+++++++++ 90000011/Vishay-5063JD-Spacemiser.pdf
+    >f+++++++++ 90000012/Maplin-crystal-earph-LB25C.pdf
+    >f+++++++++ 90000013/BICC-General-Carol-Hookup-Wire.pdf
+
+### Iteration 2 - Revised PCB
 
 The electrical schematic was revised to correct connectivity of the PCB-type inductor, the PCB design was revised to correct the inductor layout, and new PCB CAM files were generated. The mechanical dimensions of the PCB were also corrected, a Master Drawing for the PCB was created, and an assembly drawing and work instruction were created for assembly of the circuit board. In addition, the work instruction for the custom inductor PN 20000001 was updated with format changes. The rev level of the PN 20000001 was not changed, as no changes were made to the part (i.e. fit, form and function of the inductor were not affected by the work instruction change).
 
-'''Iteration 3 - Top-level Marketing Assembly (product release)'''
+    Part Numbers
+    ========================================
+    
+    Documents
+    ========================================
+    >f+++++++++ 20000001/20000001_WI-01.odt
+    >f+++++++++ 20000001/20000001_WI-01.pdf
+    >f+++++++++ 20000002/20000002_CAM-01.pdf
+    >f+++++++++ 20000002/20000002_CAM-01.zip
+    >f+++++++++ 20000002/20000002_MA-00.odg
+    >f+++++++++ 20000002/20000002_MA-00.pdf
+    >f+++++++++ 20000003/20000003_ASSY-00.odg
+    >f+++++++++ 20000003/20000003_ASSY-00.pdf
+    >f+++++++++ 20000003/20000003_DSN-01.zip
+    >f+++++++++ 20000003/20000003_SCH-01.pdf
+    >f+++++++++ 20000003/20000003_WI-00.odt
+    >f+++++++++ 20000003/20000003_WI-00.pdf
+
+### Iteration 3 - Top-level Marketing Assembly (product release)
 
 The product Parts List was restructured for release of the product, and a new top-level marketing assembly part number was created. An enclosure with hardware was added, the manual and earphone were moved to the marketing assembly, and the stubby antenna was removed and the user manual was updated. 
-
-'''Iteration 4 - Cost and Quality Improvements'''
-
-To aid assembly and test, the circuit board orientation in the enclosure was inverted (mounting copper-side up now instead of component-side up), allowing direct access to circuit board components and off-board wiring while mounted in the enclosure. The location of the holes in the enclosure base and lid were adjusted for the new circuit board orientation, and the enclosure artwork modified accordingly. To document the changes, the PCA assembly diagram and work instruction were updated for the tuning capacitor being mounted on the opposite side of the PCB, and the enclosure-level assembly diagram and work instruction were updated for PCA mounting change (orientation and new shorter standoffs).
-
-'''Iteration 5 - Field Service Kit'''
-
-A kit of parts useful for field service was released. The service kit and contents was created in response to requests from field service technicians to provide more effective and efficient field service.
-
-== Change Reports by by Iteration ==
-
-=== Iteration 1 Prototype Release ===
-
- Part Numbers
- ========================================
- --- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:44.174648991 -0700
- +++ /home/maestro/scc/csv/pv_pn_details_sort.csv        2015-01-21 11:24:44.825654256 -0700
- @@ -1 +1,19 @@
- +10000001,"ASSY,AIRCRAFT WIRELESS",
- +20000001,"IND,830UH,AIRCRAFT WIRELESS",
- +20000002,"PCB,AIRCRAFT WIRELESS",
- +20000003,"PCA,AIRCRAFT WIRELESS",
- +50000001,"DOC,USER,AIRCRAFT WIRELESS",
- +90000001,"WIRE,MAGNET,38AWG,POLY",
- +90000002,"MAG,FERRITE ROD,1/4IN X 4IN,MATL=61",
- +90000003,"TAPE,ELECTRICAL,3/4"",BLUE,VINYL",
- +90000004,"CONN,PHONE,F,MONO,PCB,3.5MM",
- +90000005,"CAPV,150-230PF,TOP ADJUST,PCB",
- +90000006,"DIO,SIG,GERM,0A95,AXIAL,D0-7,GLASS",
- +90000007,"CAP,ELEC,10UF,16V,20%,RADIAL,ROHS",
- +90000008,"CAP,CER,33PF,100V,10%,RADIAL,ROHS",
- +90000009,"CAP,CER,3300PF,100V,10%,RADIAL,ROHS",
- +90000010,"RES,AXIAL,2.0M,0.4W,1%,MF,ROHS",
- +90000011,"RES,AXIAL,5.6M,0.4W,1%,MF,ROHS",
- +90000012,"EARPH,MONO,HI-Z,3.5MM",
- +90000013,"WIRE,SOLID,18AWG,WHITE,POLY",
- 
- Documents
- ========================================
- >f+++++++++ 10000001/10000001_PBS-00.odg
- >f+++++++++ 10000001/10000001_PBS-00.pdf
- >f+++++++++ 10000001/10000001_WI-00.odt
- >f+++++++++ 10000001/10000001_WI-00.pdf
- >f+++++++++ 20000001/20000001_WI-00.odt
- >f+++++++++ 20000001/20000001_WI-00.pdf
- >f+++++++++ 20000001/20000001_WI-00_graphics.odg
- >f+++++++++ 20000002/20000002_CAM-00.pdf
- >f+++++++++ 20000002/20000002_CAM-00.zip
- >f+++++++++ 20000002/20000002_QUO-00-APC-2004-12-23.pdf
- >f+++++++++ 20000003/20000003_DSN-00.zip
- >f+++++++++ 20000003/20000003_SCH-00.pdf
- >f+++++++++ 50000001/50000001_DSN-00.odt
- >f+++++++++ 50000001/50000001_DSN-00.pdf
- >f+++++++++ 90000001/Belden-8085.pdf
- >f+++++++++ 90000002/CWS-ByteMark-2009-12-04.pdf
- >f+++++++++ 90000002/CWS-ByteMark-ferrite-appnote.pdf
- >f+++++++++ 90000002/CWS-ByteMark-ferrite-datasheet.pdf
- >f+++++++++ 90000003/MSDS-Scotch-Vinyl-Electrical-Tape-2007-01-05.pdf
- >f+++++++++ 90000003/Scotch-Vinyl-Electrical-Tape.pdf
- >f+++++++++ 90000004/DS-CUI-MJ-3536NG.pdf
- >f+++++++++ 90000005/Sprague-Goodman-GM-Series.pdf
- >f+++++++++ 90000006/Magnatec-OA95.pdf
- >f+++++++++ 90000007/Panasonic-RadLead-KS.pdf
- >f+++++++++ 90000008/AVX-Radial-SkyCap.pdf
- >f+++++++++ 90000009/Kemet-Ceramic.pdf
- >f+++++++++ 90000010/Vishay-5063JD-Spacemiser.pdf
- >f+++++++++ 90000011/Vishay-5063JD-Spacemiser.pdf
- >f+++++++++ 90000012/Maplin-crystal-earph-LB25C.pdf
- >f+++++++++ 90000013/BICC-General-Carol-Hookup-Wire.pdf
-
-=== Iteration 2 Revised PCA ===
-
- Part Numbers
- ========================================
- 
- Documents
- ========================================
- >f+++++++++ 20000001/20000001_WI-01.odt
- >f+++++++++ 20000001/20000001_WI-01.pdf
- >f+++++++++ 20000002/20000002_CAM-01.pdf
- >f+++++++++ 20000002/20000002_CAM-01.zip
- >f+++++++++ 20000002/20000002_MA-00.odg
- >f+++++++++ 20000002/20000002_MA-00.pdf
- >f+++++++++ 20000003/20000003_ASSY-00.odg
- >f+++++++++ 20000003/20000003_ASSY-00.pdf
- >f+++++++++ 20000003/20000003_DSN-01.zip
- >f+++++++++ 20000003/20000003_SCH-01.pdf
- >f+++++++++ 20000003/20000003_WI-00.odt
- >f+++++++++ 20000003/20000003_WI-00.pdf
-
-=== Iteration 3 Product Release ===
 
  Part Numbers
  ========================================
@@ -191,7 +175,9 @@ A kit of parts useful for field service was released. The service kit and conten
  >f+++++++++ 90000017/Hookup.pdf
  >f+++++++++ 90000018/Hookup.pdf
 
-=== Iteration 4 Manufacturing Improvements ===
+### Iteration 4 - Cost and Quality Improvements
+
+To aid assembly and test, the circuit board orientation in the enclosure was inverted (mounting copper-side up now instead of component-side up), allowing direct access to circuit board components and off-board wiring while mounted in the enclosure. The location of the holes in the enclosure base and lid were adjusted for the new circuit board orientation, and the enclosure artwork modified accordingly. To document the changes, the PCA assembly diagram and work instruction were updated for the tuning capacitor being mounted on the opposite side of the PCB, and the enclosure-level assembly diagram and work instruction were updated for PCA mounting change (orientation and new shorter standoffs).
 
  Part Numbers
  ========================================
@@ -226,7 +212,9 @@ A kit of parts useful for field service was released. The service kit and conten
  >f+++++++++ 20000003/20000003_WI-01.pdf
  >f+++++++++ 80000006/Keystone-M55-prod31.pdf
 
-=== Iteration 5 Field Service Support ===
+### Iteration 5 - Field Service Kit
+
+A kit of parts useful for field service was released. The service kit and contents was created in response to requests from field service technicians to provide more effective and efficient field service.
 
  Part Numbers
  ========================================
@@ -249,10 +237,10 @@ A kit of parts useful for field service was released. The service kit and conten
  >f+++++++++ 60000001/60000001_WI-00.pdf
 
 
-== Part Identification (Part Number and Title) ==
+## Part Identification (Part Number and Title)
 Each part is assigned a unique number and descriptive title for references. A part can be revised to correct defects or enhance functionality, but a revised part must remain backwards compatible - otherwise a new part (i.e. a new part number) should be created. A part also has a revision level (sometimes called the ''version''), which identifies a specific stable design state of the part. 
 
-'''Part Number'''
+### Part Number
 
 An SCC part number is an 8-digit numeric value, the first digit signifies a category, called the ''Part Class'', and is assigned according to the following table. The following 7 digits are sequentially assigned for each class as parts are defined, starting with 1 (e.g. 10000001, 20000001, etc.).
 
@@ -294,15 +282,15 @@ Examples:
 | 81234567 || Mechanical COTS
 |}
 
-'''Revision Level'''
+### Revision Level
 
 When a part is first ''released'' (generally meaning made available for others to review, procure, manufacture, etc.), it is assigned revision level "0" (zero). Should it be desired to modify the part (e.g. to correct a unforeseen design defect, improve quality or reduce cost), the modification should be done in a way that the part remains backwards compatible (meaning the revised part can replace the un-revised part in any parent assembly) and the revision level of the part is incremented (i.e., if before the part was modified it had revision level "3", the part after modification will be revision level "4"). If the revised part would not be backwards compatible, it should be assigned a new part number.
 
-'''Part Title'''
+### Part Title
 
 An SCC part name is determined by referring to the SCC Part Naming Standard.
 
-== Stock Class ==
+## Stock Class 
 
 Parts are members of a stock class, which is used for managing and reporting on stock on hand. Although not directly related to product data, the stock class helps to understand the impact of making a change to product data.
 
@@ -323,10 +311,10 @@ Parts are members of a stock class, which is used for managing and reporting on 
 | RAW   || RAW || in same condition as received
 |}
 
-== Supporting Documents ==
+## Supporting Documents
 It is not often not enough to know a part number to understand the part. Often there are supporting documents, such as fabrication and assembly drawings, test procedures, and CAD/CAM files to name a few.
 
-=== Document Type ===
+### Document Type
 Documents are categorized by type to simplify management. When submitting a document to Maestro, the type will be selected from the following table:
 
 {| border=1
@@ -378,7 +366,7 @@ Documents are categorized by type to simplify management. When submitting a docu
 | WI || Work Instruction || A process description, most often for manufacturing, assembly, test or inspection of a item. May include a simple Test Procedure and pass/fail criteria.
 |}
 
-=== Document Filename ===
+### Document Filename
 The filename for a document submitted to Maestro is arbitrary, but the following conventions are recommended for clarity.
 
 '''General Rules'''
@@ -440,12 +428,14 @@ Examples:
 | Scotch-Vinyl-Electrical-Tape.pdf || Scotch-brand datasheet for vinyl electrical tape
 |}
 
-== Part Sources ==
+## Part Sources
+
 Information on the source of a part can be a critical component of product data. In the case of a COTS part, similar parts may be available from more than one manufacturer, and in the case of a custom part, there may be many fabricators capable of producing the desired custom part. However, similar COTS part may not work interchangeably, and only certain fabricators may be capable of producing a custom part of sufficient quality. Even when the source of the part doesn't affect its suitability, recording potential sources at the time of design can dramatically reduce the effort needed later for procurement. 
 
 When the source for a part is considered critical, the designer will include recommended or alternative suppliers in product data (vendor and vendor part number, and/or OEM and OEM part number).
 
-== Iterations and Current Data ==
+## Iterations and Current Data
+
 Part data in Maestro (part documents, parts lists, etc.) is "controlled", meaning that changes to part data are identified, and if warranted a new baseline is created (called an ''Iteration''). Previous iterations can be reviewed, and even reverted to should it be necessary (e.g. should a change be found to be premature or unwarranted).
 
 "Current" data can be brought into Maestro from external systems for control. Current data can be considered "new" (parts not yet in Maestro), "modified" (modifications to a part already in Maestro), or "old" (a part already in Maestro and unchanged in the current data).
@@ -454,7 +444,7 @@ The "Revision Level" of a part is an arbitrary identifier assigned by its origin
 
 A part is "Iterated" when some critical information about the part is modified (such as a mechanical fabrication drawing or the electronics schematic for an assembly). Maestro can automatically detect when the current data has changed, and if the changes involve critical information Maestro will create a new iteration of the part for the changed information. The sequence of iterations for a part can be reviewed, including accessing the information or files associated with each iteration. 
 
-'''Procedure'''
+### Procedure
 
 When loading current data from an external system:
 * Old data is ignored.
@@ -466,7 +456,7 @@ When loading current data from an external system:
 
 Previous iterations are accessible, including previous Parts Lists and File Lists.
 
-'''Design notes'''
+### Design notes
 
 I haven't thought through all the details, but think it will involve something like:
 * each "iteration" of a part will need to be a unique entry in the pv_pn table (i.e. new iteration field needed in pv_pn)
@@ -474,8 +464,8 @@ I haven't thought through all the details, but think it will involve something l
 
 When a document is modified in a Windows share without changing its filename, the document already in maestro will have its filename modified to include a timestamp suffix (this will be done by rsync) and the newest version will keep its filename. If a document has been associated with a part (pv_fil table), the association will continue so long as the file name is not changed. Maestro will provide a document history view which shows the previous (time-stamped) versions of a file associated with a part.
 
-== Detailed Requirements ==
-=== Item Master ===
+## Detailed Requirements
+### Item Master
 * Part number. Any combination of letters, numbers and special characters (e.g. "-", ":"). An appropriate part number can be suggested based on user criteria.
 * Descriptive text fields (2): Title, Detail
 * Part Type, Status, Revision, Date, Unit of Measure (Use-As), By
@@ -484,24 +474,24 @@ When a document is modified in a Windows share without changing its filename, th
 * Reference to associated files or web address (unlimited).
 * Where Used parent listing.
 
-=== Assemblies ===
+### Assemblies
 * A single-level parts list of an assembly can be viewed in a configurable grid, that can be searched, filtered and exported to a CSV file.
 * A complete multi-level parts list of an assembly can be viewed in an assembly tree, individual levels of hierarchy can be expanded or hidden as desired.
 
-=== Vintages ===
+### Vintages
 * A vintage is a virtual parent for a group of compatible assemblies. 
 
-=== Sources (Vendors and Manufacturers) ===
+### Sources (Vendors and Manufacturers)
 * Items are related to a Vendor to control the source for purchasing.
 * Items can also be optionally related to a Manufacturer to prevent substitution when a vendor provides similar product from more than one manufacturer, or when a manufacturer's product is available from more than one vendor.
 * Vendor Master data includes contact information, notes, account and terms, web address...
 * Manufacturer Master data includes contact information, notes, web address...
 * Vendor Unit of Measure (Buy-As units).
 
-=== Kit List ===
+### Kit List
 * Lists child items required to build an assembly, child items can themselves be assemblies (i.e. kitting for multi-level assembly).
 
-=== Document Control ===
+### Document Control
 * Categorization. Documents can be associated with one or more part numbers, and categorized according to a customizable list of categories.
 * Centralized Storage Concept. Documents are conceptually stored in a centralized location, simplifying finding and controlling documents.
 * Controlled Access. New documents are visible by default to all users unless access is specifically restricted for reasons of confidentiality. Access may be based on the user's department or level of authority.
@@ -509,25 +499,25 @@ When a document is modified in a Windows share without changing its filename, th
 * Document Category. Documents can be assigned a category from a predefined list.
 * Change Notification. Users are notified by e-mail when a document requires their attention (e.g., review, approval, training certification, etc.). Users can also chose to monitor a document and be notified of any activity.
 
-=== Searching ===
+### Searching
 * Item, Assembly, Vendor and Manufacturer master data can be searched using a variety of criteria.
 * Searches can optionally be saved for personal or global use.
 
-=== Reports ===
+### Reports
 * PDF-type reports can be viewed and/or saved.
 
-=== Notifications ===
+### Notifications
 * Notifications (e.g. email) of product data changes (e.g. new part number, modified work instruction, etc.).
 
-=== Importing and Exporting ===
+### Importing and Exporting
 * Export any view to a CSV delimited ASCII text file.
 
-== Reports ==
+## Reports
 Reports are any regular information being reported on, and may be a live dashboard type of report or a one-off or scheduled email report in PDF format (e.g. every day, first Monday of every month...).
 
 * Number of new part numbers created by month for current/previous year (e.g. bar graph).
 
-== Glossary of Related Terminology ==
+## Glossary
 
 {| border=1
 |+ Definitions
