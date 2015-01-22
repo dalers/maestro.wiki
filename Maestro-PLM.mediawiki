@@ -47,9 +47,9 @@ A kit of parts useful for field service was released. The service kit and conten
 
  Part Numbers
  ========================================
- --- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:44.174648991 -0700
+ <nowiki>--- /home/maestro/scc/csv.old/pv_pn_details_sort.csv    2015-01-21 11:24:44.174648991 -0700
  +++ /home/maestro/scc/csv/pv_pn_details_sort.csv        2015-01-21 11:24:44.825654256 -0700
- @@ -1 +1,19 @@
+ @@ -1 +1,19 @@</nowiki>
  +10000001,"ASSY,AIRCRAFT WIRELESS",
  +20000001,"IND,830UH,AIRCRAFT WIRELESS",
  +20000002,"PCB,AIRCRAFT WIRELESS",
