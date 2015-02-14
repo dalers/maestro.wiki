@@ -2,8 +2,10 @@ Maestro<sup>TM</sup> is a cohesive enterprise model for exploring, evaluating an
 
 The purpose of the Maestro project is to create, as a community, a shared knowledge base of operational practices based on a common data set, based on a philosophy of ''Transparency with Trust''.
 
-This Wiki supplements information in the [https://github.com/dalers/maestro/blob/master/README.md Maestro project README], and the [https://github.com/dalers/maestro/wiki/SCC-QSM Swift Construction Company Quality System Manual].
-
+Quick Links
+* [https://github.com/dalers/maestro/blob/master/README.md Maestro project README]
+* [https://github.com/dalers/maestro/wiki/Guided-tour Maestro Guided Tour]
+* [https://github.com/dalers/maestro/wiki/SCC-QSM Swift Construction Company Quality System Manual]
 
 == Product Lifecycle Management ==
 A Product Lifecycle Management (PLM) system documents a product for purchasing or manufacturing, including part numbers (with sources for commercial parts), parts lists or bills of materials (BOMs), and related documents (user manuals, drawings, CAD files, assembly and test procedures, etc.). PLM also includes change management or revision control, a formal process for making design or other changes. Rigorous PLM is often a requirement in controlled industries.
