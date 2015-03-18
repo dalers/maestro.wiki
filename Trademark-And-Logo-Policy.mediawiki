@@ -2,20 +2,20 @@
 
 == Introduction ==
 === Background Information ===
-The Maestro trademark — i.e. the word "Maestro", whether or not in capitals — is an unregistered trademark of Dale Scott, who allows its use by the Maestro project community to foster the use of the Maestro software. Although you are encouraged to use the Maestro trademark and the official Maestro logo (which is itself a use of the Maestro trademark) for your own purposes, you must first obtain a license. You can either obtain this license automatically, or through a license grant procedure, as further explained below in this policy.
+The Maestro trademarks ("Maestro", "The ERP for Engineers", and "Transparency with Trust"), whether or not in capitals, are unregistered trademarks of Dale Scott, who allows their use by the Maestro project community to foster the use of the Maestro software. Although you are encouraged to use the Maestros trademarks and official Maestro logo (which is itself a use of the Maestro trademark) for your own purposes, you must first obtain a license. You can either obtain this license automatically, or through a license grant procedure, as further explained below in this policy.
 
-This policy therefore first explains whether you receive an automatic license, or whether you need to obtain a license through the license grant procedure. In addition, this policy explains which "rules of use" apply when you use the Maestro trademark (whether you obtained the license automatically, or through the license grant procedure).
+This policy therefore first explains whether you receive an automatic license, or whether you need to obtain a license through the license grant procedure. In addition, this policy explains which "rules of use" apply when you use a Maestro trademark (whether you obtained the license automatically, or through the license grant procedure).
 
-This policy also applies to the official Maestro icon.
+This policy also applies to the official Maestro logo.
 
 === Why This Policy Was Created ===
-This policy was created so that the Maestro trademark would be consistently used. It tries to cover the most typical use cases for the Maestro trademark, and by imposing simple rules, aims to ensure consistent and fair use by everyone.
+This policy was created so that Maestro trademarks would be consistently used. It tries to cover the most typical use cases for a Maestro trademark, and by imposing simple rules, aims to ensure consistent and fair use by everyone.
 
 === Limitations Of This Policy ===
-Do not assume that this policy will answer every question you may have about the use of the Maestro trademark. There will be scenarios where your intended use of the Maestro trademark is not entirely covered by this policy, or where you have doubts as to whether or not a specific rule applies. In all these cases, please pose questions to Dale Scott.
+Do not assume that this policy will answer every question you may have about the use of a Maestro trademark. There will be scenarios where your intended use of a Maestro trademark is not entirely covered by this policy, or where you have doubts as to whether or not a specific rule applies. In all these cases, please pose questions to Dale Scott.
 
 == Automatic License or License Grant Procedure? ==
-This section explains whether you are entitled to an automatic license (in which case you can use the Maestro trademark without having to complete or receive any document), or whether you need to follow the license grant procedure. You will only be entitled to an automatic license when you are in any of the situations described under subsection A below, and not simultaneously in any of the situations described under subsection B below.
+This section explains whether you are entitled to an automatic license (in which case you can use a Maestro trademark without having to complete or receive any document), or whether you need to follow the license grant procedure. You will only be entitled to an automatic license when you are in any of the situations described under subsection A below, and not simultaneously in any of the situations described under subsection B below.
 
 === A. Automatic License ===
 You receive an automatic license when:
@@ -43,7 +43,7 @@ Examples of not "exclusively to foster the Maestro software":
 * An Maestro contributor wants to start a website called "NewToMaestro.com", with helpful tutorials aimed at people new to Maestro. This website contains ads under the form of sponsored links, which would normally exclude the automatic license. However, in good faith any money earned is used to directly to support the Maestro project. Hence, this website can benefit from an automatic license.
 * The New York Maestro user group sells t-shirts with the Maestro trademark to sponsor its functioning. This also qualifies for an automatic license.
 
-2. The Maestro trademark is used in a domain name, title of website, title of a seminar, title of a course or title of a software package that is either exclusively intended to foster the Maestro software, or also mentions your trademark (or your trade name, name of your company, name of your organization, or name of your association).
+2. A Maestro trademark is used in a domain name, title of website, title of a seminar, title of a course or title of a software package that is either exclusively intended to foster the Maestro software, or also mentions your trademark (or your trade name, name of your company, name of your organization, or name of your association).
 
 Example uses for which you receive an automatic license:
 * a course entitled "Acme's Maestro Gold Course" or "Acme's Maestro Certification Course" or "Acme's Learn to Code in Maestro ";
@@ -58,7 +58,7 @@ Example uses for which the license grant procedure must be followed:
 * a commercial website hosted under domain name "commonusesofmaestro.com";
 * a commercial course entitled "Maestro Newbies Course 2012".
 
-3. The Maestro trademark is used in the title of a book, newsletter, video, magazine or similar instructional instrument regarding Maestro that does not suggest an "official link".
+3. A Maestro trademark is used in the title of a book, newsletter, video, magazine or similar instructional instrument regarding Maestro that does not suggest an "official link".
 
 Example titles for which you receive an automatic license:
 * "Maestro ninja secrets: the complete guide", "Monthly Maestro Bits", "Maestro in Depth", "Maestro Step by Step", "John Smith's Maestro 1.5 Installation Guide", "Illustrated Maestro Guide", "More effective ways to use Maestro", "Maestro Screenshot Guided Tour", "Beginning Maestro", "Maestro inside out", "Maestro for network professionals".
@@ -66,7 +66,7 @@ Example titles for which you receive an automatic license:
 Example titles for which the license grant procedure must be followed, because an "official link" may be suggested by the title (see B.1 below):
 * "Maestro 2", "Official Maestro Guide", "The Official Maestro Book".
 
-4. The Maestro trademark is used for the title of a camp or meet-up. Examples:
+4. A Maestro trademark is used for the title of a camp or meet-up. Examples:
 * "Maestro Bootcamp 2009", "Annual Maestro Meeting", "Maestro Gathering New York", "MaestroCamp Antarctica".
 
 Note, however, that the license grant procedure must be used when the Maestro trademark is used in combination with the words "conference", "convention" or "association". See examples below.
@@ -84,7 +84,7 @@ Examples:
 * complaining in a blog about a missing feature in the Maestro software;
 * reporting about a Maestro conference on your personal homepage.
 
-The use of the Maestro trademark as part of the name of a function, procedure, variable name or similar source code component is also considered "nominative fair use" for which no license is required. Examples:
+The use of a Maestro trademark as part of the name of a function, procedure, variable name or similar source code component is also considered "nominative fair use" for which no license is required. Examples:
 * a procedure called maestro_add_link();
 * a constant called MAESTRO_AUTHENTICATED_RID;
 * a variable named $Maestro_tag;
@@ -93,7 +93,7 @@ The use of the Maestro trademark as part of the name of a function, procedure, v
 === B. License Grant Procedure ===
 The license grant procedure must always be followed when you are in one or more of the following situations (even when you would also be in any of the situations under subsection A above).
 
-1. The use of the Maestro trademark suggests an "official link" between your product or service and the Maestro project (the Maestro project and its contributors).
+1. The use of a Maestro trademark suggests an "official link" between your product or service and the Maestro project (the Maestro project and its contributors).
 
 Examples:
 * a domain name "maestroofficialfaq.com";
@@ -101,24 +101,24 @@ Examples:
 * a company called "Maestro Services Inc.";
 * a course entitled "Maestro Exams".''
 
-2. The Maestro trademark is used in combination with the words "conference", "convention" or "association", as well as any translation, abbreviation or variation thereof.
+2. A Maestro trademark is used in combination with the words "conference", "convention" or "association", as well as any translation, abbreviation or variation thereof.
 
 Examples: "maestrocon, "maestroconference", "maestroconvention", "Maestro Conference", "Maestro Convention", "Maestro Association".
 
-3. The Maestro trademark is used as part of another registered trademark.
+3. A Maestro trademark is used as part of another registered trademark.
 
 Example:
 * a trademark "Maestro Plugin Optimizer".
 
-4. The Maestro trademark is used as part of a "maestro.tld" domain name.
+4. A Maestro trademark is used as part of a "maestro.tld" domain name.
 
 Examples: "maestro.com", "maestro.info",",maestro.co.uk".
 
-5. The Maestro trademark is used as part of a domain name that covers either an entire category of products or services that are relevant to the Maestro community, that covers an entire target group of Maestro users or that is otherwise too generic.
+5. A Maestro trademark is used as part of a domain name that covers either an entire category of products or services that are relevant to the Maestro community, that covers an entire target group of Maestro users or that is otherwise too generic.
 
 Examples for which the license grant procedure must be followed: "maestro-design.com", "maestro-themes.co.uk", "maestro-modules.com", "maestro-support.nl", "maestro-hosting.com", "maestro-administrators.co.uk", "maestro-tshirts.com", "maestro-magazine.com", "mobilemaestro.com", "maestro-intranet.com", "maestro-services.com", "maestro-development.co.uk".
 
-6. The Maestro trademark is used in a domain name, title of a website, title of a seminar, title of a course or title of a software package that is not exclusively intended to foster the Maestro software, and this domain name or title does not also mention your trademark (or your trade name, name of your company, name of your organization, or name of your association).
+6. A Maestro trademark is used in a domain name, title of a website, title of a seminar, title of a course or title of a software package that is not exclusively intended to foster the Maestro software, and this domain name or title does not also mention your trademark (or your trade name, name of your company, name of your organization, or name of your association).
 
 Examples:
 * when a "Maestro Course for New Administrators" is organized by a local Maestro community, the license grant procedure does not need to be used — even when a $600 registration fee would be requested — because the money earned is exclusively used to foster the Maestro software;
@@ -126,7 +126,7 @@ Examples:
 * when the same course is organized by a commercial organization, but under the name of "Acme's Maestro Course for New Administrators", the license grant procedure does not need to be used, even when none of the profits earned are used to foster the Maestro software;
 * when a commercial organization "Acme" has a product called "Maestro River" that is not exclusively intended to foster Maestro software, the license grant procedure must be followed;
 
-7. The Maestro trademark is used as part of the name of a company, organization, trade name or association.
+7. A Maestro trademark is used as part of the name of a company, organization, trade name or association.
 
 Examples: a company named "Maestro, Inc.", "Maestro Experts GmbH" or "Maestro Support BV"; "Maestro Hosting LLC"; an organization called "Maestro Peru" or "Maestro User Group Germany".
 
@@ -156,11 +156,11 @@ With respect to a Maestro-related product or service, it will be considered whet
 
 == Rules of Use ==
 
-With the exception of the "nominative fair use" of the Maestro trademark, your use of the Maestro trademark is subject to the following rules (irrespective of whether you followed the license grant procedure or obtained an automatic license):
+With the exception of the "nominative fair use" of a Maestro trademark, your use of a Maestro trademark is subject to the following rules (irrespective of whether you followed the license grant procedure or obtained an automatic license):
 
-1. Any use of the Maestro trademark implies acceptance of this policy.
+1. Any use of a Maestro trademark implies acceptance of this policy.
 
-2. The Maestro trademark cannot be used for illegal, defamatory or humiliating purposes, or any other purpose that may negatively impact the Maestro software.
+2. A Maestro trademark cannot be used for illegal, defamatory or humiliating purposes, or any other purpose that may negatively impact the Maestro software.
 
 Examples:
 * a Maestro fork entitled "A Better Maestro";
@@ -173,7 +173,7 @@ Examples:
 * if your company called "Acme" has a Maestro podcast, clearly refer to it as the "Acme Maestro Podcast", "Maestro Podcast provided by Acme" instead of just "Maestro Podcast"; or
 * if your company called "Acme" has a product or service called "Maestro River," clearly indicate that the "Maestro River is a product (or service) of Acme" so that there can be no confusion about the true source.
 
-4. The Maestro trademark should be accompanied by the following text (or an appropriate translation):
+4. A Maestro trademark should be accompanied by the following text (or an appropriate translation):
 
 * "Maestro is a trademark of Dale Scott."
 
@@ -183,7 +183,7 @@ Examples:
 
 2. Any license granted under this policy can be terminated upon sixty (60) days prior written notice if you breach any provision of this policy. If your breach can be cured (and you have not previously breached this policy), you may be granted forty-five (45) days from the date of notice to cure the breach.
 
-3. All implicit or automatic permissions or licenses to use the Maestro trademark that were granted before the publication of the current version of this policy are revoked after a grace period of six (6) months (calculated as from the date of publication).
+3. All implicit or automatic permissions or licenses to use a Maestro trademark that were granted before the publication of the current version of this policy are revoked after a grace period of six (6) months (calculated as from the date of publication).
 
 4. This policy may be changed at any time. You accept that all licenses accorded under this policy are non-exclusive, non-transferable, non-sub-licensable, revocable at any time, and subject to changes in policy. Hence, changes in this policy may cause permissions to be revoked or made dependent on additional obligations.
 
