@@ -1,3 +1,21 @@
 [https://github.com/dalers/maestro/wiki (return to main page)]
 
-To be completed...
+The SCC follows a sequential project model, which suits the general product development projects undertaken by the SCC.
+
+The sequential project management model is a domain specific model, a recipe book that guides a project through a number of sequential phases, separated by review gates. At each review gate the project stakeholders review the project status and reach agreement on whether the project should be advanced to the next phase, based on completion of deliverables, level of risk, and other relevant factors.
+
+Project Phases and Gates
+
+    Idea -> Product -> Design -> Test -> Pilot -> Termination
+
+Idea - an idea is found to have sufficient merit to justify formal investigation.
+
+Product - the idea is developed into a set of product requirements and specifications, market demand is quantified, a preliminary development project is scoped and costed, and the business justification for the product is refined and documented.
+
+Design - a design is completed meeting the new product requirements. Prototypes are typically produced and tested by the project team to mitigate risk.
+
+Test - prototypes based on the final design are evaluated against the design requirements (verification testing) and against user or customer expectations (validation testing)
+
+Pilot - all processes involved in producing the product and bringing it to market are tested in a controlled environment. Processes evaluated during Pilot include the raw material supply chain, the various production processes, as well as sales and shipping. After the project has passed the Pilot gate, the product is in normal production.
+
+Termination - all processes involved in producing and bringing the product to market are reviewed for impact, and then terminated in a controlled manner. The project team is released and the project closed.
