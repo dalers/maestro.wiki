@@ -49,6 +49,6 @@ Project Management deals with the identification and management of the projects 
 
 [https://github.com/dalers/maestro/wiki/Maestro-Project-Management read more...]
 
----
+== ==
 
 Maestro<sup>TM</sup> is a trademark of [http://www.dalescott.net Dale R. Scott].
