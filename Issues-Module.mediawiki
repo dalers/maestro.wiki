@@ -1,6 +1,7 @@
 [https://github.com/dalers/maestro/wiki (return to main page)]
 
-Issue Management typically follows a lifecycle consisting of the following gates:
+The Maestro Issues module implements the following lifecycle:
+
 * new - the issue is recorded, including identifying the parts or material involved, describing issue symptoms, etc.
 * feedback - the originator is requested to clarify the report by providing additional details
 * acknowledged - the issue report is accepted as valid
