@@ -8,7 +8,7 @@ Quick Links
 == Competencies ==
 A competency is a skill required by a worker in order to perform a certain activity. Regulated industries often prescribe competency requirements to ensure employees posses the necessary skills to perform assigned tasks. The Maestro Competency module works together with the Maestro Part module to manage the set of overall competencies required to execute the various processes related to parts, and with the Maestro People module to check that an employees possesses the required competencies for their assigned activities.
 
-[https://github.com/dalers/maestro/wiki/Maestro-Training-Management read more...]
+[https://github.com/dalers/maestro/wiki/Maestro-Competencies read more...]
 
 == Documents ==
 The Maestro Document module manages documents related to PLM processes (parts, drawings, datasheets, work instructions...) in a controlled environment, and provides visible trusted history. 
