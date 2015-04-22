@@ -15,17 +15,17 @@ The Maestro Document module manages documents related to PLM processes (parts, d
 
 Organizations generally have many documents in addition to those specifically related to PLM, which can also be managed in the Maestro Document module. More generally, the Maestro Document module can also called a ''Knowledge Base''.
 
-[https://github.com/dalers/maestro/wiki/Maestro-Document-Management read more...]
+[https://github.com/dalers/maestro/wiki/Maestro-Documents read more...]
 
 == People ==
 The Maestro People module manages employee information (e.g. contact information, hours and location of work, salary, etc.). The Maestro People module provides a single point of truth for employee information, allowing access to public information while maintaining the confidentiality of non-public information..
 
-[https://github.com/dalers/maestro/wiki/Maestro-HRM read more...]
+[https://github.com/dalers/maestro/wiki/Maestro-People read more...]
 
 == Issues ==
 An Issue is an observation of some generally undesired behavior. The Maestro Issue module provides a structure for recording issues and managing their resolution. An issue management system may also be referred to as a FRACAS (''Failure Reporting and Corrective Action System'') system, and a NCR (''Non-Conformance Reporting'') system. 
 
-[https://github.com/dalers/maestro/wiki/Maestro-Issue-Management read more...]
+[https://github.com/dalers/maestro/wiki/Maestro-Issues read more...]
 
 == Parts ==
 The Maestro Part module implements a Product Lifecycle Management (PLM) system for controlling design specifications (custom parts and commercial-off-the-shelf), their source (vendor and/or OEM manufacturer), parts lists or bills of materials (BOMs), and related documents (user manuals, drawings, CAD files, assembly and test procedures, etc.). The Maestro Part module includes change management processes, conforming to industry best practices and supporting regulatory requirements in controlled industries.
