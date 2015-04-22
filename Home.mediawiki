@@ -23,7 +23,9 @@ The Maestro People module manages employee information (e.g. contact information
 [https://github.com/dalers/maestro/wiki/Maestro-People read more...]
 
 == Issues ==
-An Issue is an observation of some generally undesired behavior. The Maestro Issue module provides a structure for recording issues and managing their resolution. An issue management system may also be referred to as a FRACAS (''Failure Reporting and Corrective Action System'') system, and a NCR (''Non-Conformance Reporting'') system. 
+An Issue is an observation of some generally undesired behavior. The Maestro Issue module provides a structure for recording issues and managing their resolution. The work performed to investigate and resolve an issue is recorded by creating an Activity (perhaps associated with a general-purpose maintenance project).
+
+An issue management system may also be referred to as a FRACAS (''Failure Reporting and Corrective Action System'') system, and a NCR (''Non-Conformance Reporting'') system. 
 
 [https://github.com/dalers/maestro/wiki/Maestro-Issues read more...]
 
