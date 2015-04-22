@@ -6,16 +6,16 @@ The sequential project management model is a domain specific model, a recipe boo
 
 == Project Phases ==
 
-    Idea -> Product -> Design -> Test -> Pilot -> Termination
+    Idea -> Requirements -> Design -> Test -> Pilot -> Termination
 
-* Idea - an idea is found to have sufficient merit to justify formal investigation.
+* Idea - an idea is presented and found to have sufficient merit for further investigation. A preliminary business justification should be included in the Idea phase.
 
-* Product - the idea is developed into a set of product requirements and specifications, market demand is quantified, a preliminary development project is scoped and costed, and the business justification for the product is refined and documented.
+* Requirements - the idea is developed into a specification or set of requirements. A development project is created with costs, and the business justification is refined.
 
-* Design - a design is completed meeting the new product requirements. Prototypes are typically produced and tested by the project team to mitigate risk.
+* Design - a design is completed that meets the decided requirements. Prototypes are typically produced and tested by the development project team.
 
-* Test - prototypes based on the final design are evaluated against the design requirements (verification testing) and against user or customer expectations (validation testing)
+* Test - prototypes are evaluated against the design requirements (verification testing) and customer expectations (validation testing).
 
-* Pilot - all processes involved in producing the product and bringing it to market are tested in a controlled environment. Processes evaluated during Pilot include the raw material supply chain, the various production processes, as well as sales and shipping. After the project has passed the Pilot gate, the product is in normal production.
+* Pilot - all processes involved in producing and bringing the product to market are evaluated and tested. Processes may include the raw material supply chain, manufacturing, sales order entry, shipping, etc. The product is considered to be in full production once it has passed the Pilot phase gate.
 
-* Termination - all processes involved in producing and bringing the product to market are reviewed for impact, and then terminated in a controlled manner. The project team is released and the project closed.
+* Termination - when it is determined the product no longer provides benefit to the organization, all processes involved in the product are reviewed and then terminated in a controlled manner.
