@@ -1,6 +1,6 @@
 [https://github.com/dalers/maestro/wiki (return to main page)]
 
-Stock management is concerned with the use and condition of physical material (and not of "parts", which are the specifications for material, which must be made or bought). When appropriate, stock can be identified by lot even uniquely by serial number. The Maestro Stock module manages stock items identified by lot or serial number, and also the relationships between stock items in a hierarchical assembly.  
+Stock management is concerned with the use and condition of physical material (and not of "parts", which are only the specifications for material, which itself must be made or bought). When appropriate, stock can be identified by lot even uniquely by serial number. The Maestro Stock module manages stock items identified by lot or serial number, and also the relationships between stock items in a hierarchical assembly.  
 
 Maestro includes stock data for the SCC Aircraft Wireless Receiver. Hierarchical serialized records are maintained for each manufactured product, including serialized sub-assemblies.
 
