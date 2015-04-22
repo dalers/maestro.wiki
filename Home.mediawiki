@@ -30,16 +30,16 @@ An Issue is an observation of some generally undesired behavior. The Maestro Iss
 == Parts ==
 The Maestro Part module implements a Product Lifecycle Management (PLM) system for controlling design specifications (custom parts and commercial-off-the-shelf), their source (vendor and/or OEM manufacturer), parts lists or bills of materials (BOMs), and related documents (user manuals, drawings, CAD files, assembly and test procedures, etc.). The Maestro Part module includes change management processes, conforming to industry best practices and supporting regulatory requirements in controlled industries.
 
-[https://github.com/dalers/maestro/wiki/Maestro-PLM read more...]
+[https://github.com/dalers/maestro/wiki/Maestro-Parts read more...]
 
 == Projects ==
 The Maestro Project module provides a framework to identify and manage projects undertaken by an organization. By managing projects more effectively, project goals are reached sooner and at a lower cost.
 
 A project is made up of one or more activities. Each activity has an owner, who has overall responsibility for the execution of the activity, as well as any required resources (e.g. people or equipment).
 
-[https://github.com/dalers/maestro/wiki/Maestro-Project-Management read more...]
+[https://github.com/dalers/maestro/wiki/Maestro-Projects read more...]
 
 == Stock ==
 Stock consistent of physical items, typically associated with a part number, and often also identified with a lot or batch number, or a serial number, a location, and a status (e.g. available for use, destroyed...). The Maestro Stock module manages production and allocation of stock, including test records and other related information.
 
-[https://github.com/dalers/maestro/wiki/Maestro-Material-Management read more...]
+[https://github.com/dalers/maestro/wiki/Maestro-Stock read more...]
