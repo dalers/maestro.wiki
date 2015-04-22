@@ -1,10 +1,14 @@
 [https://github.com/dalers/maestro/wiki (return to main page)]
 
+For Maestro, a project is defined as a related set of activities, each activity is associated with only one project.
+
+== Phased Model ==
+
 The SCC follows a sequential project model, which suits the general product development projects undertaken by the SCC.
 
 The sequential project management model is a domain specific model, a recipe book that guides a project through a number of sequential phases, each followed by a review gate. At each review gate the project stakeholders review the project status and deliberate if the risks are acceptable for advancing the project to the next phase, based on completion of deliverables, level of risk, and other relevant factors.
 
-== Project Phases ==
+=== Project Phases ===
 
     Idea -> Requirements -> Design -> Test -> Pilot -> Termination
 
