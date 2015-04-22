@@ -1,1 +1,1 @@
-Maestro<sup>TM</sup> is a trademark of Dale R. Scott.
+Maestro<sup>TM</sup> is a trademark of [http://www.dalescott.net Dale R. Scott].
