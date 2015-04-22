@@ -43,7 +43,3 @@ A project is made up of one or more activities. Each activity has an owner, who 
 Stock consistent of physical items, typically associated with a part number, and often also identified with a lot or batch number, or a serial number, a location, and a status (e.g. available for use, destroyed...). The Maestro Stock module manages production and allocation of stock, including test records and other related information.
 
 [https://github.com/dalers/maestro/wiki/Maestro-Material-Management read more...]
-
-== ==
-
-Maestro<sup>TM</sup> is a trademark of [http://www.dalescott.net Dale R. Scott].
