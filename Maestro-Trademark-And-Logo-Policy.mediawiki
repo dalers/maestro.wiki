@@ -2,7 +2,7 @@
 
 == Introduction ==
 === Background Information ===
-The Maestro trademarks ("Maestro", "The ERP for Engineers", and "Transparency with Trust"), whether or not in capitals, are unregistered trademarks of Dale Scott, who allows their use by the Maestro project community to foster the use of the Maestro software. Although you are encouraged to use the Maestros trademarks and official Maestro logo (which is itself a use of the Maestro trademark) for your own purposes, you must first obtain a license. You can either obtain this license automatically, or through a license grant procedure, as further explained below in this policy.
+The Maestro trademarks (''Maestro''<sup>TM</sup>, ''The ERP for Engineers''<sup>TM</sup>, and ''Transparency with Trust''<sup>TM</sup>), whether or not in capitals, are unregistered trademarks of Dale R. Scott, who allows their use by the Maestro project community to foster the use of the Maestro software. Although you are encouraged to use the Maestros trademarks and official Maestro logo (which is itself a use of the Maestro trademark) for your own purposes, you must first obtain a license. You can either obtain this license automatically, or through a license grant procedure, as further explained below in this policy.
 
 This policy therefore first explains whether you receive an automatic license, or whether you need to obtain a license through the license grant procedure. In addition, this policy explains which "rules of use" apply when you use a Maestro trademark (whether you obtained the license automatically, or through the license grant procedure).
 
