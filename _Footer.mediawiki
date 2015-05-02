@@ -1,1 +1,1 @@
-Maestro<sup>TM</sup>, The ERP for Engineers<sup>TM</sup>, and Transparency with Trust<sup>TM</sup> are trademarks of [https://github.com/dalers Dale R. Scott].
+Maestro<sup>TM</sup>, The ERP for Engineers<sup>TM</sup>, and Transparency with Trust<sup>TM</sup> are  [https://github.com/dalers/maestro/wiki/Maestro-Trademark-And-Logo-Policy used under license].
