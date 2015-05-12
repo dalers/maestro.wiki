@@ -1,0 +1,167 @@
+Maestro is a web application coded in PHP using the Yii framework, and uses a MySQL-compatible back-end database. This page shows how to create a suitable Windows-based development environment, although developers are free to create their own development environment based on their own needs.
+
+This procedure will require local administrator privileges.
+
+== Install primary applications ==
+=== Git Extensions ===
+Maestro code is managed using Git, a distributed version control system (DVCS). Git Extensions provides a convenient GUI-based interface to Git, which is a CLI application.
+
+* Download and install [http://code.google.com/p/gitextensions Git Extensions], including msysgit and KDiff3 (also free, and bundled in the Git Extensions installer). 
+** In the Git Extensions installer "Select Components" dialog, select "Simple context menu (Registry based)" with "Git Bash Here" and "Git GUI Here" (for consistency with other users). In the Git installer, accept the default "Checkout Windows-style, commit Unix-style line endings" (typical for mixed environments). 
+** Launch Git Extensions and configure user information (Settings -> Settings, Global settings tab, User name, User email, Editor (e.g. notepad++.exe).
+** Confirm ~\.gitconfig has ANSI encoding using Notepad++ (Encoding -> Convert to ANSI). ''Depending on the file system, Git Extensions may save ~/.gitconfig in UTF8 encoding and NetBeans may report the file as missing or unreadable. If this happens, check the encoding of ~/.gitconfig and convert it to ANSI encoding if necessary. See https://netbeans.org/bugzilla/show_bug.cgi?id=218793''.
+** To upgrade Git Extensions, first uninstall Git Extensions, Git and KDiff3, and then install the updated version of Git Extensions.
+
+=== XAMPP ===
+Testing Maestro code requires a local web server and MySQL database server. [http://www.apachefriends.org/en/xampp.html XAMPP (or WAMP)] is an easy-to-use Windows installer for the Apache web server, MySQL database server and PHP server side language processor.
+
+''Restart Apache after making any changes to the Apache httpd.conf or PHP php.ini configuration files.''
+
+* Download and install [http://www.apachefriends.org/en/xampp.html XAMPP].
+** Install to default location C:\xampp and configure XAMPP to run as administrator (Right-click XAMPP icon -> Properties -> Shortcut tab -> Advanced... -> Run as administrator). You can also install Apache and MySQL as system services if desired (i.e. always running).
+
+* Add the XAMPP PHP and MySql utilities to your Windows command path for access in a Git Bash command shell (XAMPP correctly configures the Windows command shell started by the ''Shell'' button in the XAMPP Control Panel).
+** My Computer -> Properties -> Advanced system settings -> Environment Variables -> User variables for xxx -> PATH "C:\xampp\;C:\xampp\php;C:\xampp\mysql\bin"
+
+* Edit C:\xampp\php\php.ini and configure the PHP XDebug extension for unit testing and code coverage analysis.
+
+ zend_extension = "C:\xampp\php\ext\php_xdebug.dll"
+ xdebug.remote_enable = 1
+ xdebug.remote_handler = "dbgp"
+
+* Edit C:\xampp\php\php.ini and configure the PHP curl extension for functional testing using Selenium.
+
+ extension=php_curl.dll
+
+* Install PHPUnit, PHPUnit_SkeletonGenerator, and PHPUnit_Selenium packages for PHPUnit testing. Use a Command Prompt shell started using the XAMPP Control Panel ''Shell'' button for PEAR to run correctly on Windows systems.
+
+ # pear config-set auto_discover 1
+ 
+ # pear channel-discover pear.phpunit.de
+ # pear channel-discover components.ez.no
+ 
+ # pear install pear.phpunit.de/PHPUnit
+ # pear install phpunit/DbUnit
+ # pear install phpunit/PHPUnit_SkeletonGenerator
+ # pear install phpunit/PHPUnit_Selenium
+
+=== PuTTY ===
+PuTTY is used to provide a secure command line interface from Windows to Unix systems. It is a free implementation of Telnet and SSH for Windows and Unix platforms combined with an xterm terminal emulator. Utilities are also included for creating and managing ssh keys, required for pushing commits to the Maestro GitHub repository.
+
+* Download and install [http://www.chiark.greenend.org.uk/~sgtatham/putty/ PuTTY].
+* Create a public/private ssh key pair using PuTTYgen for authenticating yourself
+** Access the PuTTYgen utility (Start > All Programs > PuTTY > PuTTYgen)
+** Create an SSH-2 RSA 1024 bit key pair and save the keys to your Windows "~/.ssh" directory. Although not required, you can encrypt your private key with a passphrase for added security.
+*** PuTTY private key: ~/.ssh/id_rsa.ppk ("Save private key" button)
+*** Public key: ~/.ssh/id_rsa.pub ("Save public key" button) ''This file is not used in the Maestro workflow, but is saved for potential future use.''
+** Create an OpenSSH authorized_keys file containing your public key
+*** Right-click on the key in the "Public key for pasting into OpenSSH authorized_keys file" area and select Select All, then right-click again and select Copy
+*** Open a text editor (e.g. Notepad), paste your public key from the Windows clipboard, and save as "authorized_keys" (no extension) in your Windows ~/.ssh directory.
+** Export your private key in OpenSSH format for Git Bash and NetBeans, and save to your Windows "~/.ssh" directory .
+*** OpenSSH private key: ~/.ssh/id_rsa
+
+=== NetBeans IDE ===
+NetBeans is an efficient free IDE for developing PHP applications. It includes code completion and high-lighting, pop-up PHP and Yii framework documentation, single-step debugging and variable viewing, convenient Git interface, etc.
+
+''NetBeans must be restarted after modifying its configuration. For more information on using NetBeans for Yii-based projects, see [http://www.yiiframework.com/wiki/83/netbeans-ide-and-yii-projects/ ''NetBeans IDE and Yii projects''] on the Yii project web site.''
+
+* Download and install the [NetBeans IDE http://netbeans.org/] PHP Bundle.
+
+* Configure NetBeans to ignore yiilite.php to avoid doubled (and missing) documentation. Access menu Tools > Options > Miscellaneous > Files, and edit "Files Ignored by the IDE"
+
+ ^(yiilite\.php|CVS|SCCS|....
+
+* Configure NetBeans to not stop at the first line when debugging (otherwise the debugger will always stop on the first line in the Yii bootstrap file instead of proceding to a breakpoint). Access menu Tools > Options > PHP > Debugging, and uncheck "Stop at First Line".
+
+* Install NetBeans Plugins Yii NetBeans plugin by accessing menu "Tools > Plugins > Available Plugins", and search for Plugin.
+** "Selenium Module for PHP".
+** "PHP Yii Framework" - features of the PHP Yii Framework plugin include:
+*** Go To Action / Go To View
+*** Code completion on the view file ($this means controller)
+*** New Yii Project wizard
+*** PHPUnit Test Init action
+*** Init Action : add file for code completion
+*** Hyperlink navigation to view file''
+
+* Create a database service for the local (XAMPP) MySQL server by accessing the Services window, right-click on Databases and register the local MySQL server.
+
+* Configure NetBeans for using the PHPUnit and Selenium test frameworks.
+** Open "Tools > Options > PHP > Unit Testing" and set the path to the PHPUnit launch script file "C:\xampp\php\phpunit.bat".
+** Also in "Tools > Options > PHP > Unit Testing", set the path to the PHPUnit skeleton generator script file "C:\xampp\php\phpunit-skelgen.bat"
+
+* Configure tab behavior in the editor
+** Open "Tools > Options > Editor" and Unselect "Expand tabs to spaces" and set "Number of Spaces per Indent" and "Tab Size" to 4.
+
+
+References:
+* [http://www.yiiframework.com/wiki/83/netbeans-ide-and-yii-projects/]
+* [http://ratatouille90.wordpress.com/2012/11/26/setting-up-phpunit-with-xampp/]
+
+== Install optional applications ==
+=== GnuWin tools ===
+[http://gnuwin32.sourceforge.net/ The GnuWin project] provides a set of Win32-versions of GNU tools, such as coreutils (fileutils, sh-utils, stat, textutils), diffutils, findutils, gawk, grep, less, sed, tar, etc., which may be useful in development. Git-Extensions includes many of the GNU tools for use in a Git Bash terminal, but any missing but desired are likely available from the GnuWin project. Also, GnuWin project tools include man pages and other documentation not provided by Git-Extensions (the only help for tools included with Git-Extensions is that built in to each tool, e.g. "$ grep --help")
+
+=== Notepad++ ===
+[http://www.notepad-plus-plus.org/ Notepad++] is a free programming file editor that is useful for viewing or editing individual files, for some capabilities not provided in NetBeans (e.g. wrapping text blocks at 72 columns, converting between text file encoding), and when you don't need a full IDE or waite for NetBeans to startup.
+
+=== Pencil Project ===
+[http://pencil.evolus.vn/ Pencil] is a free utility for creating wireframe designs of graphical user interfaces (e.g. web applications).
+
+=== MySQL Workbench ===
+[http://www.mysql.com/products/workbench/ MySQL Workbench] is a free utility for managing MySQL servers and databases, and for database schema design.
+
+=== VirtuaWin ===
+[http://www.virtuawin.sourceforge.net/ VirtualWin] is a free virtual Windows desktop utility, enabling you to logically separate work (e.g. related windows) onto different virtual desktops.
+
+* Download and install [http://www.virtuawin.sourceforge.net/ VirtuaWin]
+* Configure hotkeys if desired for switching between virtual windows (right-click on the VirtualWin icon in the system tray > Setup > Hotkeys tab)
+
+=== WinSCP ===
+[http://www.winscp.net/ WinSCP] is a file transfer application, providing an SFTP, SCP, FTPS, and FTP client integrated into one application for transferring files between a Windows host and secure SFTP or FTP server. It can also be used to browse directories and view or edit files on the server (with appropriate user permissions). WinSCP is bundled with PuTTY utilities Pagaent and KeyGen for creating and managing ssh keys.
+
+''Use the ssh keys you created when installing PuTTY.''
+
+* Download and install [http://www.winscp.net/ WinSCP].
+* Start Pageant (either from the WinSCP installation "Start > All Programs > WinSCP > Key tools > Pagaent", or from the PuTTY installation), and load your private key (you will be prompted for the passphrase if used).  
+* Connect to a server using WinSCP and confirm you are authenticated automatically using your ssh key (you will still need to type your user name at the login prompt, but authentication will be done using your ssh key).
+
+== Perform final configuration ==
+=== Create remote drive mapping ===
+A Maestro system may include a Windows-compatible network file share used for document vaulting. You may find it convenient to create a remote X-drive mapping on your Windows workstation to the share using Windows Explorer (Tools -> Map network drive... -> X: "\\firefly.scc.local\maestro").
+
+=== Configure Git to ignore file-mode changes (optional) ===
+Git may report that executable files (e.g. shell scripts) have been modified based on differences in file mode interpretation between Unix and Windows systems. If the mode of a file is set to executable and committed to a Git repository in a Unix environment, and then the repository cloned into a Windows environment, the file will be reported by Git in Windows as having been modified - based on its mode. This is the result of subtle differences between a Unix file system and a Windows file system. Committing the "modified" file in Windows and pushing the repository changes back to the Unix repository will result in the file not being executable in Unix (until its file mode is set back to executable).
+
+If this is an issue for you, set your Windows global Git config (~/.gitconfig) to ignore file mode changes (but first, check that your global configuration will not be overridden by a repository configuration).
+
+Check your global and local configs:
+
+ $ git config --global core.filemode
+ $ cd gitrepo
+ $ git config core.filemode
+
+Set configuration to ignore file mode changes:
+
+ $ git config --global core.filemode false
+ $ cd gitrepo
+ $ git config core.filemode false
+
+=== Disable Git color-coded command line output (optional) ===
+Many developers can't live without color-coded command-line output, but you may find (as I do) that less than perfect color vision combined with high ambient lighting and some screen glare results in a display that is essentially incompressible. To disable color-coded command line output from Git:
+
+ $ git config --global color.ui false
+ $ git config --global color.diff false
+ $ git config --global color.status false
+ $ git config --global color.branch false
+ $ git config --global color.interactive false
+
+== Install the Yii framework ==
+Maestro is built using the Yii framework, a rapid-application development framework for PHP-based web applications. You must install a local copy of the Yii framework to access Yii documentation in NetBeans, and also for local testing.
+
+* Download and extract the latest version of the [http://www.yiiframework.com/ Yii framework distribution] to C:\xampp\htdocs (e.g. C:\xampp\htdocs\yii-1.1.14.f0fee9)''
+* Launch the XAMPP control panel and start the Apache and MySQL servers
+* Access the ''Requirements'' app included with the Yii Framework and confirm your system is acceptable (e.g. browse to <nowiki>http://localhost/yii-1.1.14.f0fee9/requirements/</nowiki>).
+* Confirm the Yii ''yiic'' command correctly creates a new Yii skeleton app using Git Bash, and that the app functions correctly when accessed in a browser (e.g. <nowiki>http://localhost/mytestapp</nowiki>).
+
+ > cd /c/xampp/htdocs/
+ > ./yii-1.1.14.f0fee9/framework/yiic webapp mytestapp
