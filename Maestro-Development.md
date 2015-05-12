@@ -11,7 +11,7 @@ First Order Objects
 PDF Document Creation
 =====================
 
-PDF documents are generated using [http://www.yiiframework.com/extension/pdf/ Yii-PDF] with [http://html2pdf.fr/en/default HTML2PDF] ([http://sourceforge.net/projects/phphtml2pdf HTML2PDF Sourceforge project]). Compared to other solutions, this combination was chosen because of:
+PDF documents are generated using [http://www.yiiframework.com/extension/pdf/ Yii-PDF] with [http://html2pdf.fr/en/default HTML2PDF] ([http://sourceforge.net/projects/phphtml2pdf HTML2PDF Sourceforge project]). This combination was chosen over other options because of:
 
 * Licensing. Yii-PDF is BSD, HTML2PDF (and underlying TCPDF library for PHP5) are LGPL.
 * Project goals. HTML2PDF goals are closer to Maestro's needs. From the HTML2PDF website, "This library has been designed to handle mainly TABLE intertwined to generate invoices delivery, and other official documents").
