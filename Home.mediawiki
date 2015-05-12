@@ -1,4 +1,4 @@
-Maestro<sup>TM</sup> is a cohesive ERP system for product development project teams and related stakeholders to manage and control critical information, with an emphasis on processes related to parts, projects, stock and manufacturing, issues and people. Maestro is made up of a number of individual related modules.
+Maestro<sup>TM</sup> is a cohesive ERP system for product development project teams and related stakeholders to manage and control critical information, with an emphasis on processes related to parts, projects, stock and manufacturing, issues and users. Maestro is made up of a number of individual related modules.
 
 Quick Links
 * [https://github.com/dalers/maestro/blob/master/README.md Maestro project README]
@@ -6,42 +6,42 @@ Quick Links
 * [https://github.com/dalers/maestro/wiki/SCC-QSM Swift Construction Company Quality System Manual]
 
 == Competencies ==
-A competency is a skill required by a worker in order to perform a certain activity. Regulated industries often prescribe competency requirements to ensure employees posses the necessary skills to perform assigned tasks. The Maestro Competency module works together with the Maestro Part module to manage the set of overall competencies required to execute the various processes related to parts, and with the Maestro People module to check that an employees possesses the required competencies for their assigned activities.
+A competency is a skill required by a worker in order to perform a certain activity. Regulated industries often prescribe competency requirements to ensure employees posses the necessary skills to perform assigned tasks. The Maestro Competency module works together with the Parts module to manage the set of overall competencies required to execute the various processes related to parts, and with the Users module to check that an employees possesses the required competencies to perform assigned activities.
 
 [https://github.com/dalers/maestro/wiki/Module:-Competencies more...]
 
 == Documents ==
-The Maestro Document module manages documents related to PLM processes (parts, drawings, datasheets, work instructions...) in a controlled environment, and provides visible trusted history. 
+The Maestro Documents module manages documents related to PLM processes (parts, drawings, datasheets, work instructions...) in a controlled environment, providing visible trusted history. 
 
 Organizations generally have many documents in addition to those specifically related to PLM, which can also be managed in the Maestro Document module. More generally, the Maestro Document module can also called a ''Knowledge Base''.
 
 [https://github.com/dalers/maestro/wiki/Module:-Documents more...]
 
 == Issues ==
-An Issue is an observation of some generally undesired behavior. The Maestro Issue module provides a structure for recording issues and managing their resolution. The work performed to investigate and resolve an issue is recorded by creating an Activity (perhaps associated with a general-purpose maintenance project).
+An Issue is an observation of some generally undesired behavior. The Maestro Issue module provides a structure for recording issues and managing their resolution.
 
-An issue management system may also be referred to as a FRACAS (''Failure Reporting and Corrective Action System'') system, and a NCR (''Non-Conformance Reporting'') system. 
+Other names for an issue management system include FRACAS (''Failure Reporting and Corrective Action System'') system, and NCR (''Non-Conformance Reporting'') system. 
 
 [https://github.com/dalers/maestro/wiki/Module:-Issues more...]
 
 == Parts ==
-The Maestro Part module implements a Product Lifecycle Management (PLM) system for controlling design specifications (custom parts and commercial-off-the-shelf), their source (vendor and/or OEM manufacturer), parts lists or bills of materials (BOMs), and related documents (user manuals, drawings, CAD files, assembly and test procedures, etc.). The Maestro Part module includes change management processes, conforming to industry best practices and supporting regulatory requirements in controlled industries.
+The Maestro Parts module provides Product Lifecycle Management (PLM) to control design specifications (custom parts and commercial-off-the-shelf), part sources (vendor and/or OEM manufacturer), parts lists or bills of materials (BOMs), and related documents (user manuals, drawings, CAD files, assembly and test procedures, etc.). The Maestro Parts module includes change management processes, conforming to industry best practices and supporting regulatory requirements in controlled industries.
 
 [https://github.com/dalers/maestro/wiki/Module:-Parts more...]
 
 == Projects ==
-The Maestro Project module provides a framework to identify and manage projects undertaken by an organization. By managing projects more effectively, project goals are reached sooner and at a lower cost.
+The Maestro Projects module provides a framework to identify and manage projects undertaken by an organization. By managing projects more effectively, project goals are reached sooner and at a lower cost.
 
 A project is made up of one or more activities. Each activity has an owner, who has overall responsibility for the execution of the activity, as well as any required resources (e.g. people or equipment).
 
 [https://github.com/dalers/maestro/wiki/Module:-Projects more...]
 
 == Stock ==
-Stock consists of physical items, compared to a Part which is the specification for a stock item. Stock is typically associated with a part number, and is often also identified with a lot, batch or serial number, a stocking location, and a status (e.g. available for use, destroyed...). The Maestro Stock module manages production and allocation of stock, including test records and other related information.
+Stock consists of physical items, compared to a Part which is the specification for a stock item. A stock item has a part number, and may have a lot, batch or serial number. The Maestro Stock module manages production and allocation of stock, including test records and related information.
 
 [https://github.com/dalers/maestro/wiki/Module:-Stock more...]
 
 == Users ==
-The Maestro Users module manages employee information (e.g. contact information, hours and location of work, salary, etc.). The Maestro People module provides a single point of truth for employee information, allowing access to public information while maintaining the confidentiality of non-public information..
+The Maestro Users module manages employee information (e.g. contact information, hours and location of work, salary, etc.). The Maestro Users module provides a single point of truth for user information.
 
 [https://github.com/dalers/maestro/wiki/Module:-Users more...]
