@@ -32,4 +32,4 @@ Basically 4 spaces per indent and replace spaces with tabs, and Unix-style EOL f
 
 </br>
 
-''Note that the tab-vs-space rule has changed over time. Originally spaces were preferred, but Gii now generates code using tabs and the Yii [https://github.com/yiisoft/yii/wiki/Core-framework-code-style Coding Style] indicates tabs.''
+''Note that the tab-vs-space rule has changed over time. Originally spaces were preferred, but Gii now generates code using tabs and the [https://github.com/yiisoft/yii/wiki/Core-framework-code-style GitHub Yii Coding Style] also indicates tabs.''
