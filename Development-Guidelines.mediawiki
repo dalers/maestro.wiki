@@ -253,7 +253,7 @@ The Maestro .gitignore file is shown below. It assumes .gitkeep files have been 
 If you are using an IDE other than NetBeans, add the appropriate pattern to your user global ~/gitignore file (rather than modifying the project .gitignore).
 
 === Add yii.php for full code completion ===
-Even after including the Yii framework in the PHP include path for the project, code completion doesn't work entirely. For example, if you type Yii::app()->user<ctrl+space>, code completion doesn't work. To solve this, create yii.php in the application/protected/ directory.
+Even after including the Yii framework in the PHP include path for the project, code completion doesn't work entirely. For example, if you type <nowiki>Yii::app()->user<ctrl+space></nowiki>, code completion doesn't work. To solve this, create yii.php in the application/protected/ directory.
 
  <?php
  
