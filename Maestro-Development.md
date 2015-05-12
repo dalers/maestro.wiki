@@ -10,7 +10,7 @@ First Order Objects
 
 PDF Generation
 ==============
-PDF documents are generated using [Yii-PDF](http://www.yiiframework.com/extension/pdf), with [HTML2PDF](http://html2pdf.fr/en/default) ([HTML2PDF GitHub repo](https://github.com/spipu/html2pdf)).   
+PDF documents are generated using [Yii-PDF](http://www.yiiframework.com/extension/pdf) with [HTML2PDF](http://html2pdf.fr/en/default) ([HTML2PDF GitHub repo](https://github.com/spipu/html2pdf)).   
 
 This combination was chosen over other alternatives because of:
 * Licensing. Yii-PDF is BSD and HTML2PDF (and underlying PHP5 TCPDF library) are LGPL (instead of GPL).
