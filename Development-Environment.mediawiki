@@ -63,7 +63,7 @@ PuTTY is used to provide a secure command line interface from Windows to Unix sy
 === NetBeans IDE ===
 NetBeans is an efficient free IDE for developing PHP applications. It includes code completion and high-lighting, pop-up PHP and Yii framework documentation, single-step debugging and variable viewing, convenient Git interface, etc.
 
-''NetBeans must be restarted after modifying its configuration. For more information on using NetBeans for Yii-based projects, see [http://www.yiiframework.com/wiki/83/netbeans-ide-and-yii-projects/ ''NetBeans IDE and Yii projects''] on the Yii project web site.''
+''NetBeans must be restarted after modifying its configuration. For more information on using NetBeans for Yii-based projects, see [http://www.yiiframework.com/wiki/83/netbeans-ide-and-yii-projects NetBeans IDE and Yii projects].''
 
 * Download and install the [NetBeans IDE http://netbeans.org/] PHP Bundle.
 
