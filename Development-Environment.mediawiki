@@ -39,7 +39,7 @@ Many developers can't live without color-coded command-line output, but you may 
 ==== Configure .gitignore ====
 This section is for information, the Maestro .gitignore file is already configured as described here.
 
-The Yii framework itself writes files during application execution that should not be stored in the Git repository. NetBeans also stores metadata in the application directory that should not be stored in the Git repository. The following .gitignore file will result in Git ignoring both Yii runtime and NetBeans metadata files, and also assumes .gitkeep files were created in empty directories to be preserved (e.g. by specifying git when creating a new Yii skeleton app).
+The Yii framework itself writes files during application execution that should not be stored in the Git repository. NetBeans also stores metadata in the application directory that should not be stored in the Git repository. The following .gitignore file will result in Git ignoring both Yii runtime and NetBeans metadata files, and also assumes .gitignore files were created in empty directories to be preserved (e.g. by specifying git when creating a new Yii skeleton app).
 
  $ cat /c/xampp/htdocs/maestro/.gitignore
  # NetBeans project data
