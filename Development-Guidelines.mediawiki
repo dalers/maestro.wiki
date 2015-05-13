@@ -70,7 +70,7 @@ Single line comments shall use "//" syntax.
 
 A '''''Release''''' is the unique collection of files that make up Maestro at a particular point in time. Each release is assigned a unique '''''Version Number''''' for reference (e.g. "The widget feature was added in version 3"). The amount of change between one release and another can be inferred by comparing their respective versions.
 
-Maestro releases follow the [http://semver.org Semantic Versioning specification] (see [http://en.wikipedia.org/wiki/Software_versioning Wikipedia Software] for background information).
+Maestro releases follow the [http://semver.org Semantic Versioning specification] (the  [http://en.wikipedia.org/wiki/Software_versioning Wikipedia Software Versioning] article provides a nice review of versioning practices).
 
 == Development Process ==
 
