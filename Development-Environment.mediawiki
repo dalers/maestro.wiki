@@ -161,6 +161,48 @@ Even after including the Yii framework in the PHP include path for the project, 
 
 ''Reference: http://www.yiiframework.com/wiki/453/phpstorm-netbeans-autocomplete-problem''
 
+==== Creating a Maestro NetBeans project ====
+Open NetBeans and create a new maestro project in NetBeans using the clone you just created as the source files.
+
+* File -> New Project... -> PHP | PHP Application with Existing Sources -> Sources C:\xampp\htdocs\maestro, Project Name: maestro, PHP Version 5.3
+* Run As: Local Web Site, Project URL http://localhost/maestro
+
+''If NetBeans reports a Java error "can't read .../.gitignore", it may be in non-ASCII format. Open .gitignore in Notepad++ and convert it to ANSI encoding if it isn't (Git Extensions may save .gitignore in UTF-8 format depending on the file system it is saved on).''
+
+''For additional information, see http://www.yiiframework.com/wiki/83/netbeans-ide-and-yii-projects/''
+
+==== Configure code completion ====
+To have context sensitive code completion in the editor, add the Yii framework directory to the Maestro project's PHP include path, either:
+
+* access the menu "File > Project properties > PHP Include Path", or
+* right-click on maestro in the NetBeans Project window and select "Properties > PHP Include Path > Add Folder... "
+
+and add "C:\xampp\htdocs\yii-1.1.13\framework".
+
+To have code completion in view files, add the following PHPDoc statement at the head of the file (also include passed parameters as needed)
+
+ /* @var $this PostController */
+ /* @var $model Post */
+ $this->getSomeProValue(); // possible with code completion
+ $model->author; // possible with code completion
+
+For more information on PHPDoc style comments, see the  [http://manual.phpdoc.org/HTMLSmartyConverter/HandS/phpDocumentor/tutorial_sample2.pkg.html example on PHPDoc.org].
+
+Usage:
+* To show suggestions: Ctrl-Space
+* To show Function parameters: Ctrl-P
+
+==== Configure testing ====
+To run functional tests and unit tests several project options must be configured.
+
+* Access menu "File > Project properties > PHP Include Path" and add the PHPUnit framework "C:\xampp\php\pear\PHPUnit"
+
+* Access menu "File > Project properties > Sources" and set "Test Folder" to "C:\xampp\htdocs\maestro\protected\tests"
+
+* Access menu "File > Project properties > PHPUnit", select "Use Bootstrap", and set "Test Folder" to "C:\xampp\htdocs\maestro\protected\tests"
+
+* Access menu "File > Project properties > PHPUnit", select "Use XML Configuration", and set "Use XML Configuration" to "C:\xampp\htdocs\maestro\protected\tests\phpunit.xml"
+
 == Other Useful Applications ==
 === GnuWin Tools ===
 [http://gnuwin32.sourceforge.net/ The GnuWin project] provides a set of Win32-versions of GNU tools, such as coreutils (fileutils, sh-utils, stat, textutils), diffutils, findutils, gawk, grep, less, sed, tar, etc., which may be useful in development. Git-Extensions includes many of the GNU tools for use in a Git Bash terminal, but any missing but desired are likely available from the GnuWin project. Also, GnuWin project tools include man pages and other documentation not provided by Git-Extensions (the only help for tools included with Git-Extensions is that built in to each tool, e.g. "$ grep --help")
