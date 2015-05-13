@@ -231,5 +231,5 @@ If you have manually created or edited .gitnore and NetBeans reports a Java erro
 * Connect to a server using WinSCP and confirm you are authenticated automatically using your ssh key (you will still need to type your user name at the login prompt, but authentication will be done using your ssh key).
 
 == Configuration Notes ==
-=== unix test-server file share ===
-If you are using Windows for development and a unix Maestro server for testing, you may wish to "map a network drive" to the Windows-compatible file share on the Maestro server (a Maestro server is typically configured with Samba to provide a network file share for master files and document vaulting). The unix Maestro server can be running locally as a virtual machine on Windows, or separately.
+=== Test Server File Share ===
+If you are using Windows for development with a unix Maestro server for testing, you may wish to "map a network drive" to the Windows-compatible file share on the Maestro server (a Maestro server is typically configured with Samba to provide a network file share for master files and document vaulting). The unix Maestro server can be running locally as a virtual machine on Windows, or separately.
