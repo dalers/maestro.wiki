@@ -1,8 +1,6 @@
-Maestro is a web application coded in PHP using the Yii framework, and uses a MySQL-compatible back-end database. This page shows how to create a suitable Windows-based development environment, however it is only a suggestion and you are free to create your own environment based on your own specific needs and tastes.
+Maestro is a web application coded using the PHP Yii framework, with a MySQL-compatible back-end database. This page shows how to create a suitable Windows-based development environment, however it is only a suggestion and you are free to create your own environment based on your own specific needs and tastes.
 
-This procedure will require local administrator privileges.
-
-== Install primary applications ==
+== Primary applications ==
 === Git Extensions ===
 Maestro code is managed using Git, a distributed version control system (DVCS). Git Extensions provides a convenient GUI-based interface to Git, which is a CLI application.
 
@@ -13,7 +11,7 @@ Maestro code is managed using Git, a distributed version control system (DVCS). 
 ** To upgrade Git Extensions, first uninstall Git Extensions, Git and KDiff3, and then install the updated version of Git Extensions.
 
 === XAMPP ===
-Testing Maestro code requires a local web server and MySQL database server. [http://www.apachefriends.org/en/xampp.html XAMPP (or WAMP)] is an easy-to-use Windows installer for the Apache web server, MySQL database server and PHP server side language processor.
+Testing Maestro code requires a web server and MySQL database server. [http://www.apachefriends.org/en/xampp.html XAMPP (or WAMP)] is an easy-to-use Windows installer for the Apache web server, MySQL database server and PHP server side language processor.
 
 ''Restart Apache after making any changes to the Apache httpd.conf or PHP php.ini configuration files.''
 
@@ -46,7 +44,7 @@ Testing Maestro code requires a local web server and MySQL database server. [htt
  # pear install phpunit/PHPUnit_Selenium
 
 === PuTTY ===
-PuTTY is used to provide a secure command line interface from Windows to Unix systems. It is a free implementation of Telnet and SSH for Windows and Unix platforms combined with an xterm terminal emulator. Utilities are also included for creating and managing ssh keys, required for pushing commits to the Maestro GitHub repository.
+If you are using a unix test or production server, PuTTY provides a secure terminal (command line) connection from a Windows system to a unix system. It is a free implementation of Telnet and SSH for Windows and Unix platforms, combined with an xterm terminal emulator. Utilities are also included for creating and managing ssh keys, required for pushing commits to the Maestro GitHub repository.
 
 * Download and install [http://www.chiark.greenend.org.uk/~sgtatham/putty/ PuTTY].
 * Create a public/private ssh key pair using PuTTYgen for authenticating yourself
@@ -61,7 +59,7 @@ PuTTY is used to provide a secure command line interface from Windows to Unix sy
 *** OpenSSH private key: ~/.ssh/id_rsa
 
 === NetBeans IDE ===
-NetBeans is an efficient free IDE for developing PHP applications. It includes code completion and high-lighting, pop-up PHP and Yii framework documentation, single-step debugging and variable viewing, convenient Git interface, etc.
+NetBeans is a free IDE for developing PHP applications (among other languages, most notably Java). NetBeans can be configured for code completion and high-lighting, PHP and Yii framework pop-up documentation, and single-step debugging and variable viewing. It also includes interfaces to Git and MySQL.
 
 ''NetBeans must be restarted after modifying its configuration. For more information on using NetBeans for Yii-based projects, see [http://www.yiiframework.com/wiki/83/netbeans-ide-and-yii-projects NetBeans IDE and Yii projects].''
 
@@ -97,21 +95,21 @@ References:
 * [http://www.yiiframework.com/wiki/83/netbeans-ide-and-yii-projects/]
 * [http://ratatouille90.wordpress.com/2012/11/26/setting-up-phpunit-with-xampp/]
 
-== Install optional applications ==
-=== GnuWin tools ===
+== Other Useful Applications ==
+=== GnuWin Tools ===
 [http://gnuwin32.sourceforge.net/ The GnuWin project] provides a set of Win32-versions of GNU tools, such as coreutils (fileutils, sh-utils, stat, textutils), diffutils, findutils, gawk, grep, less, sed, tar, etc., which may be useful in development. Git-Extensions includes many of the GNU tools for use in a Git Bash terminal, but any missing but desired are likely available from the GnuWin project. Also, GnuWin project tools include man pages and other documentation not provided by Git-Extensions (the only help for tools included with Git-Extensions is that built in to each tool, e.g. "$ grep --help")
 
 === Notepad++ ===
-[http://www.notepad-plus-plus.org/ Notepad++] is a free programming file editor that is useful for viewing or editing individual files, for some capabilities not provided in NetBeans (e.g. wrapping text blocks at 72 columns, converting between text file encoding), and when you don't need a full IDE or waite for NetBeans to startup.
+[http://www.notepad-plus-plus.org/ Notepad++] is a free programming file editor that is useful for viewing or editing individual files. It includes some features not in NetBeans (e.g. wrapping text blocks at 72 columns and converting between text file encodings and EOL conventions), and is handy for a lightweight editor when you don't want to wait for NetBeans to startup.
 
 === Pencil Project ===
 [http://pencil.evolus.vn/ Pencil] is a free utility for creating wireframe designs of graphical user interfaces (e.g. web applications).
 
 === MySQL Workbench ===
-[http://www.mysql.com/products/workbench/ MySQL Workbench] is a free utility for managing MySQL servers and databases, and for database schema design.
+[http://www.mysql.com/products/workbench/ MySQL Workbench] is a free utility for managing MySQL servers and databases, as well as for ERD-type database design.
 
 === VirtuaWin ===
-[http://www.virtuawin.sourceforge.net/ VirtualWin] is a free virtual Windows desktop utility, enabling you to logically separate work (e.g. related windows) onto different virtual desktops.
+[http://www.virtuawin.sourceforge.net/ VirtualWin] is a free virtual Windows desktop utility, enabling you to put different work onto different virtual desktops.
 
 * Download and install [http://www.virtuawin.sourceforge.net/ VirtuaWin]
 * Configure hotkeys if desired for switching between virtual windows (right-click on the VirtualWin icon in the system tray > Setup > Hotkeys tab)
@@ -125,12 +123,11 @@ References:
 * Start Pageant (either from the WinSCP installation "Start > All Programs > WinSCP > Key tools > Pagaent", or from the PuTTY installation), and load your private key (you will be prompted for the passphrase if used).  
 * Connect to a server using WinSCP and confirm you are authenticated automatically using your ssh key (you will still need to type your user name at the login prompt, but authentication will be done using your ssh key).
 
-== Perform final configuration ==
-=== unix test server file share ===
+== Other Configuration Notes ==
+=== unix test-server file share ===
 If you are using Windows for development and a unix Maestro server for testing, you may wish to "map a network drive" to the Windows-compatible file share on the Maestro server (a Maestro server is typically configured with Samba to provide a network file share for master files and document vaulting). The unix Maestro server can be running locally as a virtual machine on Windows, or separately.
 
 === Configure Git to ignore file-mode changes on Windows ===
-
 If you are checking in files to Git on a Windows development, set your Windows global Git config (~/.gitconfig) to ignore file mode changes (and also check the repository configuration to ensure that your global configuration will not be overridden by the repository configuration).
 
 A subtle difference between a Unix file systems and Windows file system is the file mode. If the mode of a file is set to executable and committed to a Git repository in a Unix environment (e.g. shell script), then the repository cloned to a Windows environment, the file will be reported by Git in Windows as having been modified - based on its mode. This is because Windows and unix have different specifications for file mode, and the conversions necessary when moving files between systems. Committing the "modified" file in Windows and pushing the repository changes back to the Unix repository will result in the file mode no longer being executable.
@@ -147,7 +144,7 @@ Set global and local (repository) configs to ignore file mode changes:
  $ cd maestro
  $ git config core.filemode false
 
-=== Disable Git color-coded command line output (optional) ===
+=== Disable Git color-coded command line output ===
 Many developers can't live without color-coded command-line output, but you may find (as I do) that less than perfect color vision combined with high ambient lighting and some screen glare results in a display that is essentially incompressible. To disable color-coded command line output from Git:
 
  $ git config --global color.ui false
@@ -155,14 +152,3 @@ Many developers can't live without color-coded command-line output, but you may 
  $ git config --global color.status false
  $ git config --global color.branch false
  $ git config --global color.interactive false
-
-== Install the Yii framework ==
-Maestro is built using the Yii framework, a rapid-application development framework for PHP-based web applications. You must install a local copy of the Yii framework to access Yii documentation in NetBeans, and also for local testing.
-
-* Download and extract the latest version of the [http://www.yiiframework.com/ Yii framework distribution] to C:\xampp\htdocs (e.g. C:\xampp\htdocs\yii-1.1.14.f0fee9)''
-* Launch the XAMPP control panel and start the Apache and MySQL servers
-* Access the ''Requirements'' app included with the Yii Framework and confirm your system is acceptable (e.g. browse to <nowiki>http://localhost/yii-1.1.14.f0fee9/requirements/</nowiki>).
-* Confirm the Yii ''yiic'' command correctly creates a new Yii skeleton app using Git Bash, and that the app functions correctly when accessed in a browser (e.g. <nowiki>http://localhost/mytestapp</nowiki>).
-
- > cd /c/xampp/htdocs/
- > ./yii-1.1.14.f0fee9/framework/yiic webapp mytestapp
