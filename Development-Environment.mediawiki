@@ -36,6 +36,27 @@ Many developers can't live without color-coded command-line output, but you may 
  $ git config --global color.branch false
  $ git config --global color.interactive false
 
+==== Configure .gitignore ====
+This section is for information, the Maestro .gitignore file is already configured as described here.
+
+The Yii framework itself writes files during application execution that should not be stored in the Git repository. NetBeans also stores metadata in the application directory that should not be stored in the Git repository. The following .gitignore file will result in Git ignoring both Yii runtime and NetBeans metadata files, and also assumes .gitkeep files were created in empty directories to be preserved (e.g. by specifying git when creating a new Yii skeleton app).
+
+ $ cat /c/xampp/htdocs/maestro/.gitignore
+ # NetBeans project data
+ nbproject
+ 
+ # temporary files
+ *.bak
+ 
+ # Yii framework
+ assets/*
+ !assets/.gitignore
+ protected/runtime/*
+ !protected/runtime/.gitignore
+ protected/data/*.db
+
+If you are using a different IDE than NetBeans, add the appropriate patterns to your user global ~/gitignore file (rather than modifying the Maestro project .gitignore).
+
 === XAMPP ===
 Testing Maestro code requires a web server and MySQL database server. [http://www.apachefriends.org/en/xampp.html XAMPP (or WAMP)] is an easy-to-use Windows installer for the Apache web server, MySQL database server and PHP server side language processor.
 
@@ -121,6 +142,25 @@ References:
 * [http://www.yiiframework.com/wiki/83/netbeans-ide-and-yii-projects/]
 * [http://ratatouille90.wordpress.com/2012/11/26/setting-up-phpunit-with-xampp/]
 
+==== Add yii.php for full code completion ====
+Even after including the Yii framework in the PHP include path for the project, code completion doesn't work entirely. For example, if you type <nowiki>Yii::app()->user<ctrl+space></nowiki>, code completion doesn't work. To solve this, create yii.php in the application/protected/ directory.
+
+ <?php
+ 
+ class Yii extends YiiBase
+ {
+     /**
+      * Returns the application singleton or null if the singleton has not been created yet.
+      * @return CWebApplication the application singleton, null if the singleton has not been created yet.
+      */
+     public static function app()
+     {
+         return self::app();
+     }
+ }
+
+''Reference: http://www.yiiframework.com/wiki/453/phpstorm-netbeans-autocomplete-problem''
+
 == Other Useful Applications ==
 === GnuWin Tools ===
 [http://gnuwin32.sourceforge.net/ The GnuWin project] provides a set of Win32-versions of GNU tools, such as coreutils (fileutils, sh-utils, stat, textutils), diffutils, findutils, gawk, grep, less, sed, tar, etc., which may be useful in development. Git-Extensions includes many of the GNU tools for use in a Git Bash terminal, but any missing but desired are likely available from the GnuWin project. Also, GnuWin project tools include man pages and other documentation not provided by Git-Extensions (the only help for tools included with Git-Extensions is that built in to each tool, e.g. "$ grep --help")
@@ -152,4 +192,3 @@ References:
 == Configuration Notes ==
 === unix test-server file share ===
 If you are using Windows for development and a unix Maestro server for testing, you may wish to "map a network drive" to the Windows-compatible file share on the Maestro server (a Maestro server is typically configured with Samba to provide a network file share for master files and document vaulting). The unix Maestro server can be running locally as a virtual machine on Windows, or separately.
-
