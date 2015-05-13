@@ -1,4 +1,4 @@
-''This page is linked to from the [Maestro project README.md](https://github.com/dalers/maestro/blob/master/README.md), do not change its title.''
+''This page is linked to from the [https://github.com/dalers/maestro/blob/master/README.md Maestro project README.md], do not change its title.''
 
 ''This policy was adapted from the [http://drupal.com/trademark Drupal Trademark and Logo Policy].''
 
