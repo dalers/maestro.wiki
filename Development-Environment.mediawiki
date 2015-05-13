@@ -73,7 +73,7 @@ NetBeans is an efficient free IDE for developing PHP applications. It includes c
 
 * Configure NetBeans to not stop at the first line when debugging (otherwise the debugger will always stop on the first line in the Yii bootstrap file instead of proceding to a breakpoint). Access menu Tools > Options > PHP > Debugging, and uncheck "Stop at First Line".
 
-* Install NetBeans Plugins Yii NetBeans plugin by accessing menu "Tools > Plugins > Available Plugins", and search for Plugin.
+* Install Yii NetBeans plugin by accessing menu "Tools > Plugins > Available Plugins", and search for Plugin.
 ** "Selenium Module for PHP".
 ** "PHP Yii Framework" - features of the PHP Yii Framework plugin include:
 *** Go To Action / Go To View
