@@ -223,3 +223,45 @@ Maestro releases follow the [http://semver.org Semantic Versioning specification
 When the develop branch is ready for the next release, a new release branch is created for final stabilization work - named according to the intended major and minor release number (e.g., "release-1.6"). A release branch should include only fine stabilization changes leading to the release, followed by any maintenance releases. If stabilization is expected to require considerable effort, consider creating a feature branch for gross stabilization first (named according to the eventual release, e.g. "2.0-alpha").
 
 When the release branch is stable and suitable for release, it is tagged with a release identifier (e.g., 1.4.6, 1.5.0) and announced.
+
+== Wiki ==
+This wiki intends to provide well-organized consistent information for Maestro developers, administrators and end users. This section gives guidelines for creating and editing wiki articles.
+
+=== Who Can Use This Wiki? ===
+Articles in this Wiki can be viewed by anyone. A member of the Maestro community with a valid GitHub account can create and edit articles.
+
+=== Content ===
+Articles target a technical audience, familiar with hosting and configuring PHP web applications, including the web and database servers. 
+
+Article formats and syntax should use MediaWiki syntax for consistency. Also MediaWiki syntax provides a table-of-contents by default. 
+
+English shall be the language used in the wiki, with spelling according to the Standard American spelling, except for proper names and places. Set your spellchecker to US English and use it.
+* Non-English words should only be used when an English equivalent does not exist.
+* Acronyms should be capitalized, and defined where first used (e.g., "PLM (product lifecycle management) is one of Maestro's key features.").
+
+Dates shall be formatted according to ISO 8601 (e.g. 2015-05-13) or written out (e.g. May 13, 2015). Other formats, such as the common US format (e.g. “05/13/2015") and UK format (e.g. 13/05/2015) should not be used.
+
+Punctuation within numbers should follow the American standard, with a period used as a decimal separator and digits in groups of 3 separated by a comma (e.g., 10,000.00). Numbers should be written in English for legibility when their magnitude is not technically significant. E.g. “There are three buttons on the screen” instead of "There are 3 buttons on the screen", and “a 10 MB file” instead of “a ten MB file”.
+
+=== Code Examples ===
+
+Start each line of code with a space, surround in a nowiki tag if necessary.
+
+ <nowiki>
+ function atkGroupByFilter($name, $groupbystmt, $flags=0)
+ {	
+   $this->m_groupbystmt = $groupbystmt;
+   $this->atkFilter($name, $flags);
+ }
+</nowiki>https://github.com/dalers/maestro/wiki/_preview
+
+When pasting in example code, be careful NOT to include unintentional HTML formatting tags (e.g. providing syntax color coding, keyword italicization, etc.) because it prevents easy copying of your code. The code should also preferably use spaces (instead of tabs) for indentation. If necessary, paste your example code into a pure text editor first to remove and correct formatting, then copy and paste from the text editor into the article.
+
+=== Citing and Attribution ===
+References for information provided should be cited whenever possible, both for reference and to give credit. Citings should preferably be done using a footnote reference, and follow the Chicago Author-date style[1].
+
+* Book, One Author: Doniger, Wendy. 1999. ''Splitting the Difference''. Chicago: University of Chicago Press.
+* Book, Published Electronically: Kurland, Philip B., and Ralph Lerner, eds. 1987. ''The Founders’ Constitution''. Chicago: University of Chicago Press. http://press-pubs.uchicago.edu/founders/ (accessed 2010-02-01).
+* Website: Evanston Public Library Board of Trustees. Evanston Public Library strategic plan, 2000–2010: A decade of outreach. Evanston Public Library. http://www.epl.org/library/strategic-plan-00.html (accessed 2010-02-01).
+
+[1] The Chicago Manual of Style Online. Chicago-Style Citation Quick Guide. http://www.chicagomanualofstyle.org/tools_citationguide.html (accessed 2010-02-01).
