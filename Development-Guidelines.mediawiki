@@ -15,15 +15,7 @@ All changes to the project repository must be initiated using a ''Pull Request''
 
 Pull Requests are reviewed by a project maintainer before being merged into the project repository.
 
-== First Order Objects ==
-
-* Issue
-* Part (aka configuration item, or CI)
-* Project
-* Stock (aka stock item, serial number, lot or batch)
-* User
-
-== Yii Extensions Used ==
+== Yii Extensions ==
 === PDF Generation ===
 PDF documents are generated using [http://www.yiiframework.com/extension/pdf Yii-PDF] with [http://html2pdf.fr/en/default HTML2PDF] ([https://github.com/spipu/html2pdf HTML2PDF GitHub repo]).   
 
