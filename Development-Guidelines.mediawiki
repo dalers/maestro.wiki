@@ -225,13 +225,10 @@ When the develop branch is ready for the next release, a new release branch is c
 When the release branch is stable and suitable for release, it is tagged with a release identifier (e.g., 1.4.6, 1.5.0) and announced.
 
 == Wiki ==
-This wiki intends to provide well-organized consistent information for Maestro developers, administrators and end users. This section gives guidelines for creating and editing wiki articles.
-
-=== Who Can Use This Wiki? ===
-Articles in this Wiki can be viewed by anyone. A member of the Maestro community with a valid GitHub account can create and edit articles.
+This wiki intends to provide well-organized consistent information firstly for Maestro developers, but also Maestro administrators and end users. Articles in this Wiki can be viewed by anyone, and currently any GitHub member can create and edit articles.
 
 === Content ===
-Articles target a technical audience, familiar with hosting and configuring PHP web applications, including the web and database servers. 
+Articles should be written assuming a technical audience, familiar with developing and hosting PHP web applications.
 
 Article formats and syntax should use MediaWiki syntax for consistency. Also MediaWiki syntax provides a table-of-contents by default. 
 
@@ -244,8 +241,7 @@ Dates shall be formatted according to ISO 8601 (e.g. 2015-05-13) or written out 
 Punctuation within numbers should follow the American standard, with a period used as a decimal separator and digits in groups of 3 separated by a comma (e.g., 10,000.00). Numbers should be written in English for legibility when their magnitude is not technically significant. E.g. “There are three buttons on the screen” instead of "There are 3 buttons on the screen", and “a 10 MB file” instead of “a ten MB file”.
 
 === Code Examples ===
-
-Start each line of code with a space, surround in a nowiki tag if necessary.
+Start each line of code with a space, and surround with nowiki tags if necessary for correct formatting.
 
  <nowiki>
  function atkGroupByFilter($name, $groupbystmt, $flags=0)
