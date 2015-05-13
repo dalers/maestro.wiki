@@ -1,4 +1,4 @@
-Maestro is a web application coded in PHP using the Yii framework, and uses a MySQL-compatible back-end database. This page shows how to create a suitable Windows-based development environment, although developers are free to create their own development environment based on their own needs.
+Maestro is a web application coded in PHP using the Yii framework, and uses a MySQL-compatible back-end database. This page shows how to create a suitable Windows-based development environment, however it is only a suggestion and you are free to create your own environment based on your own specific needs and tastes.
 
 This procedure will require local administrator privileges.
 
@@ -6,7 +6,7 @@ This procedure will require local administrator privileges.
 === Git Extensions ===
 Maestro code is managed using Git, a distributed version control system (DVCS). Git Extensions provides a convenient GUI-based interface to Git, which is a CLI application.
 
-* Download and install [http://code.google.com/p/gitextensions Git Extensions], including msysgit and KDiff3 (also free, and bundled in the Git Extensions installer). 
+* Download and install [http://code.google.com/p/gitextensions Git Extensions]. The Git Extensions installer includes and will also install msysgit (for low-level functionally) and KDiff3 (a three-way merge tool). 
 ** In the Git Extensions installer "Select Components" dialog, select "Simple context menu (Registry based)" with "Git Bash Here" and "Git GUI Here" (for consistency with other users). In the Git installer, accept the default "Checkout Windows-style, commit Unix-style line endings" (typical for mixed environments). 
 ** Launch Git Extensions and configure user information (Settings -> Settings, Global settings tab, User name, User email, Editor (e.g. notepad++.exe).
 ** Confirm ~\.gitconfig has ANSI encoding using Notepad++ (Encoding -> Convert to ANSI). ''Depending on the file system, Git Extensions may save ~/.gitconfig in UTF8 encoding and NetBeans may report the file as missing or unreadable. If this happens, check the encoding of ~/.gitconfig and convert it to ANSI encoding if necessary. See https://netbeans.org/bugzilla/show_bug.cgi?id=218793''.
