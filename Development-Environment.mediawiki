@@ -142,8 +142,23 @@ References:
 * [http://www.yiiframework.com/wiki/83/netbeans-ide-and-yii-projects/]
 * [http://ratatouille90.wordpress.com/2012/11/26/setting-up-phpunit-with-xampp/]
 
-==== Add yii.php for full code completion ====
-Even after including the Yii framework in the PHP include path for the project, code completion doesn't work entirely. For example, if you type <nowiki>Yii::app()->user<ctrl+space></nowiki>, code completion doesn't work. To solve this, create yii.php in the application/protected/ directory.
+==== Configure Code Completion ====
+NetBeans provides the following shortcuts for code completion and hinting:
+* To show suggestions: Ctrl-Space
+* To show Function parameters: Ctrl-P
+
+For NetBeans to perform context-sensitive code completion, first add the Yii framework directory to the Maestro project's PHP include path, either:
+
+* access the menu "File > Project properties > PHP Include Path", or
+* right-click on maestro in the NetBeans Project window and select "Properties > PHP Include Path > Add Folder... "
+
+and add "C:\xampp\htdocs\yii-1.1.13\framework".
+
+For full code completion, it is also necessary to create yii.php in the application/protected/ directory.
+
+''Reference: http://www.yiiframework.com/wiki/453/phpstorm-netbeans-autocomplete-problem''
+
+''Note that the Maestro code repo already includes yii.php.''
 
  <?php
  
@@ -159,25 +174,7 @@ Even after including the Yii framework in the PHP include path for the project, 
      }
  }
 
-''Reference: http://www.yiiframework.com/wiki/453/phpstorm-netbeans-autocomplete-problem''
-
-==== Creating a Maestro NetBeans project ====
-Open NetBeans and create a new maestro project in NetBeans using the clone you just created as the source files.
-
-* File -> New Project... -> PHP | PHP Application with Existing Sources -> Sources C:\xampp\htdocs\maestro, Project Name: maestro, PHP Version 5.3
-* Run As: Local Web Site, Project URL http://localhost/maestro
-
-''If NetBeans reports a Java error "can't read .../.gitignore", it may be in non-ASCII format. Open .gitignore in Notepad++ and convert it to ANSI encoding if it isn't (Git Extensions may save .gitignore in UTF-8 format depending on the file system it is saved on).''
-
-''For additional information, see http://www.yiiframework.com/wiki/83/netbeans-ide-and-yii-projects/''
-
-==== Configure code completion ====
-To have context sensitive code completion in the editor, add the Yii framework directory to the Maestro project's PHP include path, either:
-
-* access the menu "File > Project properties > PHP Include Path", or
-* right-click on maestro in the NetBeans Project window and select "Properties > PHP Include Path > Add Folder... "
-
-and add "C:\xampp\htdocs\yii-1.1.13\framework".
+You can test code completion by typing <nowiki>Yii::app()->user->check<ctrl+space></nowiki>. 
 
 To have code completion in view files, add the following PHPDoc statement at the head of the file (also include passed parameters as needed)
 
@@ -187,10 +184,6 @@ To have code completion in view files, add the following PHPDoc statement at the
  $model->author; // possible with code completion
 
 For more information on PHPDoc style comments, see the  [http://manual.phpdoc.org/HTMLSmartyConverter/HandS/phpDocumentor/tutorial_sample2.pkg.html example on PHPDoc.org].
-
-Usage:
-* To show suggestions: Ctrl-Space
-* To show Function parameters: Ctrl-P
 
 ==== Configure testing ====
 To run functional tests and unit tests several project options must be configured.
@@ -202,6 +195,12 @@ To run functional tests and unit tests several project options must be configure
 * Access menu "File > Project properties > PHPUnit", select "Use Bootstrap", and set "Test Folder" to "C:\xampp\htdocs\maestro\protected\tests"
 
 * Access menu "File > Project properties > PHPUnit", select "Use XML Configuration", and set "Use XML Configuration" to "C:\xampp\htdocs\maestro\protected\tests\phpunit.xml"
+
+==== Can't read .../.gitignore ====
+
+If you have manually created or edited .gitnore and NetBeans reports a Java error "can't read .../.gitignore", it may be due to .gitignore being in a non-ASCII format. Open .gitignore in Notepad++ and convert it to ANSI encoding if it isn't (Git Extensions may save .gitignore in UTF-8 format depending on the file system it is saved on).''
+
+''Reference: http://www.yiiframework.com/wiki/83/netbeans-ide-and-yii-projects/''
 
 == Other Useful Applications ==
 === GnuWin Tools ===
