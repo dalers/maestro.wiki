@@ -1,6 +1,6 @@
-_This page is linked to from the [Maestro project README.md](https://github.com/dalers/maestro/blob/master/README.md), do not change its title._
+''This page is linked to from the [Maestro project README.md](https://github.com/dalers/maestro/blob/master/README.md), do not change its title.''
 
-_This policy was adapted from the [http://drupal.com/trademark Drupal Trademark and Logo Policy]._
+''This policy was adapted from the [http://drupal.com/trademark Drupal Trademark and Logo Policy].''
 
 == Introduction ==
 === Background Information ===
