@@ -110,49 +110,43 @@ NetBeans is a free IDE for developing PHP applications (among other languages, m
 
 ''NetBeans must be restarted after modifying its configuration. For more information on using NetBeans for Yii-based projects, see [http://www.yiiframework.com/wiki/83/netbeans-ide-and-yii-projects NetBeans IDE and Yii projects].''
 
-* Download and install the [NetBeans IDE http://netbeans.org/] PHP Bundle.
-
-* Configure NetBeans to ignore yiilite.php to avoid doubled (and missing) documentation. Access menu Tools > Options > Miscellaneous > Files, and edit "Files Ignored by the IDE"
-
- ^(yiilite\.php|CVS|SCCS|....
-
-* Configure NetBeans to not stop at the first line when debugging (otherwise the debugger will always stop on the first line in the Yii bootstrap file instead of proceding to a breakpoint). Access menu Tools > Options > PHP > Debugging, and uncheck "Stop at First Line".
-
-* Install Yii NetBeans plugin by accessing menu "Tools > Plugins > Available Plugins", and search for Plugin.
-** "Selenium Module for PHP".
-** "PHP Yii Framework" - features of the PHP Yii Framework plugin include:
-*** Go To Action / Go To View
-*** Code completion on the view file ($this means controller)
-*** New Yii Project wizard
-*** PHPUnit Test Init action
-*** Init Action : add file for code completion
-*** Hyperlink navigation to view file''
-
-* Create a database service for the local (XAMPP) MySQL server by accessing the Services window, right-click on Databases and register the local MySQL server.
-
-* Configure NetBeans for using the PHPUnit and Selenium test frameworks.
-** Open "Tools > Options > PHP > Unit Testing" and set the path to the PHPUnit launch script file "C:\xampp\php\phpunit.bat".
-** Also in "Tools > Options > PHP > Unit Testing", set the path to the PHPUnit skeleton generator script file "C:\xampp\php\phpunit-skelgen.bat"
+* Download and install the [http://netbeans.org/ NetBeans IDE] PHP Bundle.
 
 * Configure tab behavior in the editor
 ** Open "Tools > Options > Editor" and Unselect "Expand tabs to spaces" and set "Number of Spaces per Indent" and "Tab Size" to 4.
 
+==== Install NetBeans Plugins ====
+Install Yii NetBeans plugin by accessing menu "Tools > Plugins > Available Plugins", and search for Plugin.
 
-References:
-* [http://www.yiiframework.com/wiki/83/netbeans-ide-and-yii-projects/]
-* [http://ratatouille90.wordpress.com/2012/11/26/setting-up-phpunit-with-xampp/]
+* "Selenium Module for PHP".
+* "PHP Yii Framework"
+
+The Yii Framework Plugin includes:
+* Go To Action / Go To View
+* Code completion on the view file ($this means controller)
+* New Yii Project wizard
+* PHPUnit Test Init action
+* Init Action : add file for code completion
+* Hyperlink navigation to view file''
+
+==== Create a Database Service ====
+Create a database service for the local (XAMPP) MySQL server by accessing the Services window, right-click on Databases and register the local MySQL server.
 
 ==== Configure Code Completion ====
 NetBeans provides the following shortcuts for code completion and hinting:
 * To show suggestions: Ctrl-Space
 * To show Function parameters: Ctrl-P
 
-For NetBeans to perform context-sensitive code completion, first add the Yii framework directory to the Maestro project's PHP include path, either:
+Add the Yii framework directory to the Maestro project's PHP include path, either:
 
 * access the menu "File > Project properties > PHP Include Path", or
 * right-click on maestro in the NetBeans Project window and select "Properties > PHP Include Path > Add Folder... "
 
 and add "C:\xampp\htdocs\yii-1.1.13\framework".
+
+Configure NetBeans to ignore yiilite.php to avoid doubled (and missing) documentation. Access menu Tools > Options > Miscellaneous > Files, and edit "Files Ignored by the IDE"
+
+ ^(yiilite\.php|CVS|SCCS|....
 
 For full code completion, it is also necessary to create yii.php in the application/protected/ directory.
 
@@ -185,8 +179,8 @@ To have code completion in view files, add the following PHPDoc statement at the
 
 For more information on PHPDoc style comments, see the  [http://manual.phpdoc.org/HTMLSmartyConverter/HandS/phpDocumentor/tutorial_sample2.pkg.html example on PHPDoc.org].
 
-==== Configure testing ====
-To run functional tests and unit tests several project options must be configured.
+==== Unit and Functional Testing ====
+For running functional tests and unit tests, the following project options must be configured.
 
 * Access menu "File > Project properties > PHP Include Path" and add the PHPUnit framework "C:\xampp\php\pear\PHPUnit"
 
@@ -195,6 +189,18 @@ To run functional tests and unit tests several project options must be configure
 * Access menu "File > Project properties > PHPUnit", select "Use Bootstrap", and set "Test Folder" to "C:\xampp\htdocs\maestro\protected\tests"
 
 * Access menu "File > Project properties > PHPUnit", select "Use XML Configuration", and set "Use XML Configuration" to "C:\xampp\htdocs\maestro\protected\tests\phpunit.xml"
+
+Configure NetBeans for using the PHPUnit and Selenium test frameworks.
+
+* Open "Tools > Options > PHP > Unit Testing" and set the path to the PHPUnit launch script file "C:\xampp\php\phpunit.bat".
+* Also in "Tools > Options > PHP > Unit Testing", set the path to the PHPUnit skeleton generator script file "C:\xampp\php\phpunit-skelgen.bat"
+
+References:
+* [http://www.yiiframework.com/wiki/83/netbeans-ide-and-yii-projects/]
+* [http://ratatouille90.wordpress.com/2012/11/26/setting-up-phpunit-with-xampp/]
+
+==== Configure Testing ====
+For code debugging, configure NetBeans to not stop at the first line when debugging (otherwise the debugger will always stop on the first line in the Yii bootstrap file instead of proceding to a breakpoint). Access menu Tools > Options > PHP > Debugging, and uncheck "Stop at First Line".
 
 ==== Can't read .../.gitignore ====
 
