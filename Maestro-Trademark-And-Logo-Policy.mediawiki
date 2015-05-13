@@ -1,4 +1,6 @@
-''This policy was adapted from the [http://drupal.com/trademark Drupal Trademark and Logo Policy].''
+_This page is linked to from the [Maestro project README.md](https://github.com/dalers/maestro/blob/master/README.md), do not change its title._
+
+_This policy was adapted from the [http://drupal.com/trademark Drupal Trademark and Logo Policy]._
 
 == Introduction ==
 === Background Information ===
