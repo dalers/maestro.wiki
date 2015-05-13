@@ -10,6 +10,32 @@ Maestro code is managed using Git, a distributed version control system (DVCS). 
 ** Confirm ~\.gitconfig has ANSI encoding using Notepad++ (Encoding -> Convert to ANSI). ''Depending on the file system, Git Extensions may save ~/.gitconfig in UTF8 encoding and NetBeans may report the file as missing or unreadable. If this happens, check the encoding of ~/.gitconfig and convert it to ANSI encoding if necessary. See https://netbeans.org/bugzilla/show_bug.cgi?id=218793''.
 ** To upgrade Git Extensions, first uninstall Git Extensions, Git and KDiff3, and then install the updated version of Git Extensions.
 
+==== Ignore File-mode Changes on Windows ====
+If you are checking in files to Git on a Windows development, set your Windows global Git config (~/.gitconfig) to ignore file mode changes (and also check the repository configuration to ensure that your global configuration will not be overridden by the repository configuration).
+
+A subtle difference between a Unix file systems and Windows file system is the file mode. If the mode of a file is set to executable and committed to a Git repository in a Unix environment (e.g. shell script), then the repository cloned to a Windows environment, the file will be reported by Git in Windows as having been modified - based on its mode. This is because Windows and unix have different specifications for file mode, and the conversions necessary when moving files between systems. Committing the "modified" file in Windows and pushing the repository changes back to the Unix repository will result in the file mode no longer being executable.
+
+Check global and local (repository) configs:
+
+ $ git config --global core.filemode
+ $ cd maestro
+ $ git config core.filemode
+
+Set global and local (repository) configs to ignore file mode changes:
+
+ $ git config --global core.filemode false
+ $ cd maestro
+ $ git config core.filemode false
+
+==== Disable Color-coded Terminal Output ====
+Many developers can't live without color-coded command-line output, but you may find (as I do) that less than perfect color vision combined with high ambient lighting and some screen glare results in a display that is essentially incompressible. To disable color-coded command line output from Git:
+
+ $ git config --global color.ui false
+ $ git config --global color.diff false
+ $ git config --global color.status false
+ $ git config --global color.branch false
+ $ git config --global color.interactive false
+
 === XAMPP ===
 Testing Maestro code requires a web server and MySQL database server. [http://www.apachefriends.org/en/xampp.html XAMPP (or WAMP)] is an easy-to-use Windows installer for the Apache web server, MySQL database server and PHP server side language processor.
 
@@ -123,32 +149,7 @@ References:
 * Start Pageant (either from the WinSCP installation "Start > All Programs > WinSCP > Key tools > Pagaent", or from the PuTTY installation), and load your private key (you will be prompted for the passphrase if used).  
 * Connect to a server using WinSCP and confirm you are authenticated automatically using your ssh key (you will still need to type your user name at the login prompt, but authentication will be done using your ssh key).
 
-== Other Configuration Notes ==
+== Configuration Notes ==
 === unix test-server file share ===
 If you are using Windows for development and a unix Maestro server for testing, you may wish to "map a network drive" to the Windows-compatible file share on the Maestro server (a Maestro server is typically configured with Samba to provide a network file share for master files and document vaulting). The unix Maestro server can be running locally as a virtual machine on Windows, or separately.
 
-=== Configure Git to ignore file-mode changes on Windows ===
-If you are checking in files to Git on a Windows development, set your Windows global Git config (~/.gitconfig) to ignore file mode changes (and also check the repository configuration to ensure that your global configuration will not be overridden by the repository configuration).
-
-A subtle difference between a Unix file systems and Windows file system is the file mode. If the mode of a file is set to executable and committed to a Git repository in a Unix environment (e.g. shell script), then the repository cloned to a Windows environment, the file will be reported by Git in Windows as having been modified - based on its mode. This is because Windows and unix have different specifications for file mode, and the conversions necessary when moving files between systems. Committing the "modified" file in Windows and pushing the repository changes back to the Unix repository will result in the file mode no longer being executable.
-
-Check global and local (repository) configs:
-
- $ git config --global core.filemode
- $ cd maestro
- $ git config core.filemode
-
-Set global and local (repository) configs to ignore file mode changes:
-
- $ git config --global core.filemode false
- $ cd maestro
- $ git config core.filemode false
-
-=== Disable Git color-coded command line output ===
-Many developers can't live without color-coded command-line output, but you may find (as I do) that less than perfect color vision combined with high ambient lighting and some screen glare results in a display that is essentially incompressible. To disable color-coded command line output from Git:
-
- $ git config --global color.ui false
- $ git config --global color.diff false
- $ git config --global color.status false
- $ git config --global color.branch false
- $ git config --global color.interactive false
