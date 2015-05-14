@@ -55,7 +55,7 @@ The basic development process is:
 * Send a Pull Request from your fork to the [http://www.github.com/maestrobpm/maestro maestro project]
 
 === Repository Branches ===
-'''''All development is currently done in the master branch of the project repository. The description below will be adopted after the Maestro project matures further.'''''
+'''''All development is currently done in the master branch of the project repository. The procedure described below will be adopted after the Maestro project has matured further..'''''
 
 The Maestro project follows the [http://nvie.com/posts/a-successful-git-branching-model/ Gitflow model], with the following standard branches:
 * ''master'' - always the most recent minor-version release (if more than one major version is in active development at the same time, the master branch follows the highest major version).
