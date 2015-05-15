@@ -18,7 +18,7 @@ Organizations generally have many documents in addition to those specifically re
 [https://github.com/dalers/maestro/wiki/Module:-Documents more...]
 
 == Issues ==
-An Issue is an observation of some generally undesired behavior. The Maestro Issue module provides a structure for recording issues and managing their resolution.
+An Issue is an observation of some generally undesired behavior. The Maestro Issue module provides a structure for recording issues and managing their resolution. An issue in Maestro can be linked directly to a part (an issue with the design or specification) and or a stock item (a specific serial number or batch).
 
 Other names for an issue management system include FRACAS (''Failure Reporting and Corrective Action System'') system, and NCR (''Non-Conformance Reporting'') system. 
 
