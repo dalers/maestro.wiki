@@ -58,7 +58,7 @@ The Yii framework itself writes files during application execution that should n
 If you are using a different IDE than NetBeans, add the appropriate patterns to your user global ~/gitignore file (rather than modifying the Maestro project .gitignore).
 
 === XAMPP ===
-Testing Maestro code requires a web server and MySQL database server, and [http://www.apachefriends.org/en/xampp.html XAMPP] is an easy-to-use installer that bundles the Apache web server, MySQL database server and PHP server side language processor.
+Testing Maestro code requires a web server and database server, and [http://www.apachefriends.org/en/xampp.html XAMPP] is an easy-to-use installer for Apache (web server) and MySQL (database server), and also includes the PHP server side language processor.
 
 ''Restart Apache after making any changes to the Apache httpd.conf or PHP php.ini configuration files.''
 
