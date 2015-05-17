@@ -130,6 +130,8 @@ The Yii Framework Plugin includes:
 * Hyperlink navigation to view file''
 
 ==== Create a Database Service ====
+NetBeans includes the Database Explorer, which lets you connect to databases and view their content. You can create, modify, and delete tables, columns, and indices in your databases directly from within NetBeans. 
+
 Create a database service for the local (XAMPP) MySQL server by accessing the Services window, right-click on Databases and register the local MySQL server.
 
 ==== Configure Code Completion ====
