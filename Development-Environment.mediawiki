@@ -1,4 +1,4 @@
-Maestro is a web application coded using the PHP Yii framework, with a MySQL-compatible back-end database. This page shows how to create a suitable Windows-based development environment, however it is only a suggestion and you are free to create your own environment based on your own specific needs and tastes.
+Maestro is a web application coded using the PHP Yii framework, with a MySQL-compatible back-end database. This page shows how to create a suitable Windows-based development environment for Maestro. However, it is only a suggestion and you are free to create your own environment based on your own specific needs and tastes.
 
 == Primary applications ==
 === Git Extensions ===
@@ -58,7 +58,7 @@ The Yii framework itself writes files during application execution that should n
 If you are using a different IDE than NetBeans, add the appropriate patterns to your user global ~/gitignore file (rather than modifying the Maestro project .gitignore).
 
 === XAMPP ===
-Testing Maestro code requires a web server and MySQL database server. [http://www.apachefriends.org/en/xampp.html XAMPP (or WAMP)] is an easy-to-use Windows installer for the Apache web server, MySQL database server and PHP server side language processor.
+Testing Maestro code requires a web server and MySQL database server, and [http://www.apachefriends.org/en/xampp.html XAMPP] is an easy-to-use installer that bundles the Apache web server, MySQL database server and PHP server side language processor.
 
 ''Restart Apache after making any changes to the Apache httpd.conf or PHP php.ini configuration files.''
 
