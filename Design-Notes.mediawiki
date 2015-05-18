@@ -1,13 +1,17 @@
-== First Order Objects ==
+== Significant Maestro Objects ==
 
-* Issue
-* Part (aka configuration item, or CI)
-* Project
-* Stock (aka stock item, serial number, lot or batch)
-* User
+* Issue - a defect, task, or potential requirement.
+* Order - a demand specification for stock.
+* Part - a piece or segment of a design, usually identified by assignment of a *part number*.
+* Project - a temporary endeavor to achieve a specific goal.
+* Stock - the *specific* physical realization of a part (usually identified with a *serial number* or *lot number*).
+* User - a person who interacts with Maestro (and has associated authorizations).
 
 == Yii Extensions ==
 Maestro incorporates the following Yii Extensions.
+
+=== CSV Export ===
+Exporting data in CSV format is done using [http://www.yiiframework.com/extension/csvexport ECSVExport].
 
 === PDF Generation ===
 PDF documents are generated using [http://www.yiiframework.com/extension/pdf Yii-PDF] with [http://html2pdf.fr/en/default HTML2PDF] ([https://github.com/spipu/html2pdf HTML2PDF GitHub repo]).   
@@ -17,6 +21,5 @@ This combination was chosen over other alternatives because of:
 * HTML2PDF goals are aligned with Maestro, HTML2PDF "... has been designed to handle mainly TABLE intertwined to generate invoices delivery, and other official documents" ([http://html2pdf.fr/en/default HTML2PDF website], retrieved 2015-05-12).
 * A fully self-contained solution (with Maestro), providing simple cross-platform operation compared to options that require installing additional server software.
 
-=== CSV Export ===
-Exporting data in CSV format is done using [http://www.yiiframework.com/extension/csvexport ECSVExport].
-
+=== rbacui ===
+rbacUI [http://www.yiiframework.com/extension/rbacui rbacUI] is used to provide the user interface for Maestro's RBAC (role based access control). 
