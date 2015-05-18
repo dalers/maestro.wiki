@@ -22,4 +22,4 @@ This combination was chosen over other alternatives because of:
 * A fully self-contained solution (with Maestro), providing simple cross-platform operation compared to options that require installing additional server software.
 
 === rbacui ===
-rbacUI [http://www.yiiframework.com/extension/rbacui rbacUI] is used to provide the user interface for Maestro's RBAC (role based access control). 
+[http://www.yiiframework.com/extension/rbacui rbacUI] provide the user interface for Maestro's RBAC (role based access control) system. 
