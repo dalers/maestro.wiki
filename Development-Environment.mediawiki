@@ -1,4 +1,4 @@
-Maestro is a web application coded using the PHP Yii framework, with a MySQL-compatible back-end database. This page shows how to create a suitable Windows-based development environment for Maestro. However, it is only a suggestion and you are free to create your own environment based on your own specific needs and tastes.
+Maestro is a web application coded using the PHP Yii framework, with a MySQL-compatible back-end database. This page shows how to create a suitable Windows-based development environment for Maestro. However, it is only a suggestion and you are free to create your own environment based on your own specific needs and tastes. For example, although I'm generally coding Maestro using NetBeans on Windows, I test on a local virtual machine running FreeBSD.
 
 == Primary applications ==
 === Git Extensions ===
