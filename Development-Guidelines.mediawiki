@@ -49,10 +49,10 @@ Single line comments shall use "//" syntax.
 
 The basic development process is:
 
-* Fork the [http://www.github.com/maestrobpm/maestro maestrobpm/maestro] project to your GitHub account
+* Fork the [http://www.github.com/dalers/maestro maestro project repo] to your GitHub account
 * Clone your fork to your development system
 * Push local changes to your fork
-* Send a Pull Request from your fork to the [http://www.github.com/maestrobpm/maestro maestro project]
+* Send a Pull Request from your fork to the [http://www.github.com/dalers/maestro maestro project]
 
 === Repository Branches ===
 '''''All development is currently done in the master branch of the project repository. The procedure described below will be adopted after the Maestro project has matured further..'''''
