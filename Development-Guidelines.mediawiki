@@ -5,7 +5,7 @@ Various development practices are documented here for consistency.
 When developing a new feature, consider whether it will likely serve the "greater good" of the Maestro community. If the feature is specific to your needs but not likely those of others, merging it into the project repository may not be appropriate.
 
 * Share your intentions with the community at a preliminary stage, and be prepared to accept that your idea may need refinement, or may not even be in the best interests of the Maestro project.
-* Structure Commits and Pull Requests so they tell a natural and useful story to developers coming after you.
+* Structure Commits and Pull Requests to tell a natural and useful story to other developers.
 
 == Issue Driven Development ==
 
@@ -17,11 +17,11 @@ Pull Requests are reviewed by a project maintainer before being merged into the 
 
 == Coding Style ==
 
-The following is paraphrased from a forum post from Qiang Xue, the creator of Yii, and provides a background to Yii coding style:
+The following is paraphrased from a [http://www.yiiframework.com/forum/index.php/topic/3667-coding-standard/ forum post by Qiang Xue (creator of Yii)], which helps explain Yii's coding style.
 
 </br>
 
-''In general, be frugal writing code, no spacing around brackets and operators, no extra brackets enclosing single if-statements, and use tabs instead of spaces for indentation (with a tab set to 4 spaces). Yii doesn't add spaces around brackets and operators because it requires more typing (about 20% more), and it makes code less consistent because people sometimes omit spaces in some places - which makes global searching a pain.'' ([http://www.yiiframework.com/forum/index.php/topic/3667-coding-standard/ forum post]).
+''In general, be frugal writing code, no spacing around brackets and operators, no extra brackets enclosing single if-statements, and use tabs instead of spaces for indentation (with a tab set to 4 spaces). Yii doesn't add spaces around brackets and operators because it requires more typing (about 20% more), and it makes code less consistent because people sometimes omit spaces in some places - which makes global searching a pain.''.
 
 For more specific information, refer to:
 
