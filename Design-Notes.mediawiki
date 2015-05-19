@@ -1,3 +1,5 @@
+This page documents key aspects of Maestro design.
+
 == Significant Maestro Objects ==
 
 * Issue - a defect, task, or potential requirement.
