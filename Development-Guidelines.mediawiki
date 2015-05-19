@@ -1,4 +1,4 @@
-Various development practices are documented here for consistency.
+Preferred development practices are documented here for consistency.
 
 == Development Considerations ==
 
