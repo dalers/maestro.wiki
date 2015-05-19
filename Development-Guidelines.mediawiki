@@ -43,7 +43,7 @@ Strive to include documentation in your code that follows the examples in Maestr
 === In-line Comments ===
 Single line comments shall use "//" syntax.
 
- // this is the correct syntax for a single-line comment
+ //this is the correct syntax for a single-line comment
 
 == Development Process ==
 
