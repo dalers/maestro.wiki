@@ -131,15 +131,15 @@ To merge the work in the new branch back into the master branch (before, for exa
 
 To contribute your work back to the Maestro project, send the GitHub maestrobpm/maestro project a pull request.
 
-== Release Process ==
+=== Releases ===
 
-A '''''Release''''' is the unique collection of files that make up Maestro at a particular point in time. Each release is assigned a unique '''''Version Number''''' for reference (e.g. "The widget feature was added in version 3"). The amount of change between one release and another can be inferred by comparing their respective versions.
+A '''''Release''''' is a unique collection of Maestro files, and given a unique '''''Version Number''''' for reference (e.g. "The widget feature was added in version 3.1"). The amount of change between one release and another can be inferred by comparing their respective version numbers (e.g. v3.1 compared to v2.4).
 
 Maestro releases follow the [http://semver.org Semantic Versioning specification] (the  [http://en.wikipedia.org/wiki/Software_versioning Wikipedia Software Versioning] article provides a nice review of versioning practices).
 
-When the develop branch is ready for the next release, a new release branch is created for final stabilization work - named according to the intended major and minor release number (e.g., "release-1.6"). A release branch should include only fine stabilization changes leading to the release, followed by any maintenance releases. If stabilization is expected to require considerable effort, consider creating a feature branch for gross stabilization first (named according to the eventual release, e.g. "2.0-alpha").
+When the code in the develop branch is almost ready to be released, a new release branch is created for final stabilization work - named according to the intended major and minor release number (e.g., "release-1.6"). A release branch should include only fine stabilization changes leading to the release, followed by any maintenance releases. If stabilization is expected to require considerable effort, a feature branch should be used first for gross stabilization, named according to the eventual release (e.g. "2.0-alpha").
 
-When the release branch is stable and suitable for release, it is tagged with a release identifier (e.g., 1.4.6, 1.5.0) and announced.
+When the release branch is deemed suitable for release, it is tagged with a release identifier (e.g., "1.4.6") and announced.
 
 == Wiki ==
 This wiki intends to provide well-organized consistent information firstly for Maestro developers, but also Maestro administrators and end users. Articles in this Wiki can be viewed by anyone, and currently any GitHub member can create and edit articles.
