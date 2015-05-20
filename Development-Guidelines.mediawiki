@@ -132,7 +132,7 @@ To contribute your work back to the Maestro project, send the GitHub maestrobpm/
 
 === Releases ===
 
-A '''''Release''''' is a unique collection of Maestro files, and given a unique '''''Version Number''''' for reference (e.g. "The widget feature was added in version 3.1"). The amount of change between one release and another can be inferred by comparing their respective version numbers (e.g. v3.1 compared to v2.4).
+A '''''Release''''' is a unique collection of Maestro files, referred to by a unique '''''Version Number''''' (e.g. "The widget feature was added in version 3.1"). The degree of change between one release and another can be inferred by comparing their respective version numbers (e.g. v3.1 compared to v2.4).
 
 Maestro releases follow the [http://semver.org Semantic Versioning specification] (the  [http://en.wikipedia.org/wiki/Software_versioning Wikipedia Software Versioning] article provides a nice review of versioning practices).
 
