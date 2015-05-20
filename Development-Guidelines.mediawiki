@@ -7,8 +7,7 @@ When developing a new feature, consider whether it will likely serve the "greate
 * Share your intentions with the community at a preliminary stage, and be prepared to accept that your idea may need refinement, or may not even be in the best interests of the Maestro project.
 * Structure Commits and Pull Requests to tell a natural and useful story to other developers.
 
-== Issue Driven Development ==
-
+=== Issue Driven Development ===
 Before starting development on a new feature development or fixing a bug, check to see if a related issue already exists in the [https://github.com/dalers/maestro/issues Maestro issue tracker], and if not, create one and assign it to yourself. This allows the project team to easily understand who is working on what. 
 
 All changes to the project repository must be initiated using a ''Pull Request'' from a fork on GitHub, referencing the associated issue in the commit message and Pull Request.
