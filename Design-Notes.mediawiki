@@ -4,9 +4,9 @@ This page documents key aspects of Maestro design.
 
 * Issue - a defect, task, or potential requirement.
 * Order - a demand specification for stock.
-* Part - a piece or segment of a design, usually identified by assignment of a *part number*.
+* Part - a piece or segment of a design, identified with a '''Part Number'''. A ''part'' can also be called a ''Configuration Item''.
 * Project - a temporary endeavor to achieve a specific goal.
-* Stock - the *specific* physical realization of a part (usually identified with a *serial number* or *lot number*).
+* Stock - the specific physical realization of a part, identified with a '''Serial Number''' or '''Lot Number''' (a ''Serial Number'' if each stock item is uniquely identified, a ''Lot Number'' if a group of stock items are collectively identified).
 * User - a person who interacts with Maestro (and has associated authorizations).
 
 == Yii Extensions ==
