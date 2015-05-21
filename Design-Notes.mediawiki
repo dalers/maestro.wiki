@@ -13,7 +13,7 @@ This page documents key aspects of Maestro design.
 Maestro incorporates the following Yii Extensions.
 
 === CSV Export ===
-Exporting data in CSV format is done using [http://www.yiiframework.com/extension/csvexport ECSVExport].
+Exporting data in CSV format is done using [http://www.yiiframework.com/extension/csvexport ECSVExport]. ECSVExport uses a BSD 2-Clause license.
 
 === PDF Generation ===
 PDF documents are generated using [http://www.yiiframework.com/extension/pdf Yii-PDF] with [http://html2pdf.fr/en/default HTML2PDF] ([https://github.com/spipu/html2pdf HTML2PDF GitHub repo]).   
@@ -23,4 +23,4 @@ This combination was chosen over the alternatives considered ([http://wkhtmltopd
 * Business-friendly licensing. Yii-PDF uses a BSD license (the same as Maestro does), and its underlying HTML2PDF and PHP5 TCPDF library use the LGPL. mpdf uses the GPL, which is not compatible with Maestro's business-friendly goal (or its BSD license).
 
 === rbacui ===
-[http://www.yiiframework.com/extension/rbacui rbacUI] provide the user interface for Maestro's RBAC (role based access control) system. 
+[http://www.yiiframework.com/extension/rbacui rbacUI] is used to provide a user interface for Maestro's RBAC (Role Based Access Control) system. rbacui uses a BSD 2-Clause license.
