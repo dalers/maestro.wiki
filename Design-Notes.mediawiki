@@ -18,7 +18,7 @@ Exporting data in CSV format is done using [http://www.yiiframework.com/extensio
 === PDF Generation ===
 PDF documents are generated using [http://www.yiiframework.com/extension/pdf Yii-PDF] with [http://html2pdf.fr/en/default HTML2PDF] ([https://github.com/spipu/html2pdf HTML2PDF GitHub repo]).   
 
-This combination was chosen over the alternatives considered ([http://wkhtmltopdf.org/ wkhtmltopdf] and [www.mpdf1.com mpdf]) for the following reasons:
+This combination was chosen over the alternatives considered ([http://wkhtmltopdf.org/ wkhtmltopdf] and [http://www.mpdf1.com/ mpdf]) because:
 * Self-contained. YiiPDF/HTML2PDF can be easily embedded in Maestro. wkhtmltopdf requires separate server-side installation (wkhtmltopdf typically runs as a stand-alone executable).
 * Business-friendly license. Yii-PDF uses a BSD license (the same as Maestro), and underlying HTML2PDF and PHP5 TCPDF library uses the LGPL. mpdf is GPL.
 
