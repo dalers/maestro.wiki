@@ -2,7 +2,7 @@ This page documents key aspects of Maestro's design.
 
 == Significant Maestro Objects ==
 
-* Issue - a defect, task, or potential requirement.
+* Issue - a defect, task or requirement.
 * Order - a demand specification for stock.
 * Part - a piece or segment of a design, identified with a ''Part Number''. A part can also be called a ''Configuration Item''.
 * Project - a temporary endeavor to achieve a specific goal.
