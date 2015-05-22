@@ -16,7 +16,7 @@ Maestro incorporates the following Yii Extensions.
 Maestro uses [http://www.yiiframework.com/extension/csvexport ECSVExport] to save grid data in CSV format. ECSVExport uses a BSD 2-Clause license.
 
 === Yii-PDF ===
-Maestro uses [http://www.yiiframework.com/extension/pdf Yii-PDF] (with underlying [http://html2pdf.fr/en/default HTML2PDF] ([https://github.com/spipu/html2pdf repo] and [http://www.tcpdf.org/index.php TCPDF]) to save PDF documents.
+Maestro uses [http://www.yiiframework.com/extension/pdf Yii-PDF] with underlying [http://html2pdf.fr/en/default HTML2PDF] ([https://github.com/spipu/html2pdf repo]) and [http://www.tcpdf.org/index.php TCPDF] to save PDF documents.
 
 Yii-PDF was chosen over [http://wkhtmltopdf.org/ wkhtmltopdf] and [http://www.mpdf1.com/ mpdf] because:
 * Yii-PDF is self-contained and can be embedded in Maestro, wkhtmltopdf requires separate server-side installation.
