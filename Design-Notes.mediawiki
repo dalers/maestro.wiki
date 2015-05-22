@@ -18,9 +18,9 @@ Maestro uses [http://www.yiiframework.com/extension/csvexport ECSVExport] to sav
 === Yii-PDF/HTML2PDF ===
 Maestro uses [http://www.yiiframework.com/extension/pdf Yii-PDF] with [http://html2pdf.fr/en/default HTML2PDF] (HTML2PDF [https://github.com/spipu/html2pdf repo]) to save PDF documents.
 
-This combination was chosen over [http://wkhtmltopdf.org/ wkhtmltopdf] or [http://www.mpdf1.com/ mpdf] because:
-* Self-contained. YiiPDF/HTML2PDF can be easily embedded in Maestro. wkhtmltopdf requires separate server-side installation.
-* Business-friendly licensing. Yii-PDF uses a BSD license (the same as Maestro does), and its underlying HTML2PDF and PHP5 TCPDF library use the LGPL. mpdf uses the GPL, which is not compatible with Maestro's business-friendly goal (or its BSD license).
+Yii-PDF/HTML2PDF was chosen over [http://wkhtmltopdf.org/ wkhtmltopdf] and [http://www.mpdf1.com/ mpdf] because it:
+* is self-contained. YiiPDF/HTML2PDF can be embedded in Maestro, wkhtmltopdf requires separate server-side installation.
+* uses a business-friendly license. Yii-PDF uses the BSD 2-Clause license (and its underlying HTML2PDF and PHP5 TCPDF library use the LGPL), while mpdf uses the GPL.
 
 === rbacui ===
 Maestro uses [http://www.yiiframework.com/extension/rbacui rbacUI] to provide the user interface for Maestro's RBAC (Role Based Access Control) system. rbacui uses a BSD 2-Clause license.
