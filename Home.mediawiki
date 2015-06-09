@@ -10,12 +10,12 @@ A competency is a skill required by a worker in order to perform a certain activ
 
 [https://github.com/dalers/maestro/wiki/Module:-Competencies more...]
 
-== Documents ==
-The Maestro Documents module manages documents related to PLM processes (parts, drawings, datasheets, work instructions...) in a controlled environment, providing visible trusted history. 
+== Files ==
+The Maestro Files module manages document files related to PLM processes (parts, drawings, datasheets, work instructions...) in a controlled environment, providing visible trusted history. 
 
-Organizations generally have many documents in addition to those specifically related to PLM, which can also be managed in the Maestro Document module. More generally, the Maestro Document module can also called a ''Knowledge Base''.
+Organizations typically have many documents in addition to those specifically related to PLM, which can also be managed by the Maestro Files module.
 
-[https://github.com/dalers/maestro/wiki/Module:-Documents more...]
+[https://github.com/dalers/maestro/wiki/Module:-Files more...]
 
 == Issues ==
 An Issue is an observation of some generally undesired behavior. The Maestro Issue module provides a structure for recording issues and managing their resolution. An issue in Maestro can be linked directly to a part (an issue with the design or specification) and or a stock item (a specific serial number or batch).
