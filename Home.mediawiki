@@ -42,6 +42,6 @@ Stock consists of physical items, compared to a Part which is the specification 
 [https://github.com/dalers/maestro/wiki/Module:-Stock more...]
 
 == Users ==
-The Maestro Users module manages employee information (e.g. contact information, hours and location of work, salary, etc.). The Maestro Users module provides a single point of truth for user information.
+The Maestro Users module manages user information (e.g. login name and password, email address, etc.), as well as user privileges (which actions a user is permitted to perform). The Maestro Users module provides a single point of truth for user information.
 
 [https://github.com/dalers/maestro/wiki/Module:-Users more...]
