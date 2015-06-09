@@ -10,6 +10,11 @@ A competency is a skill required by a worker in order to perform a certain activ
 
 [https://github.com/dalers/maestro/wiki/Module:-Competencies more...]
 
+== Customers ==
+Every organization has customers. Regardless of the type of organization, an organization exists to deliver products, services or both. Maestro manages Customers in an integrated manner, including relationships to Parts, Issues, and Stock.
+
+[https://github.com/dalers/maestro/wiki/Module:-Customers more...]
+
 == Files ==
 The Maestro Files module manages document files related to PLM processes (parts, drawings, datasheets, work instructions...) in a controlled environment, providing visible trusted history. 
 
@@ -28,6 +33,11 @@ Other names for an issue management system include FRACAS (''Failure Reporting a
 The Maestro Parts module provides Product Lifecycle Management (PLM) to control design specifications (custom parts and commercial-off-the-shelf), part sources (vendor and/or OEM manufacturer), parts lists or bills of materials (BOMs), and related documents (user manuals, drawings, CAD files, assembly and test procedures, etc.). The Maestro Parts module includes change management processes, conforming to industry best practices and supporting regulatory requirements in controlled industries.
 
 [https://github.com/dalers/maestro/wiki/Module:-Parts more...]
+
+== Orders ==
+The Maestro Orders module identifies stock demand and satisfaction.
+
+[https://github.com/dalers/maestro/wiki/Module:-Orders more...]
 
 == Projects ==
 The Maestro Projects module provides a framework to identify and manage projects undertaken by an organization. By managing projects more effectively, project goals are reached sooner and at a lower cost.
