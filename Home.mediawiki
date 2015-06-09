@@ -6,7 +6,7 @@ Quick Links
 * [https://github.com/dalers/maestro/wiki/SCC-QSM Swift Construction Company Quality System Manual]
 
 == Competencies ==
-A competency is a skill required by a worker in order to perform a certain activity. Regulated industries often prescribe competency requirements to ensure employees posses the necessary skills to perform assigned tasks. The Maestro Competency module works together with the Parts module to manage the set of overall competencies required to execute the various processes related to parts, and with the Users module to check that an employees possesses the required competencies to perform assigned activities.
+A competency is a skill required by a worker in order to perform a certain activity. Regulated industries often prescribe competency requirements to ensure employees posses the necessary skills to perform assigned tasks. The Maestro Competency module works together with the Parts module to manage the set of overall competencies required to execute the various processes related to parts, and with the Users module to confirm an employees possesses the required competencies in order to perform assigned activities.
 
 [https://github.com/dalers/maestro/wiki/Module:-Competencies more...]
 
