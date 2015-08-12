@@ -6,7 +6,7 @@ Quick Links
 * [https://github.com/dalers/maestro/wiki/SCC-QSM Swift Construction Company Quality System Manual]
 
 == Overview ==
-Maestro is based on a inter-related modules.
+Maestro is based on inter-related modules.
 
 [[http://www.dalescott.net/wp-content/uploads/2012/12/graphics-visio-modules.png]]
 
