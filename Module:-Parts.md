@@ -16,7 +16,7 @@ SCC PLM data follows the development of the ''Aircraft Wireless Receiver''. The 
 
 ### Iteration 1 - Prototype Printed-Circuit-Assembly
 
-The 20000004 Rev 00 Parts List was released with child parts and assemblies for building a small number of prototype units. The assembly included an earphone, wire for a stubby antenna and preliminary user manual, but no enclosure. Manufacturing process documentation included a product part breakdown structure diagram, a work instruction for packing beta test units and a work instruction for fabricating PN 20000001, a custom inductor.
+The 10000001 Rev 00 Parts List was released with child parts and assemblies for building a small number of prototype units. The assembly included an earphone, wire for a stubby antenna and preliminary user manual, but no enclosure. Manufacturing process documentation included a product part breakdown structure diagram, a work instruction for packing beta test units and a work instruction for fabricating PN 20000001, a custom inductor.
 
     Part Numbers
     ========================================
