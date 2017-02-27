@@ -134,24 +134,18 @@ Although the source for part is not considered to be part of its formal identifi
 
 Source information is a critical component of product lifecycle management, and the designer specifying the part must also specify allowed manufacturers and the OEM part number if applicable. The vendor for the part (who the part can be purchased from, not necessarily the same as the part's manufacturer) should also be specified for convenience when purchasing.
 
-=== Part Stock Class (4.2) ===
-The part stock class is used for reporting on inventory. Although it is not directly related to product data, it is included here for reference when considering the impact of product data changes.
+=== Part Inventory Category (4.2) ===
+The part inventory category is used for reporting on inventory, and is convenient to include in product data.
 
 {|
 |-
 | '''Category''' || '''Category Definition'''
 |-
-| FIN   || Final Assembly (aka Catalog)
+| MECH   || Mechanical parts
 |-
-| SUB   || Sub-Assembly (aka Assembly)
+| ELEC   || Electrical and Electronic parts
 |-
-| DET   || Detail (aka Made-From)
-|-
-| BOF   || Bought-Out-Finished (aka COTS)
-|-
-| HDWR  || Hardware (aka Shop Supplies)
-|-
-| RAW   || RAW
+| RADIOS || Product line finished goods
 |}
 
 === Supporting Documents (4.3) ===
