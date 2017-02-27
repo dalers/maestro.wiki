@@ -6,7 +6,7 @@ SCC PLM data follows the development of the ''Aircraft Wireless Receiver''. The 
 
 ## Project Timeline
 
-A _Release_ is the creation or update of a logical set of items and supporting documentation. There are five distinct releases in the Aircraft Wireless product lifecycle.
+A _Release_ is the creation or update of a logical set of items and supporting documentation. This may be to publish information for review, to support other processes such as purchasing or manufacturing, or to recognize a milestone in the development project. There are five distinct releases in the Aircraft Wireless product lifecycle.
 
 | Release   | Name              | Date       | Description                              |
 | --------- | ----------------- | ---------- | ---------------------------------------- |
@@ -261,7 +261,7 @@ Examples:
 
 ### Revision Level
 
-When a part is first ''released'' (generally meaning made available for others to review, procure, manufacture, etc.), it is assigned revision level "0" (zero). Should it be desired to modify the part (e.g. to correct a unforeseen design defect, improve quality or reduce cost), the modification should be done in a way that the part remains backwards compatible (meaning the revised part can replace the un-revised part in any parent assembly) and the revision level of the part is incremented (i.e., if before the part was modified it had revision level "3", the part after modification will be revision level "4"). If the revised part would not be backwards compatible, it should be assigned a new part number.
+When a part is first ''released'' it is assigned revision level "0" (zero). Should it be desired to modify the part (e.g. to correct a unforeseen design defect, improve quality or reduce cost), the modification should be done in a way that the part remains backwards compatible (meaning the revised part can replace the un-revised part in any parent assembly) and the revision level of the part is incremented (i.e., if before the part was modified it had revision level "3", the part after modification will be revision level "4"). If the revised part would not be backwards compatible, it should be assigned a new part number.
 
 ### Part Title
 
