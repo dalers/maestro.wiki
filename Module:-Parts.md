@@ -6,7 +6,7 @@ SCC PLM data follows the development of the ''Aircraft Wireless Receiver''. The 
 
 ## Project Timeline
 
-There are five distinct releases in the product lifecycle of the Aircraft Wireless. 
+There are five distinct _releases_ in the Aircraft Wireless product lifecycle.
 
 | Release   | Name              | Date       | Description                              |
 | --------- | ----------------- | ---------- | ---------------------------------------- |
