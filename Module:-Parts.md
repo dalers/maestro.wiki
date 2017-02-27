@@ -6,7 +6,9 @@ SCC PLM data follows the development of the ''Aircraft Wireless Receiver''. The 
 
 ## Project Timeline
 
-| Iteration | Name              | Date       | Description                              |
+There are five distinct releases in the product lifecycle of the Aircraft Wireless. 
+
+| Release   | Name              | Date       | Description                              |
 | --------- | ----------------- | ---------- | ---------------------------------------- |
 | 1         | Prototype         | 2013-01-01 | PCA-level for prototyping (no enclosure) |
 | 2         | PCB Revision      | 2013-01-02 | Revised PCB layout                       |
@@ -14,7 +16,7 @@ SCC PLM data follows the development of the ''Aircraft Wireless Receiver''. The 
 | 4         | Mfg Improvements  | 2013-01-04 | Cost and quality improvements            |
 | 5         | Field Service Kit | 2013-01-05 | Field service parts kit                  |
 
-### Iteration 1 - Prototype Printed-Circuit-Assembly
+### Release 1 - Prototype Printed-Circuit-Assembly
 
 The 10000001 Rev 00 Parts List was released with child parts and assemblies for building a small number of prototype units. The assembly included an earphone, wire for a stubby antenna and preliminary user manual, but no enclosure. Manufacturing process documentation included a product part breakdown structure diagram, a work instruction for packing beta test units and a work instruction for fabricating PN 20000001, a custom inductor.
 
@@ -75,7 +77,7 @@ The 10000001 Rev 00 Parts List was released with child parts and assemblies for 
     >f+++++++++ 90000012/Maplin-crystal-earph-LB25C.pdf
     >f+++++++++ 90000013/BICC-General-Carol-Hookup-Wire.pdf
 
-### Iteration 2 - Revised PCB
+### Release 2 - Revised PCB
 
 The electrical schematic was revised to correct connectivity of the PCB-type inductor, the PCB design was revised to correct the inductor layout, and new PCB CAM files were generated. The mechanical dimensions of the PCB were also corrected, a Master Drawing for the PCB was created, and an assembly drawing and work instruction were created for assembly of the circuit board. In addition, the work instruction for the custom inductor PN 20000001 was updated with format changes. The rev level of the PN 20000001 was not changed, as no changes were made to the part (i.e. fit, form and function of the inductor were not affected by the work instruction change).
 
@@ -97,7 +99,7 @@ The electrical schematic was revised to correct connectivity of the PCB-type ind
     >f+++++++++ 20000003/20000003_WI-00.odt
     >f+++++++++ 20000003/20000003_WI-00.pdf
 
-### Iteration 3 - Top-level Marketing Assembly (product release)
+### Release 3 - Top-level Marketing Assembly (product release)
 
 The product Parts List was restructured for release of the product, and a new top-level marketing assembly part number was created. An enclosure with hardware was added, the manual and earphone were moved to the marketing assembly, and the stubby antenna was removed and the user manual was updated. 
 
@@ -168,7 +170,7 @@ The product Parts List was restructured for release of the product, and a new to
     >f+++++++++ 90000017/Hookup.pdf
     >f+++++++++ 90000018/Hookup.pdf
 
-### Iteration 4 - Cost and Quality Improvements
+### Release 4 - Cost and Quality Improvements
 
 To aid assembly and test, the circuit board orientation in the enclosure was inverted (mounting copper-side up now instead of component-side up), allowing direct access to circuit board components and off-board wiring while mounted in the enclosure. The location of the holes in the enclosure base and lid were adjusted for the new circuit board orientation, and the enclosure artwork modified accordingly. To document the changes, the PCA assembly diagram and work instruction were updated for the tuning capacitor being mounted on the opposite side of the PCB, and the enclosure-level assembly diagram and work instruction were updated for PCA mounting change (orientation and new shorter standoffs).
 
@@ -205,7 +207,7 @@ To aid assembly and test, the circuit board orientation in the enclosure was inv
     >f+++++++++ 20000003/20000003_WI-01.pdf
     >f+++++++++ 80000006/Keystone-M55-prod31.pdf
 
-### Iteration 5 - Field Service Kit
+### Release 5 - Field Service Kit
 
 A kit of parts useful for field service was released. The service kit and contents was created in response to requests from field service technicians to provide more effective and efficient field service.
 
