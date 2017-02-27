@@ -134,8 +134,8 @@ Although the source for part is not considered to be part of its formal identifi
 
 Source information is a critical component of product lifecycle management, and the designer specifying the part must also specify allowed manufacturers and the OEM part number if applicable. The vendor for the part (who the part can be purchased from, not necessarily the same as the part's manufacturer) should also be specified for convenience when purchasing.
 
-=== Part Inventory Category (4.2) ===
-The part inventory category is used for reporting on inventory, and is convenient to include in product data.
+=== Inventory Category (4.2) ===
+Inventory categories are used for reporting on part inventory, and it is convenient to include Inventory Category in product data.
 
 {|
 |-
