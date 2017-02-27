@@ -6,7 +6,7 @@ SCC PLM data follows the development of the ''Aircraft Wireless Receiver''. The 
 
 ## Project Timeline
 
-A _Release_ is the creation or update of a logical set of items and supporting documentation. This may be to publish information for review, to support other processes such as purchasing or manufacturing, or to recognize a milestone in the development project. There are five distinct releases in the Aircraft Wireless product lifecycle.
+A _Release_ is the creation or update of a logical set of items and supporting documentation. This may be to publish information for review, to support processes such as purchasing or manufacturing, or to recognize a milestone in the development project. There are five distinct releases in the Aircraft Wireless product lifecycle.
 
 | Release   | Name              | Date       | Description                              |
 | --------- | ----------------- | ---------- | ---------------------------------------- |
