@@ -1,6 +1,6 @@
 [return to main page](https://github.com/dalers/maestro/wiki)
 
-Maestro Product Lifecycle Management (PLM) is concerned with the parts and assemblies that make up a product, their manufacturing process, and changes made to this information over time.
+The Maestro _**Parts**_ module is concerned with Product Lifecycle Management (PLM), the parts and assemblies that make up a product, manufacturing process, and changes made over the life of product.
 
 SCC PLM data follows the development of the ''Aircraft Wireless Receiver''. The wireless receives amplitude modulated (AM) signals in the commercial broadcast medium-wave spectrum of 530 kHz – 1710 kHz, and requires no external power.
 
