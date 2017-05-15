@@ -14,7 +14,7 @@ For additional information on the SCC Quality Management System, please contact:
  Fax: 1 315 123-4568
  Email: info@scc.local 
 
-== General (1.) ==
+== (1) General ==
 
 Providing clarity is a challenge for all organizations. Clarity is achieved by having agreement within an organization on fundamental drivers, and provides employees at every level with a common vocabulary and shared set of assumptions. Clarity enables employees to make decisions and resolve issues without escalating it or leaving a situation ambiguous (both of which reduce clarity).
 
