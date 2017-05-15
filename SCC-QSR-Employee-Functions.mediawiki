@@ -34,7 +34,7 @@ The Director, HR, shall be responsible for maintaining this document, under the 
     +-- Director, Finance
     |   +-- AP Clerk
     |   \-- AR Clerk
-    +-- Director, MIS
+    +-- Director, MIS/IT
     +-- Director, Quality
     +-- Director, Legal
     \-- Director, HR
