@@ -90,9 +90,9 @@ Information critical to the successful operation of the SCC is documented in the
 * Trust means that the information has not been altered or manipulated in a way that is not visible.
 
 Controlled documents of the SCC Quality Management System (QMS) are:
-* The '''Quality System Manual'' (QSM) describes how one follows the SCC Quality Management System (QMS), and for all purposes is the instruction manual for SCC operations.
+* The '''Quality System Manual''' (QSM) describes how one follows the SCC Quality Management System (QMS), and for all purposes is the instruction manual for SCC operations.
 * A '''Quality System Procedure''' (QSP) is directly referenced by the QSM and describes a set of actions to accomplish a particular goal within the scope of the QSM.
-* A '''Quality System Record'' is evidence proving compliance with the QSM or execution of a QSP.
+* A '''Quality System Record''' is evidence proving compliance with the QSM or execution of a QSP.
 * A '''Quality System Form''' (QSF) describes data required to be captured by the QSM or a QSP. A QSM may be a template for storing data, and the "completed" QSM becomes a QSR (e.g. a paper form or spreadsheet). The following forms shall be used to create new documents as indicated: 
 ** [[SCC QSF Quality System Procedure (QSP) | QSP Form]]
 ** [[SCC QSF Quality System Record (QSR) | QSR Form]]
