@@ -1,6 +1,6 @@
 This page documents key aspects of Maestro's design.
 
-== Significant Maestro Objects ==
+== First Order Data ==
 
 * Issue - a defect, task or requirement.
 * Order - a demand specification for stock.
