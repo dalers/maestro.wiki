@@ -2,7 +2,6 @@ Maestro<sup>TM</sup> is a cohesive ERP system for product development project te
 
 Quick Links
 * [https://github.com/dalers/maestro/blob/master/README.md Maestro project README]
-* [https://github.com/dalers/maestro/wiki/Guided-tour Maestro Guided Tour]
 * [https://github.com/dalers/maestro/wiki/SCC-QSM Swift Construction Company Quality System Manual]
 
 == Overview ==
