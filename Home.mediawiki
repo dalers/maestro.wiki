@@ -1,4 +1,4 @@
-Maestro<sup>TM</sup> is a cohesive ERP system for product development project teams and related stakeholders to manage and control critical information, with an emphasis on processes related to parts, projects, stock and manufacturing, issues and users. Conceptually, Maestro is composed of a number of individual but inter-related modules.
+Maestro<sup>TM</sup> is a conceptual ERP system for product development project teams and related stakeholders to manage and control critical information, with an emphasis on processes related to parts, projects, stock and manufacturing, issues and users. Maestro is composed of a number of individual but inter-related modules.
 
 Quick Links
 * [https://github.com/dalers/maestro/blob/master/README.md Maestro project README]
