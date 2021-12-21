@@ -20,7 +20,7 @@ You receive an automatic license when:
 
 1. You exclusively use the Maestro trademark to either extend or improve the Maestro software, or to encourage the use of the Maestro software (in short “foster the Maestro software” ).
 
-### Examples of “fostering the Maestro software”:
+Examples of “fostering the Maestro software”:
 
 * a course entitled “How to use Maestro in your business” organized by a local non-profit organization;
 * an open access monthly journal called “Maestro Coding magazine”;
@@ -29,12 +29,12 @@ You receive an automatic license when:
 * a website “Maestrohalloffame.com” with pictures of famous Maestro contributors;
 * administering a database with Maestro bugs and corresponding workarounds.
 
-### Examples which do not qualify as “fostering the Maestro software”:
+Examples which do not qualify as “fostering the Maestro software”:
 
 * creating a Maestro fork “ImprovedMaestro”;
 * publishing a website “MaestroHallOfShame.com” with pictures of infamous Maestro contributors.
 
-### Examples of not “exclusively to foster the Maestro software”:
+Examples of not “exclusively to foster the Maestro software”:
 
 * a charitable organization selling t-shirts with the Maestro trademark to sponsor its fight against global warming;
 * a company selling t-shirts with the Maestro trademark, while donating 25% of the profits to Maestro developers.
@@ -72,12 +72,14 @@ Example titles for which the license grant procedure must be followed, because a
 * A Maestro trademark is used for the title of a camp or meet-up. Examples:
 * “Maestro Bootcamp 2009”, “Annual Maestro Meeting”, “Maestro Gathering New York”, “MaestroCamp Antarctica”.
 
-Note, however, that the license grant procedure must be used when the Maestro trademark is used in combination with the words “conference”, “convention” or “association”. See examples below.
+Note, however, that the license grant procedure must be used when the Maestro trademark is used in combination with the words “conference”, “convention” or “association”.
+
+Examples:
 
 * You want to display the official Maestro logo (whether for commercial or non-commercial use) in a standalone and unaltered form.
 * “Standalone” means that the Maestro logo is not part of another logo. For example, a local Spanish Maestro user group that would like to create a “Maestro Spain” logo by extending the word “Maestro” with the word “Spain” (in the same font and color), will not be entitled to an automatic license. “Unaltered” means that the Maestro logo cannot be changed in any way — e.g., by changing the color, by slightly altering the shape of the letters, etc.
-* Examples for which you receive an automatic license: creating a banner that displays the Maestro logo; using the Maestro logo on your (commercial or non-commercial) website; displaying the Maestro logo on product packaging; selling a t-shirt with the Maestro logo printed on the back.
-* Your intended use qualifies as “nominative fair use” of the Maestro trademark, i.e., merely identifying that you are talking about Maestro in a text, without suggesting sponsorship or endorsement by the Maestro project.
+
+Examples for which you receive an automatic license: creating a banner that displays the Maestro logo; using the Maestro logo on your (commercial or non-commercial) website; displaying the Maestro logo on product packaging; selling a t-shirt with the Maestro logo printed on the back. Your intended use qualifies as “nominative fair use” of the Maestro trademark, i.e., merely identifying that you are talking about Maestro in a text, without suggesting sponsorship or endorsement by the Maestro project.
 
 Examples:
 
@@ -86,14 +88,16 @@ Examples:
 * complaining in a blog about a missing feature in the Maestro software;
 * reporting about a Maestro conference on your personal homepage.
 
-The use of a Maestro trademark as part of the name of a function, procedure, variable name or similar source code component is also considered “nominative fair use” for which no license is required. Examples:
+The use of a Maestro trademark as part of the name of a function, procedure, variable name or similar source code component is also considered “nominative fair use” for which no license is required.
+
+Examples:
 
 * a procedure called maestro_add_link();
 * a constant called MAESTRO_AUTHENTICATED_RID;
 * a variable named $Maestro_tag;
 * a set of source code files called maestro.module and maestro.js.
 
-B. License Grant Procedure
+## B. License Grant Procedure
 
 The license grant procedure must always be followed when you are in one or more of the following situations (even when you would also be in any of the situations under subsection A above).
 
@@ -127,15 +131,17 @@ A Maestro trademark is used in a domain name, title of a website, title of a sem
 
 Examples:
 
-when a “Maestro Course for New Administrators” is organized by a local Maestro community, the license grant procedure does not need to be used — even when a $600 registration fee would be requested — because the money earned is exclusively used to foster the Maestro software;
-when the same course is organized by a commercial organization and not all of the profits earned are used to foster the Maestro software, the license grant procedure must be followed;
-when the same course is organized by a commercial organization, but under the name of “Acme’s Maestro Course for New Administrators”, the license grant procedure does not need to be used, even when none of the profits earned are used to foster the Maestro software;
-when a commercial organization “Acme” has a product called “Maestro River” that is not exclusively intended to foster Maestro software, the license grant procedure must be followed;
+* when a “Maestro Course for New Administrators” is organized by a local Maestro community, the license grant procedure does not need to be used — even when a 00 registration fee would be requested — because the money earned is exclusively used to foster the Maestro software;
+* when the same course is organized by a commercial organization and not all of the profits earned are used to foster the Maestro software, the license grant procedure must be followed;
+* when the same course is organized by a commercial organization, but under the name of “Acme’s Maestro Course for New Administrators”, the license grant procedure does not need to be used, even when none of the profits earned are used to foster the Maestro software;
+* when a commercial organization “Acme” has a product called “Maestro River” that is not exclusively intended to foster Maestro software, the license grant procedure must be followed;
 
 A Maestro trademark is used as part of the name of a company, organization, trade name or association.
+
 Examples: a company named “Maestro, Inc.”, “Maestro Experts GmbH” or “Maestro Support BV”; “Maestro Hosting LLC”; an organization called “Maestro Peru” or “Maestro User Group Germany”.
 
 You want to use the official Maestro logo in altered form or as part of another logo.
+
 There is any doubt as to how this policy should be interpreted or applied to a specific case.
 
 # License Grant Procedure
@@ -146,18 +152,16 @@ Although licenses are granted at the sole discretion of Dale Scott, the followin
 
 With respect to a Maestro-related product or service, it will be considered whether the product or service:
 
-does not suggest an official link;
-promotes or expands Maestro adoption and usage;
-is not a fork of Maestro, and does not promote or encourage forks of Maestro;
-is licensed in a way that is compatible with the Maestro open source license;
-substantially strengthens and empowers the Maestro community;
-is of a high quality in both form and function;
-is created by significant contributors to the Maestro project;
-is created by those with a track record of liberally “giving back” to their communities;
-in the case of a domain name, does not create an unfair monopoly towards others because it spans a relevant category of services.
-With respect to the name of a company, organization or association, it is considered whether:
-** the name does not suggest an official link;
-** the company / organization or association is founded by significant contributors to the Maestro project, who have a track record of liberally “giving back” to their communities.
+* does not suggest an official link;
+* promotes or expands Maestro adoption and usage;
+* is not a fork of Maestro, and does not promote or encourage forks of Maestro;
+* is licensed in a way that is compatible with the Maestro open source license;
+* substantially strengthens and empowers the Maestro community;
+* is of a high quality in both form and function;
+* is created by significant contributors to the Maestro project;
+* is created by those with a track record of liberally “giving back” to their communities;
+* in the case of a domain name, does not create an unfair monopoly towards others because it spans a relevant category of services.
+* With respect to the name of a company, organization or association, it is considered whether: a) the name does not suggest an official link; b) the company / organization or association is founded by significant contributors to the Maestro project, who have a track record of liberally “giving back” to their communities.
 
 # Rules of Use
 
@@ -167,9 +171,9 @@ Any use of a Maestro trademark implies acceptance of this policy.
 A Maestro trademark cannot be used for illegal, defamatory or humiliating purposes, or any other purpose that may negatively impact the Maestro software.
 Examples:
 
-a Maestro fork entitled “A Better Maestro”;
-a domain name “maestro-is-worthless.com” (note, however, that merely mentioning or referring to the Maestro software — for example in a critical blog post – qualifies as “nominative fair use”, to which the rules of use do not apply).
-The name of your company or organization should be used in combination with the Maestro trademark so that there can be no confusion about the true source (company, organization, association or author) of your product or service. The combination of the name of your product or service with the Maestro trademark must be unique and identifiable.
+* a Maestro fork entitled “A Better Maestro”;
+* a domain name “maestro-is-worthless.com” (note, however, that merely mentioning or referring to the Maestro software — for example in a critical blog post – qualifies as “nominative fair use”, to which the rules of use do not apply).
+* The name of your company or organization should be used in combination with the Maestro trademark so that there can be no confusion about the true source (company, organization, association or author) of your product or service. The combination of the name of your product or service with the Maestro trademark must be unique and identifiable.
 
 Examples:
 
