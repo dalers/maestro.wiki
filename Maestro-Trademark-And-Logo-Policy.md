@@ -97,7 +97,7 @@ Examples:
 * a variable named $Maestro_tag;
 * a set of source code files called maestro.module and maestro.js.
 
-## B. License Grant Procedure
+## B. License Grant
 
 The license grant procedure must always be followed when you are in one or more of the following situations (even when you would also be in any of the situations under subsection A above).
 
