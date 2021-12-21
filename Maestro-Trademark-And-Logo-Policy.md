@@ -163,7 +163,7 @@ With respect to a Maestro-related product or service, it will be considered whet
 * in the case of a domain name, does not create an unfair monopoly towards others because it spans a relevant category of services.
 * With respect to the name of a company, organization or association, it is considered whether: a) the name does not suggest an official link; b) the company / organization or association is founded by significant contributors to the Maestro project, who have a track record of liberally “giving back” to their communities.
 
-# Rules of Use
+# License Rules of Use
 
 With the exception of the “nominative fair use” of a Maestro trademark, your use of a Maestro trademark is subject to the following rules (irrespective of whether you followed the license grant procedure or obtained an automatic license):
 
