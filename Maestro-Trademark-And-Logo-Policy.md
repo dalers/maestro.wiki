@@ -199,4 +199,4 @@ If any provision of this policy would be found by any court or administrative bo
 
 All disputes in connection with this policy or any permission granted by it will be submitted to the applicable Court of Calgary, Canada. This policy is governed by the laws and regulations of the Canada.
 
-This policy was adapted from the Drupal Trademark and Logo Policy.
+This policy was adapted from the [Drupal Trademark and Logo Policy](http://drupal.com/trademark).
